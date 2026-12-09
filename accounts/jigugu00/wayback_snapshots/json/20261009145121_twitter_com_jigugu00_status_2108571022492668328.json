@@ -1,0 +1,506 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2108470401559117824"
+      ],
+      "media_source_tweet_id": [
+        "2108470875704242614"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "Undertale",
+          "id": "1057622481396068352",
+          "name": "Undertale"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Undertale",
+          "id": "1057622481396068352",
+          "name": "Undertale"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      }
+    ],
+    "conversation_id": "2108571022492668328",
+    "created_at": "2026-10-09T14:51:21.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T15:51:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108571022492668328"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1505530259214864390",
+          "start": 3,
+          "username": "xiaoyiXD"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0Ej88AH0uG",
+          "end": 59,
+          "expanded_url": "https://x.com/xiaoyiXD/status/2108470875704242614/video/1",
+          "media_key": "13_2108470401559117824",
+          "start": 36,
+          "url": "https://t.co/0Ej88AH0uG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108571022492668328",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2108470401559117824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 601
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108470875704242614",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiaoyiXD: 【手描きDELTARUNE】デビットビット https://t.co/0Ej88AH0uG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 142656,
+        "height": 720,
+        "media_key": "13_2108470401559117824",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108470401559117824/img/XP0Pc5Zvh_sFacLK.jpg",
+        "public_metrics": {
+          "view_count": 31497
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108470401559117824/vid/avc1/480x270/HECvZ8sEYXwtYUS3.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108470401559117824/vid/avc1/640x360/CLLbMcMXP3awK_Y_.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108470401559117824/vid/avc1/1280x720/78kHLf7TvVwdrxzT.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108470401559117824/pl/5-aILnRj_1VlPAju.m3u8?tag=14"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108470401559117824"
+          ],
+          "media_source_tweet_id": [
+            "2108470875704242614"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2108571022492668328",
+        "created_at": "2026-10-09T14:51:21.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:51:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108571022492668328"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1505530259214864390",
+              "start": 3,
+              "username": "xiaoyiXD"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0Ej88AH0uG",
+              "end": 59,
+              "expanded_url": "https://x.com/xiaoyiXD/status/2108470875704242614/video/1",
+              "media_key": "13_2108470401559117824",
+              "start": 36,
+              "url": "https://t.co/0Ej88AH0uG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108571022492668328",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2108470401559117824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 601
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108470875704242614",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiaoyiXD: 【手描きDELTARUNE】デビットビット https://t.co/0Ej88AH0uG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108470401559117824"
+          ]
+        },
+        "author_id": "1505530259214864390",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2108470875704242614",
+        "created_at": "2026-10-09T08:13:24.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T09:13:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108470875704242614"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0Ej88AH0uG",
+              "end": 45,
+              "expanded_url": "https://x.com/xiaoyiXD/status/2108470875704242614/video/1",
+              "media_key": "13_2108470401559117824",
+              "start": 22,
+              "url": "https://t.co/0Ej88AH0uG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108470875704242614",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2108470401559117824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 877,
+          "impression_count": 57826,
+          "like_count": 2933,
+          "quote_count": 70,
+          "reply_count": 11,
+          "retweet_count": 601
+        },
+        "reply_settings": "everyone",
+        "text": "【手描きDELTARUNE】デビットビット https://t.co/0Ej88AH0uG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2108571022492668328",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 748,
+          "following_count": 951,
+          "like_count": 4935,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 2318
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-20T13:02:52.000Z",
+        "description": "以绘画/动画为主，创作各种同人作品中🎉\n\nnsfw相关在poipiku上\n\n🚫AI / 无授权转载",
+        "id": "1505530259214864390",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108499668074475659",
+        "name": "小翼XD",
+        "pinned_tweet_id": "2007155320825753952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1505530259214864390/1650215429",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004083295999406080/q6ykx7vo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4463,
+          "following_count": 676,
+          "like_count": 11780,
+          "listed_count": 8,
+          "media_count": 468,
+          "tweet_count": 505
+        },
+        "url": "",
+        "username": "xiaoyiXD",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

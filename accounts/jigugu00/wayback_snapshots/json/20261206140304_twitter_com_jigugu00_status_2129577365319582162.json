@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2129577365319582162",
+    "created_at": "2026-12-06T14:03:04.000Z",
+    "display_text_range": [
+      0,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T15:03:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129577365319582162"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1371561421268455436",
+          "start": 3,
+          "username": "TheIdolater"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129577365319582162",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 234
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129326393573949618",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TheIdolater: Can’t believe Toby just confirmed he’s not actually a dog I feel so sick and deceived I need a moment"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2129577365319582162",
+        "created_at": "2026-12-06T14:03:04.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T15:03:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129577365319582162"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1371561421268455436",
+              "start": 3,
+              "username": "TheIdolater"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129577365319582162",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 234
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129326393573949618",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TheIdolater: Can’t believe Toby just confirmed he’s not actually a dog I feel so sick and deceived I need a moment"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1371561421268455436",
+        "conversation_id": "2129326393573949618",
+        "created_at": "2026-12-05T21:25:47.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T22:25:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129326393573949618"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129326393573949618",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 10556,
+          "like_count": 2230,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 234
+        },
+        "reply_settings": "everyone",
+        "text": "Can’t believe Toby just confirmed he’s not actually a dog I feel so sick and deceived I need a moment"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2129577365319582162",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 965,
+          "following_count": 1172,
+          "like_count": 6886,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 3055
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-15T20:38:28.000Z",
+        "description": "20. black trans artist. no plans to post anything explicit but I do have a pretty raunchy sense of humor so be warned. Tennaisms aplenty. \n💉🏳️‍⚧️ 6/27/26",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "theidolator.straw.page",
+                "end": 23,
+                "expanded_url": "https://theidolator.straw.page",
+                "start": 0,
+                "url": "https://t.co/CLsTjQH1pl"
+              }
+            ]
+          }
+        },
+        "id": "1371561421268455436",
+        "is_identity_verified": false,
+        "location": "He/Him",
+        "most_recent_tweet_id": "2129514151882154022",
+        "name": "TheIdolator 🌼🦋",
+        "pinned_tweet_id": "1987584486910144722",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1371561421268455436/1707336878",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111950372071706624/1Jc35Cp-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 869,
+          "following_count": 132,
+          "like_count": 123897,
+          "listed_count": 1,
+          "media_count": 426,
+          "tweet_count": 4682
+        },
+        "url": "https://t.co/CLsTjQH1pl",
+        "username": "TheIdolater",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

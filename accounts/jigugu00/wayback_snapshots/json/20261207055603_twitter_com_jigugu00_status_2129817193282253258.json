@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2129511442399612928"
+      ],
+      "media_source_tweet_id": [
+        "2129511498620043535"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2129817193282253258",
+    "created_at": "2026-12-07T05:56:03.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T06:56:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129817193282253258"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1223939566869942272",
+          "start": 3,
+          "username": "isozin_mazui"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/59vM2yP7K7",
+          "end": 41,
+          "expanded_url": "https://x.com/isozin_mazui/status/2129511498620043535/video/1",
+          "media_key": "13_2129511442399612928",
+          "start": 18,
+          "url": "https://t.co/59vM2yP7K7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129817193282253258",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2129511442399612928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1177
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129511498620043535",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @isozin_mazui: https://t.co/59vM2yP7K7"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30343,
+        "height": 1058,
+        "media_key": "13_2129511442399612928",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129511442399612928/img/yF_Kvv0J5juPI2O4.jpg",
+        "public_metrics": {
+          "view_count": 55904
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129511442399612928/vid/avc1/320x470/7SuNxhiJFtoNP4MR.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129511442399612928/vid/avc1/480x704/ime8IAcC9fW-S2ln.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129511442399612928/vid/avc1/720x1058/vSu0LO5N1i4-29Qz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129511442399612928/pl/9gwK9OaLd2rSOwS9.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129511442399612928"
+          ],
+          "media_source_tweet_id": [
+            "2129511498620043535"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2129817193282253258",
+        "created_at": "2026-12-07T05:56:03.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T06:56:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129817193282253258"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1223939566869942272",
+              "start": 3,
+              "username": "isozin_mazui"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/59vM2yP7K7",
+              "end": 41,
+              "expanded_url": "https://x.com/isozin_mazui/status/2129511498620043535/video/1",
+              "media_key": "13_2129511442399612928",
+              "start": 18,
+              "url": "https://t.co/59vM2yP7K7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129817193282253258",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2129511442399612928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1177
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129511498620043535",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @isozin_mazui: https://t.co/59vM2yP7K7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129511442399612928"
+          ]
+        },
+        "author_id": "1223939566869942272",
+        "conversation_id": "2129511498620043535",
+        "created_at": "2026-12-06T09:41:20.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T10:41:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129511498620043535"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/59vM2yP7K7",
+              "end": 23,
+              "expanded_url": "https://x.com/isozin_mazui/status/2129511498620043535/video/1",
+              "media_key": "13_2129511442399612928",
+              "start": 0,
+              "url": "https://t.co/59vM2yP7K7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129511498620043535",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2129511442399612928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 629,
+          "impression_count": 154643,
+          "like_count": 6466,
+          "quote_count": 119,
+          "reply_count": 15,
+          "retweet_count": 1177
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/59vM2yP7K7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2129817193282253258",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 966,
+          "following_count": 1170,
+          "like_count": 6912,
+          "listed_count": 0,
+          "media_count": 96,
+          "tweet_count": 3067
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-02T12:01:55.000Z",
+        "description": "ふんどしたろうです ネズミありがとう𝑳‌𝑶‌𝑽‌𝑬",
+        "id": "1223939566869942272",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129626014032765274",
+        "name": "憤怒志太郎",
+        "pinned_tweet_id": "1916856264942063857",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1223939566869942272/1778245055",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1934542493233917953/qxXVGstD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1983,
+          "following_count": 169,
+          "like_count": 12013,
+          "listed_count": 20,
+          "media_count": 1937,
+          "tweet_count": 3623
+        },
+        "url": "",
+        "username": "isozin_mazui",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2118637951282499630",
+    "created_at": "2026-11-06T09:33:44.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T10:33:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118637951282499630"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2052760341411708928",
+          "start": 3,
+          "username": "Amechan1_alter"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118637951282499630",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118520831609590072",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Amechan1_alter: 最适合od蛆的药"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2118637951282499630",
+        "created_at": "2026-11-06T09:33:44.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T10:33:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118637951282499630"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2052760341411708928",
+              "start": 3,
+              "username": "Amechan1_alter"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118637951282499630",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118520831609590072",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Amechan1_alter: 最适合od蛆的药"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2052760341411708928",
+        "conversation_id": "2118520831609590072",
+        "created_at": "2026-11-06T01:48:21.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T02:48:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118520831609590072"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/upiupisyo/stat…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/upiupisyo/status/2118298530359996795",
+              "start": 9,
+              "url": "https://t.co/2UvHAnSdI4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118520831609590072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 216,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118298530359996795",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最适合od蛆的药 https://t.co/2UvHAnSdI4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2118637951282499630",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 937,
+          "following_count": 1112,
+          "like_count": 5852,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 2623
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-08T14:39:47.000Z",
+        "description": "割o餐券I  ADHD重焦中抑 |  虚无主义 | 顺女女同 | 同类互fo| istp 5w6 | 友全部 |  言切 衛拓 黑红 狛日拒拆逆、生化里昂右向；all昴全肯定 all雷古全肯定    尤昴莱昴奥昴⬆️艾昴蕾昴❤️/绫主  all3 | 骂我者死全家永生永世不得超生",
+        "id": "2052760341411708928",
+        "is_identity_verified": false,
+        "location": "New Zealand  Auckland",
+        "most_recent_tweet_id": "2118525853667922076",
+        "name": "雨鈴2.0互关寻回（账号又被冻结了😭）",
+        "pinned_tweet_id": "2109817348115062944",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052760341411708928/1789291905",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096042663938273280/B8d49Wio_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 601,
+          "following_count": 628,
+          "like_count": 15275,
+          "listed_count": 0,
+          "media_count": 250,
+          "tweet_count": 3407
+        },
+        "url": "",
+        "username": "Amechan1_alter",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

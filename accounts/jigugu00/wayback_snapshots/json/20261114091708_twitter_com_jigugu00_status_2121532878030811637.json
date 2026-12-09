@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2121532878030811637",
+    "created_at": "2026-11-14T09:17:08.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T10:17:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121532878030811637"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "84289260",
+          "start": 3,
+          "username": "Oleg_A_Chagin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121532878030811637",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 57
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121259761500856739",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Oleg_A_Chagin: Космонавта спросили школьники: \"Что Вы будете делать, если, допустим, возникла неисправность, и жить Вам осталось 5 мину…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2121532878030811637",
+        "created_at": "2026-11-14T09:17:08.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T10:17:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121532878030811637"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "84289260",
+              "start": 3,
+              "username": "Oleg_A_Chagin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121532878030811637",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 57
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121259761500856739",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Oleg_A_Chagin: Космонавта спросили школьники: \"Что Вы будете делать, если, допустим, возникла неисправность, и жить Вам осталось 5 мину…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "84289260",
+        "conversation_id": "2121259761500856739",
+        "created_at": "2026-11-13T15:11:52.000Z",
+        "display_text_range": [
+          0,
+          271
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T16:11:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121259761500856739"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121259761500856739",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 54,
+          "impression_count": 116943,
+          "like_count": 1548,
+          "quote_count": 2,
+          "reply_count": 7,
+          "retweet_count": 57
+        },
+        "reply_settings": "everyone",
+        "text": "Космонавта спросили школьники: \"Что Вы будете делать, если, допустим, возникла неисправность, и жить Вам осталось 5 минут? Наверное, с родными захотите поговорить? Или молиться будете?\" \n\nКосмонавт ответил: \"Все эти 5 минут я потрачу на то, чтобы устранить неисправность\""
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121532878030811637",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1124,
+          "like_count": 6090,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2723
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-10-22T10:01:02.000Z",
+        "description": "директор НИИ Антропогенеза",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "AnthropogenesisResearchInstitute.pro",
+                "end": 23,
+                "expanded_url": "http://www.AnthropogenesisResearchInstitute.pro",
+                "start": 0,
+                "url": "https://t.co/TpM7Yo1Fjr"
+              }
+            ]
+          }
+        },
+        "id": "84289260",
+        "is_identity_verified": false,
+        "location": "Москва, Россия",
+        "most_recent_tweet_id": "2121311126713409670",
+        "name": "Oleg A. Chagin",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1506279974550048778/sOPTXqko_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1141,
+          "following_count": 0,
+          "like_count": 11,
+          "listed_count": 12,
+          "media_count": 17488,
+          "tweet_count": 62607
+        },
+        "url": "https://t.co/TpM7Yo1Fjr",
+        "username": "Oleg_A_Chagin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

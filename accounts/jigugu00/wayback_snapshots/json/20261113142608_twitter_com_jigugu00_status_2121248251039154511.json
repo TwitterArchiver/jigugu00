@@ -1,0 +1,403 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120877905656033282",
+        "3_2120877905626685440",
+        "3_2120877905580589056"
+      ],
+      "media_source_tweet_id": [
+        "2120878050703536378",
+        "2120878050703536378",
+        "2120878050703536378"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2121248251039154511",
+    "created_at": "2026-11-13T14:26:08.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T15:26:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121248251039154511"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1777559798512259072",
+          "start": 3,
+          "username": "De4tr0yer"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fa6LfOQUOa",
+          "end": 74,
+          "expanded_url": "https://x.com/De4tr0yer/status/2120878050703536378/photo/1",
+          "media_key": "3_2120877905656033282",
+          "start": 51,
+          "url": "https://t.co/fa6LfOQUOa"
+        },
+        {
+          "display_url": "pic.x.com/fa6LfOQUOa",
+          "end": 74,
+          "expanded_url": "https://x.com/De4tr0yer/status/2120878050703536378/photo/2",
+          "media_key": "3_2120877905626685440",
+          "start": 51,
+          "url": "https://t.co/fa6LfOQUOa"
+        },
+        {
+          "display_url": "pic.x.com/fa6LfOQUOa",
+          "end": 74,
+          "expanded_url": "https://x.com/De4tr0yer/status/2120878050703536378/photo/3",
+          "media_key": "3_2120877905580589056",
+          "start": 51,
+          "url": "https://t.co/fa6LfOQUOa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121248251039154511",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120877905656033282"
+      },
+      {
+        "media_key": "3_2120877905626685440"
+      },
+      {
+        "media_key": "3_2120877905580589056"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120878050703536378",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @De4tr0yer: 一则新置顶🥺快来跟我互fo呀（会查成分）\n一个oder舞萌吃\np1属性 https://t.co/fa6LfOQUOa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120877905656033282",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7fN-KaMAIxekr.jpg",
+        "width": 1173
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120877905626685440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7fN-DaYAAUGYV.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120877905580589056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7fN94bAAAJ0DX.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120877905656033282",
+            "3_2120877905626685440",
+            "3_2120877905580589056"
+          ],
+          "media_source_tweet_id": [
+            "2120878050703536378",
+            "2120878050703536378",
+            "2120878050703536378"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2121248251039154511",
+        "created_at": "2026-11-13T14:26:08.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:26:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121248251039154511"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1777559798512259072",
+              "start": 3,
+              "username": "De4tr0yer"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fa6LfOQUOa",
+              "end": 74,
+              "expanded_url": "https://x.com/De4tr0yer/status/2120878050703536378/photo/1",
+              "media_key": "3_2120877905656033282",
+              "start": 51,
+              "url": "https://t.co/fa6LfOQUOa"
+            },
+            {
+              "display_url": "pic.x.com/fa6LfOQUOa",
+              "end": 74,
+              "expanded_url": "https://x.com/De4tr0yer/status/2120878050703536378/photo/2",
+              "media_key": "3_2120877905626685440",
+              "start": 51,
+              "url": "https://t.co/fa6LfOQUOa"
+            },
+            {
+              "display_url": "pic.x.com/fa6LfOQUOa",
+              "end": 74,
+              "expanded_url": "https://x.com/De4tr0yer/status/2120878050703536378/photo/3",
+              "media_key": "3_2120877905580589056",
+              "start": 51,
+              "url": "https://t.co/fa6LfOQUOa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121248251039154511",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120877905656033282"
+          },
+          {
+            "media_key": "3_2120877905626685440"
+          },
+          {
+            "media_key": "3_2120877905580589056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120878050703536378",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @De4tr0yer: 一则新置顶🥺快来跟我互fo呀（会查成分）\n一个oder舞萌吃\np1属性 https://t.co/fa6LfOQUOa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120877905656033282",
+            "3_2120877905626685440",
+            "3_2120877905580589056"
+          ]
+        },
+        "author_id": "1777559798512259072",
+        "conversation_id": "2120878050703536378",
+        "created_at": "2026-11-12T13:55:05.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:55:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120878050703536378"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fa6LfOQUOa",
+              "end": 59,
+              "expanded_url": "https://x.com/De4tr0yer/status/2120878050703536378/photo/1",
+              "media_key": "3_2120877905656033282",
+              "start": 36,
+              "url": "https://t.co/fa6LfOQUOa"
+            },
+            {
+              "display_url": "pic.x.com/fa6LfOQUOa",
+              "end": 59,
+              "expanded_url": "https://x.com/De4tr0yer/status/2120878050703536378/photo/2",
+              "media_key": "3_2120877905626685440",
+              "start": 36,
+              "url": "https://t.co/fa6LfOQUOa"
+            },
+            {
+              "display_url": "pic.x.com/fa6LfOQUOa",
+              "end": 59,
+              "expanded_url": "https://x.com/De4tr0yer/status/2120878050703536378/photo/3",
+              "media_key": "3_2120877905580589056",
+              "start": 36,
+              "url": "https://t.co/fa6LfOQUOa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120878050703536378",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120877905656033282"
+          },
+          {
+            "media_key": "3_2120877905626685440"
+          },
+          {
+            "media_key": "3_2120877905580589056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 728,
+          "like_count": 32,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "一则新置顶🥺快来跟我互fo呀（会查成分）\n一个oder舞萌吃\np1属性 https://t.co/fa6LfOQUOa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121248251039154511",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 948,
+          "following_count": 1126,
+          "like_count": 6074,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2712
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-09T04:51:02.000Z",
+        "description": "小晴｜低含量血图 大部分时间都在发碎碎念｜查成分回fo｜防炸@qhrnksi_u｜想聊骚的可以滚出去了",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 40,
+                "start": 30,
+                "username": "qhrnksi_u"
+              }
+            ]
+          }
+        },
+        "id": "1777559798512259072",
+        "is_identity_verified": false,
+        "location": " ",
+        "most_recent_tweet_id": "2121246378362130607",
+        "name": "在記憶中逝去的你",
+        "pinned_tweet_id": "2120878050703536378",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1777559798512259072/1762138615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119712227800588288/znkuKPEf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 176,
+          "following_count": 176,
+          "like_count": 2418,
+          "listed_count": 2,
+          "media_count": 99,
+          "tweet_count": 1214
+        },
+        "url": "",
+        "username": "De4tr0yer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

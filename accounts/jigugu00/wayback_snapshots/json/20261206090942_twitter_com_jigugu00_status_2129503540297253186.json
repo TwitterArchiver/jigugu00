@@ -1,0 +1,559 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129195986400550913"
+      ],
+      "media_source_tweet_id": [
+        "2129196000916955489"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "Undertale",
+          "id": "1057622481396068352",
+          "name": "Undertale"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Undertale",
+          "id": "1057622481396068352",
+          "name": "Undertale"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      }
+    ],
+    "conversation_id": "2129503540297253186",
+    "created_at": "2026-12-06T09:09:42.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T10:09:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129503540297253186"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 38,
+          "start": 28,
+          "tag": "deltarune"
+        },
+        {
+          "end": 52,
+          "start": 39,
+          "tag": "ralseifanart"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2012791559448674304",
+          "start": 3,
+          "username": "sokerikisu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/beQXo3ZlJu",
+          "end": 76,
+          "expanded_url": "https://x.com/sokerikisu/status/2129196000916955489/photo/1",
+          "media_key": "3_2129195986400550913",
+          "start": 53,
+          "url": "https://t.co/beQXo3ZlJu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129503540297253186",
+    "lang": "ht",
+    "media_metadata": [
+      {
+        "media_key": "3_2129195986400550913"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3639
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129196000916955489",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sokerikisu: madoka raly #deltarune #ralseifanart https://t.co/beQXo3ZlJu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1515,
+        "media_key": "3_2129195986400550913",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxsd_qXoAEGt5C.jpg",
+        "width": 1023
+      },
+      {
+        "height": 765,
+        "media_key": "3_2129195994059288576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxsecMWsAAE9VF.jpg",
+        "width": 827
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129195986400550913"
+          ],
+          "media_source_tweet_id": [
+            "2129196000916955489"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2129503540297253186",
+        "created_at": "2026-12-06T09:09:42.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T10:09:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129503540297253186"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 28,
+              "tag": "deltarune"
+            },
+            {
+              "end": 52,
+              "start": 39,
+              "tag": "ralseifanart"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2012791559448674304",
+              "start": 3,
+              "username": "sokerikisu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/beQXo3ZlJu",
+              "end": 76,
+              "expanded_url": "https://x.com/sokerikisu/status/2129196000916955489/photo/1",
+              "media_key": "3_2129195986400550913",
+              "start": 53,
+              "url": "https://t.co/beQXo3ZlJu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129503540297253186",
+        "lang": "ht",
+        "media_metadata": [
+          {
+            "media_key": "3_2129195986400550913"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3639
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129196000916955489",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sokerikisu: madoka raly #deltarune #ralseifanart https://t.co/beQXo3ZlJu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129195986400550913",
+            "3_2129195994059288576"
+          ]
+        },
+        "author_id": "2012791559448674304",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2129196000916955489",
+        "created_at": "2026-12-05T12:47:39.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T13:47:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129196000916955489"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 12,
+              "tag": "deltarune"
+            },
+            {
+              "end": 36,
+              "start": 23,
+              "tag": "ralseifanart"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/beQXo3ZlJu",
+              "end": 60,
+              "expanded_url": "https://x.com/sokerikisu/status/2129196000916955489/photo/1",
+              "media_key": "3_2129195986400550913",
+              "start": 37,
+              "url": "https://t.co/beQXo3ZlJu"
+            },
+            {
+              "display_url": "pic.x.com/beQXo3ZlJu",
+              "end": 60,
+              "expanded_url": "https://x.com/sokerikisu/status/2129196000916955489/photo/2",
+              "media_key": "3_2129195994059288576",
+              "start": 37,
+              "url": "https://t.co/beQXo3ZlJu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129196000916955489",
+        "lang": "ht",
+        "media_metadata": [
+          {
+            "media_key": "3_2129195986400550913"
+          },
+          {
+            "media_key": "3_2129195994059288576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2390,
+          "impression_count": 113745,
+          "like_count": 19735,
+          "quote_count": 30,
+          "reply_count": 23,
+          "retweet_count": 3639
+        },
+        "reply_settings": "everyone",
+        "text": "madoka raly #deltarune #ralseifanart https://t.co/beQXo3ZlJu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2129503540297253186",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 964,
+          "following_count": 1171,
+          "like_count": 6866,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 3049
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-18T07:38:23.000Z",
+        "description": "#deltarune digital artist 🇫🇮 ₍˄·͈༝·͈˄₎୨ \n🧷 tiktok/tumblr: sokerikisu 🌱\nno ai training/reuploading\n⊹₊┈ㆍ┈ㆍ┈ㆍ✿ㆍ┈ㆍ┈ㆍ┈₊⊹",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 10,
+                "start": 0,
+                "tag": "deltarune"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@sokerikisu",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@sokerikisu",
+                "start": 0,
+                "url": "https://t.co/vRiaCFwL3Q"
+              }
+            ]
+          }
+        },
+        "id": "2012791559448674304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129372141196104079",
+        "name": "sokeri (..◜ᴗ◝..)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012791559448674304/1796381812",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074106219170594816/5cn9Vqua_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 667,
+          "following_count": 127,
+          "like_count": 1559,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 106
+        },
+        "url": "https://t.co/vRiaCFwL3Q",
+        "username": "sokerikisu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

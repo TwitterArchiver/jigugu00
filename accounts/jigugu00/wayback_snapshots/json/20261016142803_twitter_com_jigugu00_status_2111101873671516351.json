@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110997321014243328"
+      ],
+      "media_source_tweet_id": [
+        "2110997353004200233"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2111101873671516351",
+    "created_at": "2026-10-16T14:28:03.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T15:28:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111101873671516351"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2110987255385128961",
+          "start": 3,
+          "username": "AndyouChao"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Sei3EvIzEA",
+          "end": 63,
+          "expanded_url": "https://x.com/tuichao6/status/2110997353004200233/photo/1",
+          "media_key": "3_2110997321014243328",
+          "start": 40,
+          "url": "https://t.co/Sei3EvIzEA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111101873671516351",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110997321014243328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110997353004200233",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AndyouChao: 被ban永久了 一个仙人举报的 能看见的转一下 https://t.co/Sei3EvIzEA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2110997321014243328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvE4QDa8AAZABP.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110997321014243328"
+          ],
+          "media_source_tweet_id": [
+            "2110997353004200233"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2111101873671516351",
+        "created_at": "2026-10-16T14:28:03.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T15:28:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111101873671516351"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2110987255385128961",
+              "start": 3,
+              "username": "AndyouChao"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Sei3EvIzEA",
+              "end": 63,
+              "expanded_url": "https://x.com/tuichao6/status/2110997353004200233/photo/1",
+              "media_key": "3_2110997321014243328",
+              "start": 40,
+              "url": "https://t.co/Sei3EvIzEA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111101873671516351",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110997321014243328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110997353004200233",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AndyouChao: 被ban永久了 一个仙人举报的 能看见的转一下 https://t.co/Sei3EvIzEA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110997321014243328"
+          ]
+        },
+        "author_id": "2110987255385128961",
+        "conversation_id": "2110997353004200233",
+        "created_at": "2026-10-16T07:32:44.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T08:32:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110997353004200233"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Sei3EvIzEA",
+              "end": 47,
+              "expanded_url": "https://x.com/tuichao6/status/2110997353004200233/photo/1",
+              "media_key": "3_2110997321014243328",
+              "start": 24,
+              "url": "https://t.co/Sei3EvIzEA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110997353004200233",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110997321014243328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 72,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "被ban永久了 一个仙人举报的 能看见的转一下 https://t.co/Sei3EvIzEA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2111101873671516351",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 757,
+          "following_count": 965,
+          "like_count": 5138,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2374
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-16T06:53:52.000Z",
+        "description": "频道 https://t.co/QonbRlGaam\n本人 @Tuichao3 ✈️\n诚信第一 除了雪尘也有别的卖 可以先问问 不加墙内\n抱歉啊健全，缺爱b是不会改变的",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 30,
+                "username": "Tuichao3"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/DeliriooceneWo…",
+                "end": 26,
+                "expanded_url": "https://t.me/DeliriooceneWorld",
+                "start": 3,
+                "url": "https://t.co/QonbRlGaam"
+              }
+            ]
+          }
+        },
+        "id": "2110987255385128961",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111019230581960754",
+        "name": "完美selfdeprecation",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110987255385128961/1792135379",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110987731388248064/nDcmvQn__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 17,
+          "like_count": 23,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 14
+        },
+        "url": "",
+        "username": "AndyouChao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

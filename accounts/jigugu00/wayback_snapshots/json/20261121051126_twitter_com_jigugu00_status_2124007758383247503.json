@@ -1,0 +1,366 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123911864698494976"
+      ],
+      "media_source_tweet_id": [
+        "2123989780857770133"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2124007758383247503",
+    "created_at": "2026-11-21T05:11:26.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T06:11:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124007758383247503"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1961723126158397440",
+          "start": 3,
+          "username": "RatInControl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gjBlCrzC1F",
+          "end": 48,
+          "expanded_url": "https://x.com/RatInControl/status/2123989780857770133/video/1",
+          "media_key": "13_2123911864698494976",
+          "start": 25,
+          "url": "https://t.co/gjBlCrzC1F"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124007758383247503",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2123911864698494976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123989780857770133",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RatInControl: thanks https://t.co/gjBlCrzC1F"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16000,
+        "height": 1280,
+        "media_key": "13_2123911864698494976",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123911864698494976/img/8zAwBXNlkNN5Njoe.jpg",
+        "public_metrics": {
+          "view_count": 608
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123911864698494976/vid/avc1/320x568/wD9MnQnVBsEjvSpZ.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123911864698494976/vid/avc1/480x852/dY6_D3zWufVQVszy.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123911864698494976/vid/avc1/720x1280/WGrNgyvIm0L4eXDD.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123911864698494976/pl/PYPDn3LZi5FkwowU.m3u8?v=4b5"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123911864698494976"
+          ],
+          "media_source_tweet_id": [
+            "2123989780857770133"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2124007758383247503",
+        "created_at": "2026-11-21T05:11:26.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T06:11:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124007758383247503"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1961723126158397440",
+              "start": 3,
+              "username": "RatInControl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gjBlCrzC1F",
+              "end": 48,
+              "expanded_url": "https://x.com/RatInControl/status/2123989780857770133/video/1",
+              "media_key": "13_2123911864698494976",
+              "start": 25,
+              "url": "https://t.co/gjBlCrzC1F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124007758383247503",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2123911864698494976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123989780857770133",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RatInControl: thanks https://t.co/gjBlCrzC1F"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123911864698494976"
+          ]
+        },
+        "author_id": "1961723126158397440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2123989780857770133",
+        "created_at": "2026-11-21T04:00:00.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T05:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123989780857770133"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gjBlCrzC1F",
+              "end": 30,
+              "expanded_url": "https://x.com/RatInControl/status/2123989780857770133/video/1",
+              "media_key": "13_2123911864698494976",
+              "start": 7,
+              "url": "https://t.co/gjBlCrzC1F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123989780857770133",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2123911864698494976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 2027,
+          "like_count": 119,
+          "quote_count": 3,
+          "reply_count": 1,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "thanks https://t.co/gjBlCrzC1F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2124007758383247503",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 1123,
+          "like_count": 6250,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2801
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-30T09:30:45.000Z",
+        "description": "ratthew the rat | dm for removal, credit or submission.",
+        "id": "1961723126158397440",
+        "is_identity_verified": false,
+        "location": "look under your bed ",
+        "most_recent_tweet_id": "2124004881144889511",
+        "name": "Rat",
+        "pinned_tweet_id": "2119054491563577418",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1961723126158397440/1777671654",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050329640502173697/LmVm9UQ1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15577,
+          "following_count": 97,
+          "like_count": 7886,
+          "listed_count": 72,
+          "media_count": 1988,
+          "tweet_count": 8782
+        },
+        "url": "",
+        "username": "RatInControl",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

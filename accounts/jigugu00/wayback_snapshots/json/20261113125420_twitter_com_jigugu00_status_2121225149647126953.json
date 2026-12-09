@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "News",
+          "id": "1046545033657081857",
+          "name": "News"
+        }
+      }
+    ],
+    "conversation_id": "2121225149647126953",
+    "created_at": "2026-11-13T12:54:20.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T13:54:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121225149647126953"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/pharman_lab/st…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/pharman_lab/status/2121078228668526900",
+          "start": 7,
+          "url": "https://t.co/8AHCEvSzQG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121225149647126953",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121078228668526900",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "致幻剂，测试 https://t.co/8AHCEvSzQG"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2121225149647126953",
+        "created_at": "2026-11-13T12:54:20.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:54:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121225149647126953"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/pharman_lab/st…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/pharman_lab/status/2121078228668526900",
+              "start": 7,
+              "url": "https://t.co/8AHCEvSzQG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121225149647126953",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121078228668526900",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "致幻剂，测试 https://t.co/8AHCEvSzQG"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1993304535121739776",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "News",
+              "id": "1046545033657081857",
+              "name": "News"
+            }
+          }
+        ],
+        "conversation_id": "2121078228668526900",
+        "created_at": "2026-11-13T03:10:32.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T04:10:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121078228668526900"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121078228668526900",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {},
+          "text": "ついに来るぞ、LSDが医薬品となる時代🌈\n\nドラッグカルチャー界隈がざわつきそうなニュースです。\n\nあのみんな大好きLSDが、全般性不安障害（GAD）の治療薬としてFDA承認を目指す段階に入ってきました。\n\nDefinium Therapeuticsが開発するLSD酒石酸塩「DT120 ODT」\n\nなんと、GADを対象とした2つの第3相試験で、両方とも主要評価項目を達成。\n\n効果量は0.81と0.64。\n\nこれはなかなか優秀かつ強烈な数字。\n\nかつてカウンターカルチャーやサイケデリック・ムーブメントの象徴だったLSDが、今度は製薬会社によって規格化され、臨床試験を突破し、医薬品として承認を狙っているんです。\n\nヒッピーたちが夢見たサイケデリックの時代が、まさか製薬企業の治験データとFDAの審査を経由して戻ってくるとは…\n\nLSDそのものが、ついに社会復帰どころか医療界デビューしちゃうかも🤭\n\n次はうつ病を対象とした第3相試験の結果が2027年に控えているそうです。\n\n歴史が動いている。\n世界的ですもんね。乗るしかない、このビッグウェーブに。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 29,
+          "impression_count": 9728,
+          "like_count": 148,
+          "quote_count": 5,
+          "reply_count": 2,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "ついに来るぞ、LSDが医薬品となる時代🌈\n\nドラッグカルチャー界隈がざわつきそうなニュースです。\n\nあのみんな大好きLSDが、全般性不安障害（GAD）の治療薬としてFDA承認を目指す段階に入ってきました。\n\nDefinium Therapeuticsが開発するLSD酒石酸塩「DT120 ODT」"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121225149647126953",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 948,
+          "following_count": 1126,
+          "like_count": 6065,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2709
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-25T13:04:48.000Z",
+        "description": "ハームリダクション・ヘルスケア・美容・バイオハック 等… 勝手に解説したいひと。一部で議論を呼ぶような題材を扱っております🧑‍🔬 医療業界のポジショントークなし🥼 専門は作用解析⚗️🔬💊 雇われ社長⚖️\n\n真実は文字の中にはない.紙そのものに深く,染み込ませてある🌈🚲️🍌🐒💨",
+        "id": "1993304535121739776",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2121223626011914533",
+        "name": "バイオハック 猿 🧪",
+        "pinned_tweet_id": "2117194208239026433",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1993304535121739776/1792048327",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074211447090155520/7QyDbzBL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1289,
+          "following_count": 1247,
+          "like_count": 28409,
+          "listed_count": 11,
+          "media_count": 1085,
+          "tweet_count": 9126
+        },
+        "url": "",
+        "username": "pharman_lab",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

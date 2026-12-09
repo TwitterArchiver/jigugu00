@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2116508904515338745",
+    "created_at": "2026-10-31T12:33:40.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T13:33:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116508904515338745"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/DEARENOuo/stat…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/DEARENOuo/status/2116473218336981310",
+          "start": 14,
+          "url": "https://t.co/Fn71ZiRcM7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116508904515338745",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116473218336981310",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "OvO可以表示自己格调小。 https://t.co/Fn71ZiRcM7"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2116508904515338745",
+        "created_at": "2026-10-31T12:33:40.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T13:33:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116508904515338745"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/DEARENOuo/stat…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/DEARENOuo/status/2116473218336981310",
+              "start": 14,
+              "url": "https://t.co/Fn71ZiRcM7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116508904515338745",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116473218336981310",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "OvO可以表示自己格调小。 https://t.co/Fn71ZiRcM7"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1284786748195659776",
+        "conversation_id": "2116473218336981310",
+        "created_at": "2026-10-31T10:11:52.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:11:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116473218336981310"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116473218336981310",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1597,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "下辈子当男的暗示自己的淡淡，我就说OVO ，代表我两个都是相同大小的。ovO 就是小大淡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2116508904515338745",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 922,
+          "following_count": 1098,
+          "like_count": 5730,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 2582
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-19T09:46:59.000Z",
+        "description": "@AAAAAPPOINT 理想型┊辣条音┊极致声控┊置顶不看 拉黑 聒噪┊不看生殖器 不线下 不视频 不约",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 0,
+                "username": "AAAAAPPOINT"
+              }
+            ]
+          }
+        },
+        "id": "1284786748195659776",
+        "is_identity_verified": false,
+        "location": "Kanagawa-ken, Japan",
+        "most_recent_tweet_id": "2116508060286067061",
+        "name": "声音焦虑患者",
+        "pinned_tweet_id": "2116158700721480165",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1284786748195659776/1773424890",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114388450262814720/1aUnBypg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1365,
+          "following_count": 3,
+          "like_count": 2530,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 704
+        },
+        "url": "",
+        "username": "DEARENOuo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

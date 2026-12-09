@@ -1,0 +1,419 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126516148720254976"
+      ],
+      "media_source_tweet_id": [
+        "2126516158618915200"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2126891418526580871",
+    "created_at": "2026-11-29T04:10:04.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T05:10:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126891418526580871"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1984956306130976769",
+          "start": 3,
+          "username": "HANROROck"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CiwuvZEGIQ",
+          "end": 106,
+          "expanded_url": "https://x.com/HANROROck/status/2126516158618915200/photo/1",
+          "media_key": "3_2126516148720254976",
+          "start": 83,
+          "url": "https://t.co/CiwuvZEGIQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126891418526580871",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2126516148720254976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6932
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126516158618915200",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HANROROck: 난 차라리 이렇게 테이블에서 tv 리모컨이랑 같이 찍은 투박한 메뉴 사진이\nAi 이미지 보다 10000배는 좋다..... https://t.co/CiwuvZEGIQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2182,
+        "media_key": "3_2126516148720254976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLnK6WaQAA9MzW.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2182,
+        "media_key": "3_2126516153497665536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLnLMJbwAA5i-G.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126516148720254976"
+          ],
+          "media_source_tweet_id": [
+            "2126516158618915200"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2126891418526580871",
+        "created_at": "2026-11-29T04:10:04.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T05:10:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126891418526580871"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1984956306130976769",
+              "start": 3,
+              "username": "HANROROck"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CiwuvZEGIQ",
+              "end": 106,
+              "expanded_url": "https://x.com/HANROROck/status/2126516158618915200/photo/1",
+              "media_key": "3_2126516148720254976",
+              "start": 83,
+              "url": "https://t.co/CiwuvZEGIQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126891418526580871",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2126516148720254976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6932
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126516158618915200",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HANROROck: 난 차라리 이렇게 테이블에서 tv 리모컨이랑 같이 찍은 투박한 메뉴 사진이\nAi 이미지 보다 10000배는 좋다..... https://t.co/CiwuvZEGIQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126516148720254976",
+            "3_2126516153497665536"
+          ]
+        },
+        "author_id": "1984956306130976769",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2126516158618915200",
+        "created_at": "2026-11-28T03:18:55.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T04:18:32.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126516059775947244",
+          "2126516158618915200"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CiwuvZEGIQ",
+              "end": 91,
+              "expanded_url": "https://x.com/HANROROck/status/2126516158618915200/photo/1",
+              "media_key": "3_2126516148720254976",
+              "start": 68,
+              "url": "https://t.co/CiwuvZEGIQ"
+            },
+            {
+              "display_url": "pic.x.com/CiwuvZEGIQ",
+              "end": 91,
+              "expanded_url": "https://x.com/HANROROck/status/2126516158618915200/photo/2",
+              "media_key": "3_2126516153497665536",
+              "start": 68,
+              "url": "https://t.co/CiwuvZEGIQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126516158618915200",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2126516148720254976"
+          },
+          {
+            "media_key": "3_2126516153497665536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 868,
+          "impression_count": 1166965,
+          "like_count": 37240,
+          "quote_count": 972,
+          "reply_count": 66,
+          "retweet_count": 6932
+        },
+        "reply_settings": "everyone",
+        "text": "난 차라리 이렇게 테이블에서 tv 리모컨이랑 같이 찍은 투박한 메뉴 사진이\nAi 이미지 보다 10000배는 좋다..... https://t.co/CiwuvZEGIQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126891418526580871",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1153,
+          "like_count": 6563,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 2944
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-02T12:10:50.000Z",
+        "description": "#똥깡4세 🫪👍 / 하이라이트 탭을 구경해 보셔요🥴✌️ / 🤙🏻 #블루레이디 #로기청원 / 광고•제품제공 문의는 DM 주세요 💌 / #로기리뷰 #로기후기 #로기제품제공 #로기체험단 #로기광고",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 0,
+                "tag": "똥깡4세"
+              },
+              {
+                "end": 42,
+                "start": 36,
+                "tag": "블루레이디"
+              },
+              {
+                "end": 48,
+                "start": 43,
+                "tag": "로기청원"
+              },
+              {
+                "end": 79,
+                "start": 74,
+                "tag": "로기리뷰"
+              },
+              {
+                "end": 85,
+                "start": 80,
+                "tag": "로기후기"
+              },
+              {
+                "end": 93,
+                "start": 86,
+                "tag": "로기제품제공"
+              },
+              {
+                "end": 100,
+                "start": 94,
+                "tag": "로기체험단"
+              },
+              {
+                "end": 106,
+                "start": 101,
+                "tag": "로기광고"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtu.be/ao8K4Bgzafs?si…",
+                "end": 23,
+                "expanded_url": "https://youtu.be/ao8K4Bgzafs?si=9-ZoP7M6hFsXfjdJ",
+                "start": 0,
+                "url": "https://t.co/DwnGEkm1KW"
+              }
+            ]
+          }
+        },
+        "id": "1984956306130976769",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126868544503882059",
+        "name": "로기 🎸",
+        "pinned_tweet_id": "2102751196838781267",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984956306130976769/1770869341",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984962819058733056/RpOEVVBB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4720,
+          "following_count": 2666,
+          "like_count": 18631,
+          "listed_count": 13,
+          "media_count": 1286,
+          "tweet_count": 22025
+        },
+        "url": "https://t.co/DwnGEkm1KW",
+        "username": "HANROROck",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

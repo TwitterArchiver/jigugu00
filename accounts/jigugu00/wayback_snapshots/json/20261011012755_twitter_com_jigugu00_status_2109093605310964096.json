@@ -1,0 +1,398 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "1129035372757827584",
+          "name": "Robotics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1129035372757827584",
+          "name": "Robotics"
+        }
+      }
+    ],
+    "conversation_id": "2109093605310964096",
+    "created_at": "2026-10-11T01:27:55.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T02:27:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109093605310964096"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "951576925138333698",
+          "start": 3,
+          "username": "SpookzRotten"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109093605310964096",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9705
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109005306990567470",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SpookzRotten: can we normalize having more robots like these instead of making creepy humanoid ones"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129035372757827584",
+              "name": "Robotics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129035372757827584",
+              "name": "Robotics"
+            }
+          }
+        ],
+        "conversation_id": "2109093605310964096",
+        "created_at": "2026-10-11T01:27:55.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T02:27:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109093605310964096"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "951576925138333698",
+              "start": 3,
+              "username": "SpookzRotten"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109093605310964096",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9705
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109005306990567470",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SpookzRotten: can we normalize having more robots like these instead of making creepy humanoid ones"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "951576925138333698",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129035372757827584",
+              "name": "Robotics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129035372757827584",
+              "name": "Robotics"
+            }
+          }
+        ],
+        "conversation_id": "2109005306990567470",
+        "created_at": "2026-10-10T19:37:03.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T20:37:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109005306990567470"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/WallStreetB0Ts…",
+              "end": 109,
+              "expanded_url": "https://twitter.com/WallStreetB0Ts/status/2108603404503388630",
+              "start": 86,
+              "url": "https://t.co/WpiAoVIbv7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109005306990567470",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3987,
+          "impression_count": 508892,
+          "like_count": 99159,
+          "quote_count": 60,
+          "reply_count": 128,
+          "retweet_count": 9705
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108603404503388630",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "can we normalize having more robots like these instead of making creepy humanoid ones https://t.co/WpiAoVIbv7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2109093605310964096",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 751,
+          "following_count": 954,
+          "like_count": 5060,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2350
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-01-11T22:09:53.000Z",
+        "description": "This place can help those\nwho are ready, but expect\nturmoil more than you are used to",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/SpookzRotten",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/SpookzRotten",
+                "start": 0,
+                "url": "https://t.co/fytTzn0rK1"
+              }
+            ]
+          }
+        },
+        "id": "951576925138333698",
+        "is_identity_verified": true,
+        "location": "some mansion somewhere idk",
+        "most_recent_tweet_id": "2109081541351485718",
+        "name": "Spookz",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/951576925138333698/1789104910",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105902610049855488/1EPfYG4H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6005,
+          "following_count": 30,
+          "like_count": 67886,
+          "listed_count": 7,
+          "media_count": 7226,
+          "tweet_count": 22201
+        },
+        "url": "https://t.co/fytTzn0rK1",
+        "username": "SpookzRotten",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

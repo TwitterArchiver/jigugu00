@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123732676154998784"
+      ],
+      "media_source_tweet_id": [
+        "2123732700444205373"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123791999124070865",
+    "created_at": "2026-11-20T14:54:05.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T15:54:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123791999124070865"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2013173895684333568",
+          "start": 3,
+          "username": "NaHaORIM_F"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/b6xztcMQkb",
+          "end": 75,
+          "expanded_url": "https://x.com/NaHaORIM_F/status/2123732700444205373/video/1",
+          "media_key": "13_2123732676154998784",
+          "start": 52,
+          "url": "https://t.co/b6xztcMQkb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123791999124070865",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "13_2123732676154998784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 372
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123732700444205373",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NaHaORIM_F: 뭔가 트윗 반응이 없어서 서치밴일지도 모르겠으니 똥좀 싸겠습니다 https://t.co/b6xztcMQkb"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15061,
+        "height": 720,
+        "media_key": "13_2123732676154998784",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123732676154998784/img/x3ilcnFKLrWB8Usg.jpg",
+        "public_metrics": {
+          "view_count": 17741
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123732676154998784/vid/avc1/354x270/nq5iuFFM7HK3PF1p.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123732676154998784/vid/avc1/472x360/D2A_T4npiGVpM80n.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123732676154998784/vid/avc1/944x720/DtUekmHIWgJWEsEj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123732676154998784/pl/LZcxmD3LVA2NBR1a.m3u8?v=837"
+          }
+        ],
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123732676154998784"
+          ],
+          "media_source_tweet_id": [
+            "2123732700444205373"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123791999124070865",
+        "created_at": "2026-11-20T14:54:05.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T15:54:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123791999124070865"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2013173895684333568",
+              "start": 3,
+              "username": "NaHaORIM_F"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/b6xztcMQkb",
+              "end": 75,
+              "expanded_url": "https://x.com/NaHaORIM_F/status/2123732700444205373/video/1",
+              "media_key": "13_2123732676154998784",
+              "start": 52,
+              "url": "https://t.co/b6xztcMQkb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123791999124070865",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2123732676154998784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 372
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123732700444205373",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NaHaORIM_F: 뭔가 트윗 반응이 없어서 서치밴일지도 모르겠으니 똥좀 싸겠습니다 https://t.co/b6xztcMQkb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123732676154998784"
+          ]
+        },
+        "author_id": "2013173895684333568",
+        "conversation_id": "2123732700444205373",
+        "created_at": "2026-11-20T10:58:27.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T11:58:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123732700444205373"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/b6xztcMQkb",
+              "end": 59,
+              "expanded_url": "https://x.com/NaHaORIM_F/status/2123732700444205373/video/1",
+              "media_key": "13_2123732676154998784",
+              "start": 36,
+              "url": "https://t.co/b6xztcMQkb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123732700444205373",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2123732676154998784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 240,
+          "impression_count": 48291,
+          "like_count": 1472,
+          "quote_count": 41,
+          "reply_count": 26,
+          "retweet_count": 372
+        },
+        "reply_settings": "everyone",
+        "text": "뭔가 트윗 반응이 없어서 서치밴일지도 모르겠으니 똥좀 싸겠습니다 https://t.co/b6xztcMQkb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2123791999124070865",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 943,
+          "following_count": 1122,
+          "like_count": 6224,
+          "listed_count": 0,
+          "media_count": 89,
+          "tweet_count": 2784
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-19T08:57:30.000Z",
+        "description": "간간히 작업방송하는 개씹레전드분탕물고기.\n충격적인 비주얼에 주의하세요\nhttps://t.co/0CapndJ2Ov",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "chzzk.naver.com/4cda3b584e616d…",
+                "end": 62,
+                "expanded_url": "https://chzzk.naver.com/4cda3b584e616df419576df916f605f7",
+                "start": 39,
+                "url": "https://t.co/0CapndJ2Ov"
+              }
+            ]
+          }
+        },
+        "id": "2013173895684333568",
+        "is_identity_verified": false,
+        "location": "바즈",
+        "most_recent_tweet_id": "2123775907156639865",
+        "name": "임뽀르메",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013173895684333568/1770534314",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097648978741587968/GIFMeBSa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153,
+          "following_count": 50,
+          "like_count": 3025,
+          "listed_count": 0,
+          "media_count": 61,
+          "tweet_count": 556
+        },
+        "url": "",
+        "username": "NaHaORIM_F",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

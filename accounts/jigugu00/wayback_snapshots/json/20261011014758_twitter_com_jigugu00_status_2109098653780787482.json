@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2109094490166509601",
+    "created_at": "2026-10-11T01:47:58.000Z",
+    "display_text_range": [
+      14,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T02:47:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109098653780787482"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2090691594127343616",
+          "start": 0,
+          "username": "lysander1359"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109098653780787482",
+    "in_reply_to_user_id": "2090691594127343616",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109095423071961538",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lysander1359 一口下去舒爽程度堪比颜面扫坟"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2109094490166509601",
+        "created_at": "2026-10-11T01:47:58.000Z",
+        "display_text_range": [
+          14,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T02:47:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109098653780787482"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2090691594127343616",
+              "start": 0,
+              "username": "lysander1359"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109098653780787482",
+        "in_reply_to_user_id": "2090691594127343616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109095423071961538",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lysander1359 一口下去舒爽程度堪比颜面扫坟"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090691594127343616",
+        "conversation_id": "2109094490166509601",
+        "created_at": "2026-10-11T01:35:08.000Z",
+        "display_text_range": [
+          10,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T02:35:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109095423071961538"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1883117066812882944",
+              "start": 0,
+              "username": "jigugu00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109095423071961538",
+        "in_reply_to_user_id": "1883117066812882944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109094490166509601",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jigugu00 打隔得打5分鐘"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2109098653780787482",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 751,
+          "following_count": 954,
+          "like_count": 5065,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2354
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T06:48:43.000Z",
+        "description": "☠🩸🚬💤☠\nISTP-T 谷歌豬夢男🐖🐖  20260921加入豬豬教  座標台灣 ftm/x 未hrt 很pass🤔泛性戀（？）重度消腫比綜合症 查成分互fo🥰 互關標準：是人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pighub.top",
+                "end": 23,
+                "expanded_url": "https://pighub.top/",
+                "start": 0,
+                "url": "https://t.co/TUluCKVTf9"
+              }
+            ]
+          }
+        },
+        "id": "2090691594127343616",
+        "is_identity_verified": false,
+        "location": "level-974",
+        "most_recent_tweet_id": "2109097442927149136",
+        "name": "Lysander",
+        "pinned_tweet_id": "2108670494681776157",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090691594127343616/1791579028",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108661394065469440/wXs2gNOz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 173,
+          "like_count": 8293,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 861
+        },
+        "url": "https://t.co/TUluCKVTf9",
+        "username": "lysander1359",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

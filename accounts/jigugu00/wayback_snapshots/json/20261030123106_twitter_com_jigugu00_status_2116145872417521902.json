@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2116135703541428491",
+    "created_at": "2026-10-30T12:31:06.000Z",
+    "display_text_range": [
+      8,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T13:31:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116145872417521902"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1954211015677313024",
+          "start": 0,
+          "username": "O_044_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116145872417521902",
+    "in_reply_to_user_id": "1954211015677313024",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116135703541428491",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@O_044_ 啊我操。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116135694695567360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4GM9rakAANkSR.jpg",
+        "width": 1448
+      },
+      {
+        "height": 645,
+        "media_key": "3_2116135694653665280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV4GM9hbMAAvqTC.jpg",
+        "width": 476
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2116135703541428491",
+        "created_at": "2026-10-30T12:31:06.000Z",
+        "display_text_range": [
+          8,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T13:31:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116145872417521902"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1954211015677313024",
+              "start": 0,
+              "username": "O_044_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116145872417521902",
+        "in_reply_to_user_id": "1954211015677313024",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116135703541428491",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@O_044_ 啊我操。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116135694695567360",
+            "3_2116135694653665280"
+          ]
+        },
+        "author_id": "1954211015677313024",
+        "conversation_id": "2116135703541428491",
+        "created_at": "2026-10-30T11:50:42.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T12:50:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116135703541428491"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1dmwacnxwW",
+              "end": 71,
+              "expanded_url": "https://x.com/O_044_/status/2116135703541428491/photo/1",
+              "media_key": "3_2116135694695567360",
+              "start": 48,
+              "url": "https://t.co/1dmwacnxwW"
+            },
+            {
+              "display_url": "pic.x.com/1dmwacnxwW",
+              "end": 71,
+              "expanded_url": "https://x.com/O_044_/status/2116135703541428491/photo/1",
+              "media_key": "3_2116135694653665280",
+              "start": 48,
+              "url": "https://t.co/1dmwacnxwW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116135703541428491",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116135694695567360"
+          },
+          {
+            "media_key": "3_2116135694653665280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 64,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "大家。我想接点这样的万圣节潦草qq人。定价五块。但是你愿意多给我可以多给我点。谁想约。有人吗。 https://t.co/1dmwacnxwW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2116145872417521902",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 897,
+          "following_count": 1056,
+          "like_count": 5614,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 2520
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T15:59:58.000Z",
+        "description": "自言自语@p1NRed1_A",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 4,
+                "username": "p1NRed1_A"
+              }
+            ]
+          }
+        },
+        "id": "1954211015677313024",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116140700932943991",
+        "name": "咕咚2",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954211015677313024/1754755860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115794718026235904/ZmTzN0XI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94,
+          "following_count": 26,
+          "like_count": 80,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 66
+        },
+        "url": "",
+        "username": "O_044_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2123775903629283706",
+    "created_at": "2026-11-20T13:50:07.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T14:50:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123775903629283706"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hm747474/statu…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/hm747474/status/2123703854542000230",
+          "start": 13,
+          "url": "https://t.co/raXdT4ppFj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123775903629283706",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123703854542000230",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "快进到一氧化二氢出幻觉。 https://t.co/raXdT4ppFj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2123703831037198337",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXjpYekbwAERGgo.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2123703841296404480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXjpZEya0AAjtPa.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2123775903629283706",
+        "created_at": "2026-11-20T13:50:07.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T14:50:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123775903629283706"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hm747474/statu…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/hm747474/status/2123703854542000230",
+              "start": 13,
+              "url": "https://t.co/raXdT4ppFj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123775903629283706",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123703854542000230",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "快进到一氧化二氢出幻觉。 https://t.co/raXdT4ppFj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123703831037198337",
+            "3_2123703841296404480"
+          ]
+        },
+        "author_id": "1812304729432838144",
+        "conversation_id": "2123703854542000230",
+        "created_at": "2026-11-20T09:03:50.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T10:03:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123703854542000230"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tPzLOg6V9K",
+              "end": 37,
+              "expanded_url": "https://x.com/hm747474/status/2123703854542000230/photo/1",
+              "media_key": "3_2123703831037198337",
+              "start": 14,
+              "url": "https://t.co/tPzLOg6V9K"
+            },
+            {
+              "display_url": "pic.x.com/tPzLOg6V9K",
+              "end": 37,
+              "expanded_url": "https://x.com/hm747474/status/2123703854542000230/photo/2",
+              "media_key": "3_2123703841296404480",
+              "start": 14,
+              "url": "https://t.co/tPzLOg6V9K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123703854542000230",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123703831037198337"
+          },
+          {
+            "media_key": "3_2123703841296404480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 379,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "你妈的阿莫西林都来了，好的 https://t.co/tPzLOg6V9K"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2123775903629283706",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 943,
+          "following_count": 1123,
+          "like_count": 6221,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2781
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-14T01:55:01.000Z",
+        "description": "OD自伤｜LGBTQ+全友好｜负能混乱会自相矛盾｜一个暮暮@Mumula379528｜第二人格@420huimu\n酷拉皮卡全肯定♡永远喜欢黄发神职人员眼镜\n喜欢温柔的人。会屏蔽观点不同的人 不喜欢我的请b",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 29,
+                "username": "Mumula379528"
+              },
+              {
+                "end": 56,
+                "start": 47,
+                "username": "420huimu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/huimu4201",
+                "end": 23,
+                "expanded_url": "https://ngl.link/huimu4201",
+                "start": 0,
+                "url": "https://t.co/oipIneyJSB"
+              }
+            ]
+          }
+        },
+        "id": "1812304729432838144",
+        "is_identity_verified": false,
+        "location": "提问箱",
+        "most_recent_tweet_id": "2123703864591618507",
+        "name": "回木",
+        "pinned_tweet_id": "2117650390892396614",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1812304729432838144/1742315179",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008334036159090688/E-dxw_RT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1002,
+          "following_count": 935,
+          "like_count": 46584,
+          "listed_count": 0,
+          "media_count": 257,
+          "tweet_count": 11162
+        },
+        "url": "https://t.co/oipIneyJSB",
+        "username": "hm747474",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

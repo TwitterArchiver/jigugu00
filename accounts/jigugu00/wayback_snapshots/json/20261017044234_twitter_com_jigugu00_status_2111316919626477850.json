@@ -1,0 +1,442 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Photography",
+          "id": "847869714860605440",
+          "name": "Photography"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Photography",
+          "id": "847869714860605440",
+          "name": "Photography"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      }
+    ],
+    "conversation_id": "2111316919626477850",
+    "created_at": "2026-10-17T04:42:34.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T05:42:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111316919626477850"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/akaringo_photo…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/akaringo_photo/status/2111293971695874461",
+          "start": 9,
+          "url": "https://t.co/ouC0NZcyg2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111316919626477850",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111293971695874461",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我操我喜欢这个。 https://t.co/ouC0NZcyg2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1366,
+        "media_key": "3_2111293928708390912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUzSpF0aQAAkFiK.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1362,
+        "media_key": "3_2111293928616120320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUzSpFeaUAAUOhT.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111293928691617792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUzSpFwaUAABzAJ.jpg",
+        "width": 1365
+      },
+      {
+        "height": 1362,
+        "media_key": "3_2111293928674873344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUzSpFsa0AAoEOe.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Photography",
+              "id": "847869714860605440",
+              "name": "Photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Photography",
+              "id": "847869714860605440",
+              "name": "Photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          }
+        ],
+        "conversation_id": "2111316919626477850",
+        "created_at": "2026-10-17T04:42:34.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T05:42:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111316919626477850"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/akaringo_photo…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/akaringo_photo/status/2111293971695874461",
+              "start": 9,
+              "url": "https://t.co/ouC0NZcyg2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111316919626477850",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111293971695874461",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我操我喜欢这个。 https://t.co/ouC0NZcyg2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111293928708390912",
+            "3_2111293928616120320",
+            "3_2111293928691617792",
+            "3_2111293928674873344"
+          ]
+        },
+        "author_id": "1959449438839349249",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Photography",
+              "id": "847869714860605440",
+              "name": "Photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Photography",
+              "id": "847869714860605440",
+              "name": "Photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          }
+        ],
+        "conversation_id": "2111293971695874461",
+        "created_at": "2026-10-17T03:11:23.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T04:11:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111293971695874461"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6MRClZpYcq",
+              "end": 59,
+              "expanded_url": "https://x.com/akaringo_photo/status/2111293971695874461/photo/1",
+              "media_key": "3_2111293928708390912",
+              "start": 36,
+              "url": "https://t.co/6MRClZpYcq"
+            },
+            {
+              "display_url": "pic.x.com/6MRClZpYcq",
+              "end": 59,
+              "expanded_url": "https://x.com/akaringo_photo/status/2111293971695874461/photo/1",
+              "media_key": "3_2111293928616120320",
+              "start": 36,
+              "url": "https://t.co/6MRClZpYcq"
+            },
+            {
+              "display_url": "pic.x.com/6MRClZpYcq",
+              "end": 59,
+              "expanded_url": "https://x.com/akaringo_photo/status/2111293971695874461/photo/1",
+              "media_key": "3_2111293928691617792",
+              "start": 36,
+              "url": "https://t.co/6MRClZpYcq"
+            },
+            {
+              "display_url": "pic.x.com/6MRClZpYcq",
+              "end": 59,
+              "expanded_url": "https://x.com/akaringo_photo/status/2111293971695874461/photo/1",
+              "media_key": "3_2111293928674873344",
+              "start": 36,
+              "url": "https://t.co/6MRClZpYcq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111293971695874461",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111293928708390912"
+          },
+          {
+            "media_key": "3_2111293928616120320"
+          },
+          {
+            "media_key": "3_2111293928691617792"
+          },
+          {
+            "media_key": "3_2111293928674873344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 30876,
+          "like_count": 162,
+          "quote_count": 2,
+          "reply_count": 9,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "20代女子、光の風景写真家です(⋆ᴗ͈ˬᴗ͈)”\n仲良くしてください！ https://t.co/6MRClZpYcq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2111316919626477850",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 759,
+          "following_count": 966,
+          "like_count": 5184,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2380
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-24T02:55:38.000Z",
+        "description": "日本の美しい自然や心ほどける\n一瞬の光を撮っています🕊🌎 \n見るだけで心がふっと軽くなるような\n癒やしの写真と言葉をお届けします🫧\nDM🙅🏻‍♀️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/landscape_riri…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/landscape_ririy?igsh=c2g1d3Vtc243MnZ6&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/r55grnJl1L"
+              }
+            ]
+          }
+        },
+        "id": "1959449438839349249",
+        "is_identity_verified": false,
+        "location": "写真家📷 Japan Akita🇯🇵 ",
+        "most_recent_tweet_id": "2111316047639032081",
+        "name": "Akari┊︎Landscape photographer",
+        "pinned_tweet_id": "2111030583673659455",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1959449438839349249/1791078332",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106668897424568322/UDhlG4jn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3150,
+          "following_count": 785,
+          "like_count": 20055,
+          "listed_count": 20,
+          "media_count": 137,
+          "tweet_count": 1316
+        },
+        "url": "https://t.co/r55grnJl1L",
+        "username": "akaringo_photo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

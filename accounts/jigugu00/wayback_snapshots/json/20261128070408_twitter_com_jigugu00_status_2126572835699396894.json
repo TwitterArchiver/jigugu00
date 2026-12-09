@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126329134037274833",
+    "created_at": "2026-11-28T07:04:08.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T08:04:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126572835699396894"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "714526440218304512",
+          "start": 0,
+          "username": "servernaya_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126572835699396894",
+    "in_reply_to_user_id": "714526440218304512",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126329134037274833",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@servernaya_ 我全家都想要"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126329134037274833",
+        "created_at": "2026-11-28T07:04:08.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:04:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126572835699396894"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "714526440218304512",
+              "start": 0,
+              "username": "servernaya_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126572835699396894",
+        "in_reply_to_user_id": "714526440218304512",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126329134037274833",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@servernaya_ 我全家都想要"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "714526440218304512",
+        "conversation_id": "2126329134037274833",
+        "created_at": "2026-11-27T14:55:45.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:55:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126329134037274833"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126329134037274833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 3712,
+          "like_count": 75,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不可置信、在活着的时候买到LSD了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126572835699396894",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 946,
+          "following_count": 1129,
+          "like_count": 6427,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 2891
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-03-28T18:55:53.000Z",
+        "description": "⬆️诗人，剑客，哲学家，空气力学的先驱者\n💊改性辣椒素，致幻剂爱好者",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/anna3141",
+                "end": 23,
+                "expanded_url": "https://ngl.link/anna3141",
+                "start": 0,
+                "url": "https://t.co/uwdWt8mqHV"
+              }
+            ]
+          }
+        },
+        "id": "714526440218304512",
+        "is_identity_verified": false,
+        "location": "北京精神卫生所",
+        "most_recent_tweet_id": "2126531879889440952",
+        "name": "Anna Berglund",
+        "pinned_tweet_id": "2085411742293852191",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/714526440218304512/1793056182",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120529277485817856/66GslObB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 231,
+          "like_count": 5455,
+          "listed_count": 0,
+          "media_count": 147,
+          "tweet_count": 1232
+        },
+        "url": "https://t.co/uwdWt8mqHV",
+        "username": "servernaya_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

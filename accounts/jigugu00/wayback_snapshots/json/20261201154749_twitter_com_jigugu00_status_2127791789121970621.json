@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127417914316013569"
+      ],
+      "media_source_tweet_id": [
+        "2127417931932025236"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2127791789121970621",
+    "created_at": "2026-12-01T15:47:49.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T16:47:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127791789121970621"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "885958188889255936",
+          "start": 3,
+          "username": "maggieM_mm"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KVwWUaQJyq",
+          "end": 95,
+          "expanded_url": "https://x.com/maggieM_mm/status/2127417931932025236/photo/1",
+          "media_key": "3_2127417914316013569",
+          "start": 72,
+          "url": "https://t.co/KVwWUaQJyq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127791789121970621",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127417914316013569"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6843
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127417931932025236",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @maggieM_mm: 我们生在不同的国家，拥有不同的肤色，不同的文化，不同的语言，但我们的性别是一样的。忘掉母亲的国家终会走向覆灭。 https://t.co/KVwWUaQJyq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1692,
+        "media_key": "3_2127417914316013569",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYYbUk-bwAEOY_-.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127417914316013569"
+          ],
+          "media_source_tweet_id": [
+            "2127417931932025236"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2127791789121970621",
+        "created_at": "2026-12-01T15:47:49.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T16:47:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127791789121970621"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "885958188889255936",
+              "start": 3,
+              "username": "maggieM_mm"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KVwWUaQJyq",
+              "end": 95,
+              "expanded_url": "https://x.com/maggieM_mm/status/2127417931932025236/photo/1",
+              "media_key": "3_2127417914316013569",
+              "start": 72,
+              "url": "https://t.co/KVwWUaQJyq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127791789121970621",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127417914316013569"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6843
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127417931932025236",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @maggieM_mm: 我们生在不同的国家，拥有不同的肤色，不同的文化，不同的语言，但我们的性别是一样的。忘掉母亲的国家终会走向覆灭。 https://t.co/KVwWUaQJyq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127417914316013569"
+          ]
+        },
+        "author_id": "885958188889255936",
+        "conversation_id": "2127417931932025236",
+        "created_at": "2026-11-30T15:02:15.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:02:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127417931932025236"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KVwWUaQJyq",
+              "end": 79,
+              "expanded_url": "https://x.com/maggieM_mm/status/2127417931932025236/photo/1",
+              "media_key": "3_2127417914316013569",
+              "start": 56,
+              "url": "https://t.co/KVwWUaQJyq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127417931932025236",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127417914316013569"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1961,
+          "impression_count": 425262,
+          "like_count": 41255,
+          "quote_count": 91,
+          "reply_count": 100,
+          "retweet_count": 6843
+        },
+        "reply_settings": "everyone",
+        "text": "我们生在不同的国家，拥有不同的肤色，不同的文化，不同的语言，但我们的性别是一样的。忘掉母亲的国家终会走向覆灭。 https://t.co/KVwWUaQJyq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2127791789121970621",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 953,
+          "following_count": 1154,
+          "like_count": 6651,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 2973
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-14T20:24:27.000Z",
+        "description": "行到水穷处  坐看云起时",
+        "id": "885958188889255936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127720649082958171",
+        "name": "maggieM",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/885958188889255936/1785852480",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084657672922791936/sApWQY-A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 344,
+          "following_count": 73,
+          "like_count": 1065,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 880
+        },
+        "url": "",
+        "username": "maggieM_mm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

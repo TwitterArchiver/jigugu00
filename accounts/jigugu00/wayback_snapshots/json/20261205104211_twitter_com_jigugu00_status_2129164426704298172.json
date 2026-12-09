@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2129164426704298172",
+    "created_at": "2026-12-05T10:42:11.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T11:42:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129164426704298172"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2075920225988726784",
+          "start": 3,
+          "username": "nodoubtkpgoing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129164426704298172",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 375
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129074367674105990",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nodoubtkpgoing: 세상에 누가 친구를 허리에서부터 쓸어 안아요?"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2129164426704298172",
+        "created_at": "2026-12-05T10:42:11.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T11:42:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129164426704298172"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2075920225988726784",
+              "start": 3,
+              "username": "nodoubtkpgoing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129164426704298172",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 375
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129074367674105990",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nodoubtkpgoing: 세상에 누가 친구를 허리에서부터 쓸어 안아요?"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075920225988726784",
+        "conversation_id": "2129074367674105990",
+        "created_at": "2026-12-05T04:44:20.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T05:44:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129074367674105990"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/madokacupcakw/…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/madokacupcakw/status/2128997465886011612",
+              "start": 26,
+              "url": "https://t.co/gJFnAkdRoy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129074367674105990",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 155,
+          "impression_count": 20412,
+          "like_count": 1753,
+          "quote_count": 23,
+          "reply_count": 2,
+          "retweet_count": 375
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128997465886011612",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "세상에 누가 친구를 허리에서부터 쓸어 안아요? https://t.co/gJFnAkdRoy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2129164426704298172",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 957,
+          "following_count": 1163,
+          "like_count": 6785,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 3025
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-11T12:33:44.000Z",
+        "description": "일단 해 / 백합주력계정",
+        "id": "2075920225988726784",
+        "is_identity_verified": false,
+        "location": "20↑ / 블언블 자유 / AI, repost🚫",
+        "most_recent_tweet_id": "2129163915582161112",
+        "name": "단해",
+        "pinned_tweet_id": "2129082185227595909",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124384168742412288/8BBEoK1j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 224,
+          "following_count": 145,
+          "like_count": 4287,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 1924
+        },
+        "url": "",
+        "username": "nodoubtkpgoing",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111749129731022848"
+      ],
+      "media_source_tweet_id": [
+        "2111749139440791877"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "Undertale",
+          "id": "1057622481396068352",
+          "name": "Undertale"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Undertale",
+          "id": "1057622481396068352",
+          "name": "Undertale"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      }
+    ],
+    "conversation_id": "2112003999557902557",
+    "created_at": "2026-10-19T02:12:47.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T03:12:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112003999557902557"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "577089024",
+          "start": 3,
+          "username": "GTcockroach"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZODdDy0sIC",
+          "end": 50,
+          "expanded_url": "https://x.com/GTcockroach/status/2111749139440791877/photo/1",
+          "media_key": "3_2111749129731022848",
+          "start": 27,
+          "url": "https://t.co/ZODdDy0sIC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112003999557902557",
+    "lang": "no",
+    "media_metadata": [
+      {
+        "media_key": "3_2111749129731022848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2677
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111749139440791877",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GTcockroach: Deltarune https://t.co/ZODdDy0sIC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1823,
+        "media_key": "3_2111749129731022848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5wpRxboAAnu42.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111749129731022848"
+          ],
+          "media_source_tweet_id": [
+            "2111749139440791877"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2112003999557902557",
+        "created_at": "2026-10-19T02:12:47.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T03:12:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112003999557902557"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "577089024",
+              "start": 3,
+              "username": "GTcockroach"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZODdDy0sIC",
+              "end": 50,
+              "expanded_url": "https://x.com/GTcockroach/status/2111749139440791877/photo/1",
+              "media_key": "3_2111749129731022848",
+              "start": 27,
+              "url": "https://t.co/ZODdDy0sIC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112003999557902557",
+        "lang": "no",
+        "media_metadata": [
+          {
+            "media_key": "3_2111749129731022848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2677
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111749139440791877",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GTcockroach: Deltarune https://t.co/ZODdDy0sIC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111749129731022848"
+          ]
+        },
+        "author_id": "577089024",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2111749139440791877",
+        "created_at": "2026-10-18T09:20:03.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T10:20:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111749139440791877"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZODdDy0sIC",
+              "end": 33,
+              "expanded_url": "https://x.com/GTcockroach/status/2111749139440791877/photo/1",
+              "media_key": "3_2111749129731022848",
+              "start": 10,
+              "url": "https://t.co/ZODdDy0sIC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111749139440791877",
+        "lang": "no",
+        "media_metadata": [
+          {
+            "media_key": "3_2111749129731022848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1492,
+          "impression_count": 90201,
+          "like_count": 16803,
+          "quote_count": 33,
+          "reply_count": 21,
+          "retweet_count": 2677
+        },
+        "reply_settings": "everyone",
+        "text": "Deltarune https://t.co/ZODdDy0sIC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2112003999557902557",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 793,
+          "following_count": 1003,
+          "like_count": 5399,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2451
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-05-11T09:57:33.000Z",
+        "description": "*Commission Close* Bluesky https://t.co/ErE3qKNsa2 Facebook https://t.co/NxOD1Arw22",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/gtcock…",
+                "end": 50,
+                "expanded_url": "https://bsky.app/profile/gtcockroach.bsky.social",
+                "start": 27,
+                "url": "https://t.co/ErE3qKNsa2"
+              },
+              {
+                "display_url": "facebook.com/malangsab.mepe…",
+                "end": 83,
+                "expanded_url": "https://www.facebook.com/malangsab.mepeek",
+                "start": 60,
+                "url": "https://t.co/NxOD1Arw22"
+              }
+            ]
+          }
+        },
+        "id": "577089024",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111788367797227855",
+        "name": "MLS ( Malangsab )",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/577089024/1651135758",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1809862736169562112/pBXyjgQF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3676,
+          "following_count": 175,
+          "like_count": 207,
+          "listed_count": 17,
+          "media_count": 484,
+          "tweet_count": 966
+        },
+        "url": "",
+        "username": "GTcockroach",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

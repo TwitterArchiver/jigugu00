@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2118638009436496267",
+    "created_at": "2026-11-06T09:33:58.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T10:33:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118638009436496267"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/upiupisyo/stat…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/upiupisyo/status/2118298530359996795",
+          "start": 5,
+          "url": "https://t.co/eigavRScAa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118638009436496267",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118298530359996795",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "严肃od https://t.co/eigavRScAa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2118211347347570688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWVl_2XagAA3Ykg.jpg",
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2118638009436496267",
+        "created_at": "2026-11-06T09:33:58.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T10:33:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118638009436496267"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/upiupisyo/stat…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/upiupisyo/status/2118298530359996795",
+              "start": 5,
+              "url": "https://t.co/eigavRScAa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118638009436496267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118298530359996795",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "严肃od https://t.co/eigavRScAa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118211347347570688"
+          ]
+        },
+        "author_id": "1846490343631724544",
+        "conversation_id": "2118298530359996795",
+        "created_at": "2026-11-05T11:05:00.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:05:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118298530359996795"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/a2QL8O1Tym",
+              "end": 36,
+              "expanded_url": "https://x.com/upiupisyo/status/2118298530359996795/photo/1",
+              "media_key": "3_2118211347347570688",
+              "start": 13,
+              "url": "https://t.co/a2QL8O1Tym"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118298530359996795",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118211347347570688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 453,
+          "impression_count": 93240,
+          "like_count": 11266,
+          "quote_count": 22,
+          "reply_count": 5,
+          "retweet_count": 836
+        },
+        "reply_settings": "everyone",
+        "text": "1回1錠じゃ足りない💊🐹 https://t.co/a2QL8O1Tym"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2118638009436496267",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 937,
+          "following_count": 1112,
+          "like_count": 5852,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 2624
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-16T09:56:32.000Z",
+        "description": "イラストを描いています。お仕事募集中です。ゲームが大好き🎮ぬいぐるみ🧸ハムスター🐹も大好きです🌱余白にいっぱいの想いをのせて、ちいちゃい絵を描きます🎨upiupisyo@gmail.com LINEスタンプ▶︎https://t.co/4wgLk3jUAX",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.gd/lZHkO",
+                "end": 128,
+                "expanded_url": "https://x.gd/lZHkO",
+                "start": 105,
+                "url": "https://t.co/4wgLk3jUAX"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/upiupisyo",
+                "end": 23,
+                "expanded_url": "https://lit.link/upiupisyo",
+                "start": 0,
+                "url": "https://t.co/fKQSXQO2np"
+              }
+            ]
+          }
+        },
+        "id": "1846490343631724544",
+        "is_identity_verified": false,
+        "location": "お仕事のご依頼はリンクからどうぞ",
+        "most_recent_tweet_id": "2118563022478446946",
+        "name": "ｼｮｯﾄ‼︎",
+        "pinned_tweet_id": "2113148595754946854",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1846490343631724544/1764244388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1883843947119964160/CDQFyPws_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21165,
+          "following_count": 381,
+          "like_count": 14880,
+          "listed_count": 98,
+          "media_count": 2605,
+          "tweet_count": 5479
+        },
+        "url": "https://t.co/fKQSXQO2np",
+        "username": "upiupisyo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

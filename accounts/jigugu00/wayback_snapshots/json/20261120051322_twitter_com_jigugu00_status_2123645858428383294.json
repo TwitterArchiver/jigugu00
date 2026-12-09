@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123080642061901824"
+      ],
+      "media_source_tweet_id": [
+        "2123080658537111901"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2123645858428383294",
+    "created_at": "2026-11-20T05:13:22.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T06:13:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123645858428383294"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1331931331698126854",
+          "start": 3,
+          "username": "themianoo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rFbE9gqqMx",
+          "end": 51,
+          "expanded_url": "https://x.com/themianoo/status/2123080658537111901/photo/1",
+          "media_key": "3_2123080642061901824",
+          "start": 28,
+          "url": "https://t.co/rFbE9gqqMx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123645858428383294",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123080642061901824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 145
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123080658537111901",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @themianoo: 盘点gpt的神级救场瞬间 https://t.co/rFbE9gqqMx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1389,
+        "media_key": "3_2123080642061901824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXaymGuboAAHy1M.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1457,
+        "media_key": "3_2123080651570286592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXaymqJaEAAk8Y9.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123080642061901824"
+          ],
+          "media_source_tweet_id": [
+            "2123080658537111901"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2123645858428383294",
+        "created_at": "2026-11-20T05:13:22.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T06:13:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123645858428383294"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1331931331698126854",
+              "start": 3,
+              "username": "themianoo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rFbE9gqqMx",
+              "end": 51,
+              "expanded_url": "https://x.com/themianoo/status/2123080658537111901/photo/1",
+              "media_key": "3_2123080642061901824",
+              "start": 28,
+              "url": "https://t.co/rFbE9gqqMx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123645858428383294",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123080642061901824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 145
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123080658537111901",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @themianoo: 盘点gpt的神级救场瞬间 https://t.co/rFbE9gqqMx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123080642061901824",
+            "3_2123080651570286592"
+          ]
+        },
+        "author_id": "1331931331698126854",
+        "conversation_id": "2123080658537111901",
+        "created_at": "2026-11-18T15:47:28.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T16:47:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123080658537111901"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rFbE9gqqMx",
+              "end": 36,
+              "expanded_url": "https://x.com/themianoo/status/2123080658537111901/photo/1",
+              "media_key": "3_2123080642061901824",
+              "start": 13,
+              "url": "https://t.co/rFbE9gqqMx"
+            },
+            {
+              "display_url": "pic.x.com/rFbE9gqqMx",
+              "end": 36,
+              "expanded_url": "https://x.com/themianoo/status/2123080658537111901/photo/2",
+              "media_key": "3_2123080651570286592",
+              "start": 13,
+              "url": "https://t.co/rFbE9gqqMx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123080658537111901",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123080642061901824"
+          },
+          {
+            "media_key": "3_2123080651570286592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 423,
+          "impression_count": 875613,
+          "like_count": 4320,
+          "quote_count": 32,
+          "reply_count": 154,
+          "retweet_count": 145
+        },
+        "reply_settings": "everyone",
+        "text": "盘点gpt的神级救场瞬间 https://t.co/rFbE9gqqMx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2123645858428383294",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 1121,
+          "like_count": 6179,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2764
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-26T12:02:41.000Z",
+        "description": "严肃学习AI，未来一片光明",
+        "id": "1331931331698126854",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2123643771623788986",
+        "name": "Mian🍜",
+        "pinned_tweet_id": "2123622423337603252",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1331931331698126854/1794847163",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116195644696346624/2le7vutk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17616,
+          "following_count": 17349,
+          "like_count": 29646,
+          "listed_count": 29,
+          "media_count": 311,
+          "tweet_count": 20177
+        },
+        "url": "",
+        "username": "themianoo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

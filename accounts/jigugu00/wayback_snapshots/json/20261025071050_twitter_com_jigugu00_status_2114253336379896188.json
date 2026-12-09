@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2114253336379896188",
+    "created_at": "2026-10-25T07:10:50.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T08:10:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114253336379896188"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1487681660749369347",
+          "start": 3,
+          "username": "salemscrucible"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114253336379896188",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1263
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114076153178968235",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @salemscrucible: so just realized this sorta implies i’m putting a  carrot up my ass. that’s not the plan. guys, that is Not the plan"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2114253336379896188",
+        "created_at": "2026-10-25T07:10:50.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:10:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114253336379896188"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1487681660749369347",
+              "start": 3,
+              "username": "salemscrucible"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114253336379896188",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1263
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114076153178968235",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @salemscrucible: so just realized this sorta implies i’m putting a  carrot up my ass. that’s not the plan. guys, that is Not the plan"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1487681660749369347",
+        "conversation_id": "2114076153178968235",
+        "created_at": "2026-10-24T19:26:47.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T20:26:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114076153178968235"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/salemscrucible…",
+              "end": 140,
+              "expanded_url": "https://twitter.com/salemscrucible/status/2114049488499462412",
+              "start": 117,
+              "url": "https://t.co/0geEw0sSUR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114076153178968235",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 655,
+          "impression_count": 276350,
+          "like_count": 41526,
+          "quote_count": 24,
+          "reply_count": 74,
+          "retweet_count": 1263
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114049488499462412",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "so just realized this sorta implies i’m putting a  carrot up my ass. that’s not the plan. guys, that is Not the plan https://t.co/0geEw0sSUR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2114253336379896188",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 802,
+          "following_count": 1008,
+          "like_count": 5585,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 2506
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-30T06:58:55.000Z",
+        "description": "✮ ⋆ ˚｡𖦹 ⋆｡°✩ | diary",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "salscastle.straw.page",
+                "end": 23,
+                "expanded_url": "http://salscastle.straw.page",
+                "start": 0,
+                "url": "https://t.co/pPReZ4M36b"
+              }
+            ]
+          }
+        },
+        "id": "1487681660749369347",
+        "is_identity_verified": false,
+        "location": "they/she, 22",
+        "most_recent_tweet_id": "2114247864910238163",
+        "name": "salem ִ ࣪𖤐.ᐟ",
+        "pinned_tweet_id": "2059810787724804361",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1487681660749369347/1791607769",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067019177664401408/DdWZPvFe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2585,
+          "following_count": 1431,
+          "like_count": 132048,
+          "listed_count": 43,
+          "media_count": 3256,
+          "tweet_count": 15571
+        },
+        "url": "https://t.co/pPReZ4M36b",
+        "username": "salemscrucible",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

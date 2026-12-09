@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126239876073107461",
+    "created_at": "2026-11-27T09:01:04.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T10:01:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126239876073107461"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2079234745888894976",
+          "start": 3,
+          "username": "Sineptnn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126239876073107461",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1658
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125737853015753052",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "RT @Sineptnn: 有个小虫子在你身上乱爬后面还连着一个猪，你也会吓得大叫的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126239876073107461",
+        "created_at": "2026-11-27T09:01:04.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:01:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126239876073107461"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2079234745888894976",
+              "start": 3,
+              "username": "Sineptnn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126239876073107461",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1658
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125737853015753052",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "RT @Sineptnn: 有个小虫子在你身上乱爬后面还连着一个猪，你也会吓得大叫的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079234745888894976",
+        "conversation_id": "2125737853015753052",
+        "created_at": "2026-11-25T23:46:13.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T00:46:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125737853015753052"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/cascadhere/sta…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/cascadhere/status/2125653330957349145",
+              "start": 29,
+              "url": "https://t.co/gihS7ilJWN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125737853015753052",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 405,
+          "impression_count": 303230,
+          "like_count": 17668,
+          "quote_count": 203,
+          "reply_count": 0,
+          "retweet_count": 1658
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125653330957349145",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "有个小虫子在你身上乱爬后面还连着一个猪，你也会吓得大叫的 https://t.co/gihS7ilJWN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126239876073107461",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 946,
+          "following_count": 1128,
+          "like_count": 6369,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 2865
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-20T16:00:39.000Z",
+        "description": "真正有骨气的男人是不会从女人胯下爬出来获得生命的，又不敢自裁又要叫骂，会不会太没出息啦🤣",
+        "id": "2079234745888894976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126224893310300179",
+        "name": "Sinept",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122728737267679235/-IuapDMs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 9,
+          "like_count": 1380,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 1337
+        },
+        "url": "",
+        "username": "Sineptnn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

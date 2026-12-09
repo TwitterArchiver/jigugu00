@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2116484949574336955",
+    "created_at": "2026-10-31T10:58:29.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T11:58:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116484949574336955"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/NORI_05241111/…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/NORI_05241111/status/2116472349734342688",
+          "start": 3,
+          "url": "https://t.co/vMxq6nhZyH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116484949574336955",
+    "lang": "art",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116472349734342688",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "😢😢 https://t.co/vMxq6nhZyH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2116472302812737536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV84WIobMAAX3QI.jpg",
+        "width": 266
+      },
+      {
+        "height": 3789,
+        "media_key": "3_2116472316955869184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV84W9UaQAAkzK4.jpg",
+        "width": 936
+      },
+      {
+        "height": 1620,
+        "media_key": "3_2116472330453188608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV84XvmbAAAEb_A.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1524,
+        "media_key": "3_2116472339508658176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV84YRVagAAM5nu.jpg",
+        "width": 1118
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2116484949574336955",
+        "created_at": "2026-10-31T10:58:29.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:58:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116484949574336955"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/NORI_05241111/…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/NORI_05241111/status/2116472349734342688",
+              "start": 3,
+              "url": "https://t.co/vMxq6nhZyH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116484949574336955",
+        "lang": "art",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116472349734342688",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "😢😢 https://t.co/vMxq6nhZyH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116472302812737536",
+            "3_2116472316955869184",
+            "3_2116472330453188608",
+            "3_2116472339508658176"
+          ]
+        },
+        "author_id": "1883327848074846208",
+        "conversation_id": "2116472349734342688",
+        "created_at": "2026-10-31T10:08:24.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:08:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116472349734342688"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/T8YqDll38x",
+              "end": 168,
+              "expanded_url": "https://x.com/NORI_05241111/status/2116472349734342688/photo/1",
+              "media_key": "3_2116472302812737536",
+              "start": 145,
+              "url": "https://t.co/T8YqDll38x"
+            },
+            {
+              "display_url": "pic.x.com/T8YqDll38x",
+              "end": 168,
+              "expanded_url": "https://x.com/NORI_05241111/status/2116472349734342688/photo/1",
+              "media_key": "3_2116472316955869184",
+              "start": 145,
+              "url": "https://t.co/T8YqDll38x"
+            },
+            {
+              "display_url": "pic.x.com/T8YqDll38x",
+              "end": 168,
+              "expanded_url": "https://x.com/NORI_05241111/status/2116472349734342688/photo/1",
+              "media_key": "3_2116472330453188608",
+              "start": 145,
+              "url": "https://t.co/T8YqDll38x"
+            },
+            {
+              "display_url": "pic.x.com/T8YqDll38x",
+              "end": 168,
+              "expanded_url": "https://x.com/NORI_05241111/status/2116472349734342688/photo/1",
+              "media_key": "3_2116472339508658176",
+              "start": 145,
+              "url": "https://t.co/T8YqDll38x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116472349734342688",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116472302812737536"
+          },
+          {
+            "media_key": "3_2116472316955869184"
+          },
+          {
+            "media_key": "3_2116472330453188608"
+          },
+          {
+            "media_key": "3_2116472339508658176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 350,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "请帮帮我，这是我最后的求助。\n如果没有人的话我会选择去死的道路。\n因为这些让我太焦虑了。未知的未来好可怕。\n我不知道你们能不能看见长条 。但是我只能撕开自己伤疤漏出来给大家看，我保证这些都是真的 \n我不说如果是假的全家死完，对我家里人，对我弟弟来说太温柔了\n如果是假的我直播吞一千根针 。 https://t.co/T8YqDll38x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2116484949574336955",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 1082,
+          "like_count": 5702,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 2564
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-26T01:35:34.000Z",
+        "description": "对不起，再见",
+        "id": "1883327848074846208",
+        "is_identity_verified": false,
+        "location": "离你0.2km",
+        "most_recent_tweet_id": "2116484128426385881",
+        "name": "物语の亡魂6.0",
+        "pinned_tweet_id": "2112568786876588209",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883327848074846208/1766035503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114056852510273536/ViXI6Jkt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 87,
+          "following_count": 49,
+          "like_count": 45,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 119
+        },
+        "url": "",
+        "username": "NORI_05241111",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

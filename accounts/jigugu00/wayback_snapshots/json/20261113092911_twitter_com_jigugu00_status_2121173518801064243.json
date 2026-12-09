@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2120648937824542720"
+      ],
+      "media_source_tweet_id": [
+        "2120648950151606782"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2121173518801064243",
+    "created_at": "2026-11-13T09:29:11.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T10:29:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121173518801064243"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2070249402577436673",
+          "start": 3,
+          "username": "noidstraydog"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/G6mcaLkecV",
+          "end": 41,
+          "expanded_url": "https://x.com/noidstraydog/status/2120648950151606782/photo/1",
+          "media_key": "16_2120648937824542720",
+          "start": 18,
+          "url": "https://t.co/G6mcaLkecV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121173518801064243",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "16_2120648937824542720"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1757
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120648950151606782",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @noidstraydog: https://t.co/G6mcaLkecV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 600,
+        "media_key": "16_2120648937824542720",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HW4O-ShXYAANZKv.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HW4O-ShXYAANZKv.mp4"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2120648937824542720"
+          ],
+          "media_source_tweet_id": [
+            "2120648950151606782"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2121173518801064243",
+        "created_at": "2026-11-13T09:29:11.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T10:29:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121173518801064243"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2070249402577436673",
+              "start": 3,
+              "username": "noidstraydog"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/G6mcaLkecV",
+              "end": 41,
+              "expanded_url": "https://x.com/noidstraydog/status/2120648950151606782/photo/1",
+              "media_key": "16_2120648937824542720",
+              "start": 18,
+              "url": "https://t.co/G6mcaLkecV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121173518801064243",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2120648937824542720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1757
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120648950151606782",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @noidstraydog: https://t.co/G6mcaLkecV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2120648937824542720"
+          ]
+        },
+        "author_id": "2070249402577436673",
+        "conversation_id": "2120648950151606782",
+        "created_at": "2026-11-11T22:44:44.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T23:44:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120648950151606782"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/G6mcaLkecV",
+              "end": 23,
+              "expanded_url": "https://x.com/noidstraydog/status/2120648950151606782/photo/1",
+              "media_key": "16_2120648937824542720",
+              "start": 0,
+              "url": "https://t.co/G6mcaLkecV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120648950151606782",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2120648937824542720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1403,
+          "impression_count": 63230,
+          "like_count": 8232,
+          "quote_count": 48,
+          "reply_count": 28,
+          "retweet_count": 1757
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/G6mcaLkecV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121173518801064243",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1126,
+          "like_count": 6038,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 2701
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-25T20:56:37.000Z",
+        "description": "she/her, 21 años - 🏳️‍⚧️ 05/nov/26💉\n\npart of the 3rd group dog\n\nThis old dog ain't about to forget",
+        "id": "2070249402577436673",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121152314316656838",
+        "name": "#include = paranoid stray dog",
+        "pinned_tweet_id": "2120906277882642746",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070249402577436673/1790572048",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121000707830542336/gUAF_p7n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 278,
+          "following_count": 208,
+          "like_count": 36868,
+          "listed_count": 2,
+          "media_count": 1168,
+          "tweet_count": 10025
+        },
+        "url": "",
+        "username": "noidstraydog",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123710107121020928"
+      ],
+      "media_source_tweet_id": [
+        "2123710120114917619"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2124060294599340406",
+    "created_at": "2026-11-21T08:40:12.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T09:40:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124060294599340406"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 24,
+          "start": 12,
+          "tag": "OMORIFANART"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2027420117399949312",
+          "start": 3,
+          "username": "4423_C"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tosMIdSQfe",
+          "end": 52,
+          "expanded_url": "https://x.com/4423_C/status/2123710120114917619/photo/1",
+          "media_key": "3_2123710107121020928",
+          "start": 29,
+          "url": "https://t.co/tosMIdSQfe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124060294599340406",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2123710107121020928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 140
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123710120114917619",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @4423_C: #OMORIFANART \n反射 https://t.co/tosMIdSQfe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123710107121020928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXjvFyza8AAvtjF.jpg",
+        "width": 1256
+      },
+      {
+        "height": 1500,
+        "media_key": "16_2123710107116818432",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXjvFyya0AAAvs1.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXjvFyya0AAAvs1.mp4"
+          }
+        ],
+        "width": 800
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123710107154591744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXjvFy7bMAAq9s6.jpg",
+        "width": 388
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123710107121020928"
+          ],
+          "media_source_tweet_id": [
+            "2123710120114917619"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2124060294599340406",
+        "created_at": "2026-11-21T08:40:12.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T09:40:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124060294599340406"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 12,
+              "tag": "OMORIFANART"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2027420117399949312",
+              "start": 3,
+              "username": "4423_C"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tosMIdSQfe",
+              "end": 52,
+              "expanded_url": "https://x.com/4423_C/status/2123710120114917619/photo/1",
+              "media_key": "3_2123710107121020928",
+              "start": 29,
+              "url": "https://t.co/tosMIdSQfe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124060294599340406",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123710107121020928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 140
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123710120114917619",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @4423_C: #OMORIFANART \n反射 https://t.co/tosMIdSQfe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123710107121020928",
+            "16_2123710107116818432",
+            "3_2123710107154591744"
+          ]
+        },
+        "author_id": "2027420117399949312",
+        "conversation_id": "2123710120114917619",
+        "created_at": "2026-11-20T09:28:43.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T10:28:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123710120114917619"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 0,
+              "tag": "OMORIFANART"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tosMIdSQfe",
+              "end": 40,
+              "expanded_url": "https://x.com/4423_C/status/2123710120114917619/photo/1",
+              "media_key": "3_2123710107121020928",
+              "start": 17,
+              "url": "https://t.co/tosMIdSQfe"
+            },
+            {
+              "display_url": "pic.x.com/tosMIdSQfe",
+              "end": 40,
+              "expanded_url": "https://x.com/4423_C/status/2123710120114917619/photo/2",
+              "media_key": "16_2123710107116818432",
+              "start": 17,
+              "url": "https://t.co/tosMIdSQfe"
+            },
+            {
+              "display_url": "pic.x.com/tosMIdSQfe",
+              "end": 40,
+              "expanded_url": "https://x.com/4423_C/status/2123710120114917619/photo/3",
+              "media_key": "3_2123710107154591744",
+              "start": 17,
+              "url": "https://t.co/tosMIdSQfe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123710120114917619",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123710107121020928"
+          },
+          {
+            "media_key": "16_2123710107116818432"
+          },
+          {
+            "media_key": "3_2123710107154591744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 85,
+          "impression_count": 7114,
+          "like_count": 890,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 140
+        },
+        "reply_settings": "everyone",
+        "text": "#OMORIFANART \n反射 https://t.co/tosMIdSQfe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2124060294599340406",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 1127,
+          "like_count": 6286,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2821
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-27T16:27:04.000Z",
+        "description": "🧷/🔪☀️",
+        "id": "2027420117399949312",
+        "is_identity_verified": false,
+        "location": "don't use my draw",
+        "most_recent_tweet_id": "2123710120114917619",
+        "name": "蟹",
+        "pinned_tweet_id": "2102701704181686603",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039541327634046976/-UlElKbF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1235,
+          "following_count": 44,
+          "like_count": 309,
+          "listed_count": 2,
+          "media_count": 71,
+          "tweet_count": 276
+        },
+        "url": "",
+        "username": "4423_C",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,455 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2116760111658225854",
+    "created_at": "2026-11-01T05:11:52.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T06:11:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116760111658225854"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1797143402347479040",
+          "start": 3,
+          "username": "reisenuinab4"
+        },
+        {
+          "end": 58,
+          "id": "2037210164131225604",
+          "start": 42,
+          "username": "Zoink3118675425"
+        },
+        {
+          "end": 80,
+          "id": "1978428582100938752",
+          "start": 71,
+          "username": "q1anzhuo"
+        },
+        {
+          "end": 120,
+          "id": "2108187072851046400",
+          "start": 106,
+          "username": "Yuki1161_pain"
+        },
+        {
+          "end": 136,
+          "id": "1519632988815839233",
+          "start": 122,
+          "username": "Anagennisi_DP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116760111658225854",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116751729106796827",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @reisenuinab4: 抽奖结果出来啦！\n一等奖：日版盐野义刀削面一盒\n@Zoink3118675425\n二等奖：喜思平橙普一盒\n@q1anzhuo\n三等奖：买药88折优惠券 可折现5.2CNY三份\n@Yuki1161_pain \n@Anagennisi_DP \n@…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2116760111658225854",
+        "created_at": "2026-11-01T05:11:52.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T06:11:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116760111658225854"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1797143402347479040",
+              "start": 3,
+              "username": "reisenuinab4"
+            },
+            {
+              "end": 58,
+              "id": "2037210164131225604",
+              "start": 42,
+              "username": "Zoink3118675425"
+            },
+            {
+              "end": 80,
+              "id": "1978428582100938752",
+              "start": 71,
+              "username": "q1anzhuo"
+            },
+            {
+              "end": 120,
+              "id": "2108187072851046400",
+              "start": 106,
+              "username": "Yuki1161_pain"
+            },
+            {
+              "end": 136,
+              "id": "1519632988815839233",
+              "start": 122,
+              "username": "Anagennisi_DP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116760111658225854",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116751729106796827",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @reisenuinab4: 抽奖结果出来啦！\n一等奖：日版盐野义刀削面一盒\n@Zoink3118675425\n二等奖：喜思平橙普一盒\n@q1anzhuo\n三等奖：买药88折优惠券 可折现5.2CNY三份\n@Yuki1161_pain \n@Anagennisi_DP \n@…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1797143402347479040",
+        "conversation_id": "2116751729106796827",
+        "created_at": "2026-11-01T04:38:34.000Z",
+        "display_text_range": [
+          0,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T05:38:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116751729106796827"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 40,
+              "id": "2037210164131225604",
+              "start": 24,
+              "username": "Zoink3118675425"
+            },
+            {
+              "end": 62,
+              "id": "1978428582100938752",
+              "start": 53,
+              "username": "q1anzhuo"
+            },
+            {
+              "end": 102,
+              "id": "2108187072851046400",
+              "start": 88,
+              "username": "Yuki1161_pain"
+            },
+            {
+              "end": 118,
+              "id": "1519632988815839233",
+              "start": 104,
+              "username": "Anagennisi_DP"
+            },
+            {
+              "end": 135,
+              "id": "1881392896030765056",
+              "start": 120,
+              "username": "bittersummer67"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116751729106796827",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 84,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "抽奖结果出来啦！\n一等奖：日版盐野义刀削面一盒\n@Zoink3118675425\n二等奖：喜思平橙普一盒\n@q1anzhuo\n三等奖：买药88折优惠券 可折现5.2CNY三份\n@Yuki1161_pain \n@Anagennisi_DP \n@bittersummer67 \n抱歉抽奖延误了…所以点赞转推评论本贴再抽一盒橙普……爱你们！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2116760111658225854",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 932,
+          "following_count": 1114,
+          "like_count": 5816,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 2613
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-02T05:49:33.000Z",
+        "description": "call me 優曇華。如果你想吃刀削面或平壤槟榔，我会随时在永远亭等你。\n我推：小花衣こっこ，佐藤日向",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chemlogix.org",
+                "end": 23,
+                "expanded_url": "http://chemlogix.org",
+                "start": 0,
+                "url": "https://t.co/VekUHXIMKt"
+              }
+            ]
+          }
+        },
+        "id": "1797143402347479040",
+        "is_identity_verified": false,
+        "location": "红金路102号",
+        "most_recent_tweet_id": "2116758006830690679",
+        "name": "优昙华U·1n4bA(💊代)",
+        "pinned_tweet_id": "2116187376003452995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1797143402347479040/1793438706",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116459221567057920/uKShKrcr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 950,
+          "following_count": 939,
+          "like_count": 10069,
+          "listed_count": 3,
+          "media_count": 501,
+          "tweet_count": 3138
+        },
+        "url": "https://t.co/VekUHXIMKt",
+        "username": "reisenuinab4",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-26T16:49:53.000Z",
+        "description": "查成分互fo，可能会有漏的请私信\n热爱药理学\n江郎才尽了...",
+        "id": "2037210164131225604",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116437467511537786",
+        "name": "链光",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081896585886314496/XZ8_hwgz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 260,
+          "following_count": 519,
+          "like_count": 760,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 442
+        },
+        "url": "",
+        "username": "Zoink3118675425",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-15T11:52:30.000Z",
+        "description": "这里什么都没有，只有一个精神病，一个呆傻的孩子",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/q%E2%80%861%E2…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/q%E2%80%861%E2%80%86an%E2%80%86zhuo",
+                "start": 0,
+                "url": "https://t.co/dS4XF1qXSj"
+              }
+            ]
+          }
+        },
+        "id": "1978428582100938752",
+        "is_identity_verified": false,
+        "location": "21世纪杀人网络",
+        "most_recent_tweet_id": "2116755901667545353",
+        "name": "翻越比利牛斯山8964",
+        "pinned_tweet_id": "2108061465764868395",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978428582100938752/1785985961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114602578537582592/D6jFRiMm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 389,
+          "following_count": 755,
+          "like_count": 11366,
+          "listed_count": 0,
+          "media_count": 153,
+          "tweet_count": 1556
+        },
+        "url": "https://t.co/dS4XF1qXSj",
+        "username": "q1anzhuo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T13:26:19.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n反人類..../LGBTQ+全友好/混乱中立/欢迎探讨交流\n岐哥九世/無🐱📷💊🔪🩸/成分複雜致歉/\n和戀人小策策 @cecey33 共號中不定時出沒/⬇️⬇️⬇️↓↓↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 71,
+                "username": "cecey33"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/1A9C6pqRYc"
+              }
+            ]
+          }
+        },
+        "id": "2108187072851046400",
+        "is_identity_verified": false,
+        "location": "シャツノミヤ地区 北校C棟の屋上",
+        "most_recent_tweet_id": "2116744585104011392",
+        "name": "岐哥⁹#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108187072851046400/1793435074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116443702289944577/U1NR_vFo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 346,
+          "following_count": 328,
+          "like_count": 336,
+          "listed_count": 0,
+          "media_count": 62,
+          "tweet_count": 548
+        },
+        "url": "https://t.co/1A9C6pqRYc",
+        "username": "Yuki1161_pain",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-28T11:02:03.000Z",
+        "description": "",
+        "id": "1519632988815839233",
+        "is_identity_verified": false,
+        "location": "？？？",
+        "most_recent_tweet_id": "2116719461961249193",
+        "name": "Anagennisi...",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1519632988815839233/1792879864",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106453899272155136/3fxzYRcA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 793,
+          "like_count": 5441,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 1111
+        },
+        "url": "",
+        "username": "Anagennisi_DP",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

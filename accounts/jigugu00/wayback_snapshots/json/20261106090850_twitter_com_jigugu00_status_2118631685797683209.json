@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2118631685797683209",
+    "created_at": "2026-11-06T09:08:50.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T10:08:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118631685797683209"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jigugu00/statu…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/jigugu00/status/2116564163615244339",
+          "start": 8,
+          "url": "https://t.co/cvJB6xmqto"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118631685797683209",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116564163615244339",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "米娜桑领奖喵。 https://t.co/cvJB6xmqto"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2118631685797683209",
+        "created_at": "2026-11-06T09:08:50.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T10:08:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118631685797683209"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jigugu00/statu…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/jigugu00/status/2116564163615244339",
+              "start": 8,
+              "url": "https://t.co/cvJB6xmqto"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118631685797683209",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116564163615244339",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "米娜桑领奖喵。 https://t.co/cvJB6xmqto"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2116564163615244339",
+        "created_at": "2026-10-31T16:13:15.000Z",
+        "display_text_range": [
+          0,
+          181
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:13:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116564163615244339"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1641968587102621696",
+              "start": 5,
+              "username": "0voki33Me"
+            },
+            {
+              "end": 31,
+              "id": "1484130347415572480",
+              "start": 21,
+              "username": "keaimiao3"
+            },
+            {
+              "end": 45,
+              "id": "1873807581392887811",
+              "start": 34,
+              "username": "iiakn11249"
+            },
+            {
+              "end": 60,
+              "id": "1452655268140142596",
+              "start": 48,
+              "username": "xiaochaun42"
+            },
+            {
+              "end": 79,
+              "id": "2090508242518487040",
+              "start": 66,
+              "username": "Raindropmuii"
+            },
+            {
+              "end": 97,
+              "id": "1879816660766556160",
+              "start": 82,
+              "username": "callyourzephyr"
+            },
+            {
+              "end": 110,
+              "id": "1586309506648399872",
+              "start": 100,
+              "username": "s05684366"
+            },
+            {
+              "end": 123,
+              "id": "1945316405840408576",
+              "start": 113,
+              "username": "han318148"
+            },
+            {
+              "end": 140,
+              "id": "1800625969688125440",
+              "start": 126,
+              "username": "eeeleven0311o"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Verify the fairness of a TwXPicker giveaway. Enter the 12-digit Draw ID to see winners, applied filters, and draw details.",
+              "display_url": "twxpicker.com/draw-id-verifi…",
+              "end": 181,
+              "expanded_url": "https://twxpicker.com/draw-id-verification/583130185735",
+              "images": [
+                {
+                  "height": 628,
+                  "url": "https://pbs.twimg.com/news_img/2116564172414803968/Jh4xNeHw?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2116564172414803968/Jh4xNeHw?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 158,
+              "status": 200,
+              "title": "Verify Your TwXPicker Giveaway - Draw ID Verification",
+              "unwound_url": "https://twxpicker.com/draw-id-verification/583130185735",
+              "url": "https://t.co/OhVklU4Lbl"
+            },
+            {
+              "display_url": "x.com/jigugu00/statu…",
+              "end": 205,
+              "expanded_url": "https://twitter.com/jigugu00/status/2114243932205064616",
+              "start": 182,
+              "url": "https://t.co/jsfGW7OGdU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116564163615244339",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 250,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114243932205064616",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "一等：🏆 @0voki33Me\n二等：🏆 @keaimiao3\n🏆 @iiakn11249\n🏆 @xiaochaun42\n三等：🏆 @Raindropmuii\n🏆 @callyourzephyr\n🏆 @s05684366\n🏆 @han318148\n🏆 @eeeleven0311o\n请私我喵。高中住校可能不及时回。 https://t.co/OhVklU4Lbl https://t.co/jsfGW7OGdU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2118631685797683209",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 937,
+          "following_count": 1111,
+          "like_count": 5826,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 2616
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

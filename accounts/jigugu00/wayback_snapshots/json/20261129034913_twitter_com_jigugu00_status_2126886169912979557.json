@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126699264332177408"
+      ],
+      "media_source_tweet_id": [
+        "2126699268706898206"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126886169912979557",
+    "created_at": "2026-11-29T03:49:13.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T04:49:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126886169912979557"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1878048936453357568",
+          "start": 3,
+          "username": "nunmeri000000"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Kg2x1RZPcp",
+          "end": 45,
+          "expanded_url": "https://x.com/nunmeri000000/status/2126699268706898206/photo/1",
+          "media_key": "3_2126699264332177408",
+          "start": 22,
+          "url": "https://t.co/Kg2x1RZPcp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126886169912979557",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2126699264332177408"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126699268706898206",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nunmeri000000: ﾆｺ https://t.co/Kg2x1RZPcp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2126699264332177408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYONtpKaoAAM_4U.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126699264315428864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYONtpGbEAAmijp.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126699264332177408"
+          ],
+          "media_source_tweet_id": [
+            "2126699268706898206"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126886169912979557",
+        "created_at": "2026-11-29T03:49:13.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T04:49:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126886169912979557"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1878048936453357568",
+              "start": 3,
+              "username": "nunmeri000000"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Kg2x1RZPcp",
+              "end": 45,
+              "expanded_url": "https://x.com/nunmeri000000/status/2126699268706898206/photo/1",
+              "media_key": "3_2126699264332177408",
+              "start": 22,
+              "url": "https://t.co/Kg2x1RZPcp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126886169912979557",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126699264332177408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126699268706898206",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nunmeri000000: ﾆｺ https://t.co/Kg2x1RZPcp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126699264332177408",
+            "3_2126699264315428864"
+          ]
+        },
+        "author_id": "1878048936453357568",
+        "conversation_id": "2126699268706898206",
+        "created_at": "2026-11-28T15:26:32.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:26:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126699268706898206"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Kg2x1RZPcp",
+              "end": 26,
+              "expanded_url": "https://x.com/nunmeri000000/status/2126699268706898206/photo/1",
+              "media_key": "3_2126699264332177408",
+              "start": 3,
+              "url": "https://t.co/Kg2x1RZPcp"
+            },
+            {
+              "display_url": "pic.x.com/Kg2x1RZPcp",
+              "end": 26,
+              "expanded_url": "https://x.com/nunmeri000000/status/2126699268706898206/photo/2",
+              "media_key": "3_2126699264315428864",
+              "start": 3,
+              "url": "https://t.co/Kg2x1RZPcp"
+            },
+            {
+              "display_url": "x.com/1013kpa/status…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/1013kpa/status/2126669482546631110",
+              "start": 27,
+              "url": "https://t.co/TYW9VeI9yy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126699268706898206",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126699264332177408"
+          },
+          {
+            "media_key": "3_2126699264315428864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 2490,
+          "like_count": 311,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126669482546631110",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "ﾆｺ https://t.co/Kg2x1RZPcp https://t.co/TYW9VeI9yy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126886169912979557",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1153,
+          "like_count": 6562,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 2943
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-11T11:59:06.000Z",
+        "description": "まあまあ　うちのねずみを見ておゆきなさい",
+        "id": "1878048936453357568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126699268706898206",
+        "name": "ﾇﾝﾒ•ﾘｰ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878048936453357568/1736912405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1879372911720763392/1BTLcmee_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3130,
+          "following_count": 389,
+          "like_count": 18930,
+          "listed_count": 28,
+          "media_count": 6419,
+          "tweet_count": 8895
+        },
+        "url": "",
+        "username": "nunmeri000000",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

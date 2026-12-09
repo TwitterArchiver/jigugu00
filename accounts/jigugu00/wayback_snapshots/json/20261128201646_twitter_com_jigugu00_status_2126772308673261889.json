@@ -1,0 +1,694 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to apparel and accessories ",
+          "id": "1557697378571808768",
+          "name": "Textile, Apparel & Luxury Good Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "General Fashion",
+          "id": "844604232737087488",
+          "name": "General Fashion"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "id": "839543390668673024",
+          "name": "Fashion"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Necklaces",
+          "id": "1030537479286190080",
+          "name": "Necklaces"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2126772308673261889",
+    "created_at": "2026-11-28T20:16:46.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T21:16:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126772308673261889"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/raveltokyo/sta…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/raveltokyo/status/2126629825964372283",
+          "start": 7,
+          "url": "https://t.co/qQv7abHvt4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126772308673261889",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126629825964372283",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "最想要的一集 https://t.co/qQv7abHvt4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126629818578227200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjXkb0AAdtAp.jpg",
+        "width": 1774
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126629818494308352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjXQbUAA5pyK.jpg",
+        "width": 1774
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126629818469138432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjXKbQAA5NW9.jpg",
+        "width": 1774
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126629818561339392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjXgaIAAxmuM.jpg",
+        "width": 1774
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126629818557177856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjXfaoAAnOL6.jpg",
+        "width": 1774
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126629818552967168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjXeaYAA03l9.jpg",
+        "width": 1774
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126629818611740675",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjXsbMAMoAEr.jpg",
+        "width": 1774
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126629818565550081",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjXhaYAE1sma.jpg",
+        "width": 1774
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126629818548752385",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjXdaEAE2a_r.jpg",
+        "width": 1774
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126629818561343488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjXgaMAAxthr.jpg",
+        "width": 1774
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126629818578157569",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjXkawAEd5Wc.jpg",
+        "width": 1774
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126629818741796864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjYLbsAAzM_H.jpg",
+        "width": 1774
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126629818620092417",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNOjXuaoAERi6e.jpg",
+        "width": 1774
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to apparel and accessories ",
+              "id": "1557697378571808768",
+              "name": "Textile, Apparel & Luxury Good Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "General Fashion",
+              "id": "844604232737087488",
+              "name": "General Fashion"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "839543390668673024",
+              "name": "Fashion"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Necklaces",
+              "id": "1030537479286190080",
+              "name": "Necklaces"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2126772308673261889",
+        "created_at": "2026-11-28T20:16:46.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T21:16:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126772308673261889"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/raveltokyo/sta…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/raveltokyo/status/2126629825964372283",
+              "start": 7,
+              "url": "https://t.co/qQv7abHvt4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126772308673261889",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126629825964372283",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最想要的一集 https://t.co/qQv7abHvt4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126629818578227200",
+            "3_2126629818494308352",
+            "3_2126629818469138432",
+            "3_2126629818561339392",
+            "3_2126629818557177856",
+            "3_2126629818552967168",
+            "3_2126629818611740675",
+            "3_2126629818565550081",
+            "3_2126629818548752385",
+            "3_2126629818561343488",
+            "3_2126629818578157569",
+            "3_2126629818741796864",
+            "3_2126629818620092417"
+          ]
+        },
+        "author_id": "963445220787437568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to apparel and accessories ",
+              "id": "1557697378571808768",
+              "name": "Textile, Apparel & Luxury Good Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "General Fashion",
+              "id": "844604232737087488",
+              "name": "General Fashion"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "839543390668673024",
+              "name": "Fashion"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Necklaces",
+              "id": "1030537479286190080",
+              "name": "Necklaces"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2126629825964372283",
+        "created_at": "2026-11-28T10:50:36.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:50:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126629825964372283"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/1",
+              "media_key": "3_2126629818578227200",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            },
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/2",
+              "media_key": "3_2126629818494308352",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            },
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/3",
+              "media_key": "3_2126629818469138432",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            },
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/4",
+              "media_key": "3_2126629818561339392",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            },
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/5",
+              "media_key": "3_2126629818557177856",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            },
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/6",
+              "media_key": "3_2126629818552967168",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            },
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/7",
+              "media_key": "3_2126629818611740675",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            },
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/8",
+              "media_key": "3_2126629818565550081",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            },
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/9",
+              "media_key": "3_2126629818548752385",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            },
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/10",
+              "media_key": "3_2126629818561343488",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            },
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/11",
+              "media_key": "3_2126629818578157569",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            },
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/12",
+              "media_key": "3_2126629818741796864",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            },
+            {
+              "display_url": "pic.x.com/NgJkIdApAV",
+              "end": 43,
+              "expanded_url": "https://x.com/raveltokyo/status/2126629825964372283/photo/13",
+              "media_key": "3_2126629818620092417",
+              "start": 20,
+              "url": "https://t.co/NgJkIdApAV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126629825964372283",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126629818578227200"
+          },
+          {
+            "media_key": "3_2126629818494308352"
+          },
+          {
+            "media_key": "3_2126629818469138432"
+          },
+          {
+            "media_key": "3_2126629818561339392"
+          },
+          {
+            "media_key": "3_2126629818557177856"
+          },
+          {
+            "media_key": "3_2126629818552967168"
+          },
+          {
+            "media_key": "3_2126629818611740675"
+          },
+          {
+            "media_key": "3_2126629818565550081"
+          },
+          {
+            "media_key": "3_2126629818548752385"
+          },
+          {
+            "media_key": "3_2126629818561343488"
+          },
+          {
+            "media_key": "3_2126629818578157569"
+          },
+          {
+            "media_key": "3_2126629818741796864"
+          },
+          {
+            "media_key": "3_2126629818620092417"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1437,
+          "impression_count": 226135,
+          "like_count": 5837,
+          "quote_count": 193,
+          "reply_count": 24,
+          "retweet_count": 691
+        },
+        "reply_settings": "everyone",
+        "text": "刺さる人には刺さる化学式のネックレス。 https://t.co/NgJkIdApAV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126772308673261889",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1149,
+          "like_count": 6488,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 2919
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-02-13T16:10:15.000Z",
+        "description": "オリジナルのアパレルやアクセサリーを中心に、個性強めなクリエイターズブランドを取り扱うショップです。ラフォーレ原宿B1.5F店で営業中。通販の発送は現在3〜7営業日🛒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ravel.tokyo",
+                "end": 23,
+                "expanded_url": "https://www.ravel.tokyo",
+                "start": 0,
+                "url": "https://t.co/BSSn1rmH0N"
+              }
+            ]
+          }
+        },
+        "id": "963445220787437568",
+        "is_identity_verified": false,
+        "location": "ラフォーレ原宿B1.5F",
+        "most_recent_tweet_id": "2126629825964372283",
+        "name": "RAVEL",
+        "pinned_tweet_id": "2124420395185135693",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/963445220787437568/1700646398",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/992752224345378816/8PF2LkUM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56477,
+          "following_count": 132,
+          "like_count": 49323,
+          "listed_count": 387,
+          "media_count": 11647,
+          "tweet_count": 20894
+        },
+        "url": "https://t.co/BSSn1rmH0N",
+        "username": "raveltokyo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

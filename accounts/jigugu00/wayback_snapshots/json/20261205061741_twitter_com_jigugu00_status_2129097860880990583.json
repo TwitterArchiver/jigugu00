@@ -1,0 +1,412 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128684585299202048"
+      ],
+      "media_source_tweet_id": [
+        "2128684713682588040"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2129097860880990583",
+    "created_at": "2026-12-05T06:17:41.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T07:17:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129097860880990583"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1303335410609790976",
+          "start": 3,
+          "username": "Rococo90933671"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SJXTwbLDqp",
+          "end": 58,
+          "expanded_url": "https://x.com/Rococo90933671/status/2128684713682588040/photo/1",
+          "media_key": "3_2128684585299202048",
+          "start": 35,
+          "url": "https://t.co/SJXTwbLDqp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129097860880990583",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128684585299202048"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 90
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128684713682588040",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Rococo90933671: 堪比重庆大桥上，胖猫的麦当劳 https://t.co/SJXTwbLDqp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1407,
+        "media_key": "3_2128684585299202048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYqbWiGb0AA1GGK.jpg",
+        "width": 640
+      },
+      {
+        "height": 1407,
+        "media_key": "3_2128684611320586240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYqbYDCaoAAd6ju.jpg",
+        "width": 640
+      },
+      {
+        "height": 1407,
+        "media_key": "3_2128684646242426880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYqbaFIboAA7raP.jpg",
+        "width": 640
+      },
+      {
+        "height": 1407,
+        "media_key": "3_2128684679708729344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYqbcBza4AAe_MP.jpg",
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128684585299202048"
+          ],
+          "media_source_tweet_id": [
+            "2128684713682588040"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2129097860880990583",
+        "created_at": "2026-12-05T06:17:41.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T07:17:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129097860880990583"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1303335410609790976",
+              "start": 3,
+              "username": "Rococo90933671"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SJXTwbLDqp",
+              "end": 58,
+              "expanded_url": "https://x.com/Rococo90933671/status/2128684713682588040/photo/1",
+              "media_key": "3_2128684585299202048",
+              "start": 35,
+              "url": "https://t.co/SJXTwbLDqp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129097860880990583",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128684585299202048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 90
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128684713682588040",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Rococo90933671: 堪比重庆大桥上，胖猫的麦当劳 https://t.co/SJXTwbLDqp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128684585299202048",
+            "3_2128684611320586240",
+            "3_2128684646242426880",
+            "3_2128684679708729344"
+          ]
+        },
+        "author_id": "1303335410609790976",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2128684713682588040",
+        "created_at": "2026-12-04T02:55:59.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T03:55:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128684713682588040"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SJXTwbLDqp",
+              "end": 38,
+              "expanded_url": "https://x.com/Rococo90933671/status/2128684713682588040/photo/1",
+              "media_key": "3_2128684585299202048",
+              "start": 15,
+              "url": "https://t.co/SJXTwbLDqp"
+            },
+            {
+              "display_url": "pic.x.com/SJXTwbLDqp",
+              "end": 38,
+              "expanded_url": "https://x.com/Rococo90933671/status/2128684713682588040/photo/2",
+              "media_key": "3_2128684611320586240",
+              "start": 15,
+              "url": "https://t.co/SJXTwbLDqp"
+            },
+            {
+              "display_url": "pic.x.com/SJXTwbLDqp",
+              "end": 38,
+              "expanded_url": "https://x.com/Rococo90933671/status/2128684713682588040/photo/3",
+              "media_key": "3_2128684646242426880",
+              "start": 15,
+              "url": "https://t.co/SJXTwbLDqp"
+            },
+            {
+              "display_url": "pic.x.com/SJXTwbLDqp",
+              "end": 38,
+              "expanded_url": "https://x.com/Rococo90933671/status/2128684713682588040/photo/4",
+              "media_key": "3_2128684679708729344",
+              "start": 15,
+              "url": "https://t.co/SJXTwbLDqp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128684713682588040",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128684585299202048"
+          },
+          {
+            "media_key": "3_2128684611320586240"
+          },
+          {
+            "media_key": "3_2128684646242426880"
+          },
+          {
+            "media_key": "3_2128684679708729344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 269,
+          "impression_count": 526076,
+          "like_count": 2717,
+          "quote_count": 41,
+          "reply_count": 192,
+          "retweet_count": 90
+        },
+        "reply_settings": "everyone",
+        "text": "堪比重庆大桥上，胖猫的麦当劳 https://t.co/SJXTwbLDqp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2129097860880990583",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 957,
+          "following_count": 1159,
+          "like_count": 6763,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 3018
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-08T14:12:46.000Z",
+        "description": "24岁，不是学生，本科退学。\n7岁开始玩war3至今的语言爱好者，梦想是成为polyglot。\n椎名林檎を愛する。\n不会屏蔽任何账号。\nLangues: 🇬🇧🇯🇵🇫🇷",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rococo90933671",
+                "end": 23,
+                "expanded_url": "https://ngl.link/rococo90933671",
+                "start": 0,
+                "url": "https://t.co/FNHXVrsXJh"
+              }
+            ]
+          }
+        },
+        "id": "1303335410609790976",
+        "is_identity_verified": false,
+        "location": "IP属地：大狐京师文华殿",
+        "most_recent_tweet_id": "2129094405655351474",
+        "name": "大狐帝国史官邹智萱（笔名段歌文）",
+        "pinned_tweet_id": "2084662210375344389",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1303335410609790976/1794837533",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960243028746280960/c3BZrJmy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19080,
+          "following_count": 3266,
+          "like_count": 59173,
+          "listed_count": 47,
+          "media_count": 6650,
+          "tweet_count": 31108
+        },
+        "url": "https://t.co/FNHXVrsXJh",
+        "username": "Rococo90933671",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2118936059686096940",
+    "created_at": "2026-11-07T07:12:43.000Z",
+    "display_text_range": [
+      28,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T08:12:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118964852358365291"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2081898841343934464",
+          "start": 0,
+          "username": "RayChen2009"
+        },
+        {
+          "end": 27,
+          "id": "2031216746502533120",
+          "start": 13,
+          "username": "jileshiyanshi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118964852358365291",
+    "in_reply_to_user_id": "2081898841343934464",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118963611624468956",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RayChen2009 @jileshiyanshi 是她歌腿的血。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2118936059686096940",
+        "created_at": "2026-11-07T07:12:43.000Z",
+        "display_text_range": [
+          28,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T08:12:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118964852358365291"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2081898841343934464",
+              "start": 0,
+              "username": "RayChen2009"
+            },
+            {
+              "end": 27,
+              "id": "2031216746502533120",
+              "start": 13,
+              "username": "jileshiyanshi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118964852358365291",
+        "in_reply_to_user_id": "2081898841343934464",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118963611624468956",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RayChen2009 @jileshiyanshi 是她歌腿的血。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2081898841343934464",
+        "conversation_id": "2118936059686096940",
+        "created_at": "2026-11-07T07:07:48.000Z",
+        "display_text_range": [
+          25,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T08:07:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118963611624468956"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1883117066812882944",
+              "start": 0,
+              "username": "jigugu00"
+            },
+            {
+              "end": 24,
+              "id": "2031216746502533120",
+              "start": 10,
+              "username": "jileshiyanshi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118963611624468956",
+        "in_reply_to_user_id": "1883117066812882944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118957548275744837",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jigugu00 @jileshiyanshi 想看原作者，卧槽好炸裂呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2118964852358365291",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 1116,
+          "like_count": 5928,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 2656
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-28T00:26:40.000Z",
+        "description": "大陆高中生｜男\n成为你自己 · 𝘉𝘦𝘤𝘰𝘮𝘦 𝘸𝘩𝘰 𝘺𝘰𝘶 𝘢𝘳𝘦\n偶尔嘴欠，欢迎私信骚扰 (｡･ω･｡)ﾉ♡",
+        "id": "2081898841343934464",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2118963611624468956",
+        "name": "Ray Chen",
+        "pinned_tweet_id": "2104071285836058895",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081898841343934464/1788675060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096481220926570496/VlAST79N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 437,
+          "following_count": 370,
+          "like_count": 2526,
+          "listed_count": 0,
+          "media_count": 202,
+          "tweet_count": 1267
+        },
+        "url": "",
+        "username": "RayChen2009",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "本X账号不一定什么时候就没，请添加下方网址的telegram以及Discord以获得持续更新。以禁毒、法律教育及损害减少（harmreduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jile.bid",
+                "end": 23,
+                "expanded_url": "https://jile.bid/",
+                "start": 0,
+                "url": "https://t.co/7ZLN8vxqmC"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118956100020215880",
+        "name": "极乐实验室🍀",
+        "pinned_tweet_id": "2116003547997446334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1793265727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115736195959603200/ymV01Avy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1498,
+          "following_count": 2479,
+          "like_count": 471,
+          "listed_count": 2,
+          "media_count": 29,
+          "tweet_count": 471
+        },
+        "url": "https://t.co/7ZLN8vxqmC",
+        "username": "jileshiyanshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

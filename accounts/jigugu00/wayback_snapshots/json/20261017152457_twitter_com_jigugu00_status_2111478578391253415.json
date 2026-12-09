@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111392408277757952"
+      ],
+      "media_source_tweet_id": [
+        "2111392419350753611"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2111478578391253415",
+    "created_at": "2026-10-17T15:24:57.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T16:24:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111478578391253415"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 24,
+          "start": 17,
+          "tag": "MARETU"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1951152966658150400",
+          "start": 3,
+          "username": "Esluekios01"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/K12SEJ58ky",
+          "end": 48,
+          "expanded_url": "https://x.com/Esluekios01/status/2111392419350753611/photo/1",
+          "media_key": "3_2111392408277757952",
+          "start": 25,
+          "url": "https://t.co/K12SEJ58ky"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111478578391253415",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2111392408277757952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 41
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111392419350753611",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Esluekios01: #MARETU https://t.co/K12SEJ58ky"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1423,
+        "media_key": "3_2111392408277757952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0sNWzaMAAgRbU.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111392408277757952"
+          ],
+          "media_source_tweet_id": [
+            "2111392419350753611"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2111478578391253415",
+        "created_at": "2026-10-17T15:24:57.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T16:24:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111478578391253415"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 17,
+              "tag": "MARETU"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1951152966658150400",
+              "start": 3,
+              "username": "Esluekios01"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/K12SEJ58ky",
+              "end": 48,
+              "expanded_url": "https://x.com/Esluekios01/status/2111392419350753611/photo/1",
+              "media_key": "3_2111392408277757952",
+              "start": 25,
+              "url": "https://t.co/K12SEJ58ky"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111478578391253415",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2111392408277757952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 41
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111392419350753611",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Esluekios01: #MARETU https://t.co/K12SEJ58ky"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111392408277757952"
+          ]
+        },
+        "author_id": "1951152966658150400",
+        "conversation_id": "2111392419350753611",
+        "created_at": "2026-10-17T09:42:35.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T10:42:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111392419350753611"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 7,
+              "start": 0,
+              "tag": "MARETU"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/K12SEJ58ky",
+              "end": 31,
+              "expanded_url": "https://x.com/Esluekios01/status/2111392419350753611/photo/1",
+              "media_key": "3_2111392408277757952",
+              "start": 8,
+              "url": "https://t.co/K12SEJ58ky"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111392419350753611",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2111392408277757952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 1382,
+          "like_count": 185,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 41
+        },
+        "reply_settings": "everyone",
+        "text": "#MARETU https://t.co/K12SEJ58ky"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2111478578391253415",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 770,
+          "following_count": 980,
+          "like_count": 5294,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 2413
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-01T05:28:28.000Z",
+        "description": "極悪ミク",
+        "id": "1951152966658150400",
+        "is_identity_verified": false,
+        "location": "Osaka-fu, Japan",
+        "most_recent_tweet_id": "2111446090751025312",
+        "name": "Esluekios",
+        "pinned_tweet_id": "2088357491705090051",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1951152966658150400/1754028660",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033864182848950272/d8BK9Z03_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 116,
+          "following_count": 60,
+          "like_count": 2376,
+          "listed_count": 1,
+          "media_count": 41,
+          "tweet_count": 1995
+        },
+        "url": "",
+        "username": "Esluekios01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

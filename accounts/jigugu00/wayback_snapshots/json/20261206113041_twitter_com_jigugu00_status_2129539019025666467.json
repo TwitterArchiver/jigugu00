@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2129539019025666467",
+    "created_at": "2026-12-06T11:30:41.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T12:30:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129539019025666467"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1861083325110079488",
+          "start": 3,
+          "username": "lilusowyKSG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129539019025666467",
+    "lang": "pl",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 96
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129429166000922976",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lilusowyKSG: Zaradzę wszystkim problemom tego posta:\n\n1. Załóż rękawiczki\n2. Nie zapierdalaj na lodzie\n3. Piękna miejska aura zimą\n4. W…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2129539019025666467",
+        "created_at": "2026-12-06T11:30:41.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T12:30:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129539019025666467"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1861083325110079488",
+              "start": 3,
+              "username": "lilusowyKSG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129539019025666467",
+        "lang": "pl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 96
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129429166000922976",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lilusowyKSG: Zaradzę wszystkim problemom tego posta:\n\n1. Załóż rękawiczki\n2. Nie zapierdalaj na lodzie\n3. Piękna miejska aura zimą\n4. W…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1861083325110079488",
+        "conversation_id": "2129429166000922976",
+        "created_at": "2026-12-06T04:14:10.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T05:14:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129429166000922976"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/roseate3moon/s…",
+              "end": 169,
+              "expanded_url": "https://twitter.com/roseate3moon/status/2128968191485624679",
+              "start": 146,
+              "url": "https://t.co/JJjqpdKAyg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129429166000922976",
+        "lang": "pl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 49,
+          "impression_count": 28812,
+          "like_count": 2005,
+          "quote_count": 8,
+          "reply_count": 26,
+          "retweet_count": 96
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128968191485624679",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Zaradzę wszystkim problemom tego posta:\n\n1. Załóż rękawiczki\n2. Nie zapierdalaj na lodzie\n3. Piękna miejska aura zimą\n4. Wyjmij ten laptop z gęby https://t.co/JJjqpdKAyg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2129539019025666467",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 965,
+          "following_count": 1171,
+          "like_count": 6876,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 3051
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-25T16:23:46.000Z",
+        "description": "",
+        "id": "1861083325110079488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129429166000922976",
+        "name": "lilu",
+        "pinned_tweet_id": "2007150618331447306",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1861083325110079488/1773189244",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2031690486566600704/YNe3ghCo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 688,
+          "following_count": 90,
+          "like_count": 21704,
+          "listed_count": 16,
+          "media_count": 1771,
+          "tweet_count": 5772
+        },
+        "url": "",
+        "username": "lilusowyKSG",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

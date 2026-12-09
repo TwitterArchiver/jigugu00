@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126506043601739919",
+    "created_at": "2026-11-28T02:38:44.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T03:38:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126506043601739919"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "570201887",
+          "start": 3,
+          "username": "tutubuguaile"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126506043601739919",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126251923225661758",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tutubuguaile: 为什么一有女孩问纳入式性爱就有人说纳入式是被洗脑了？逼在我身上爽不爽我不知道吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126506043601739919",
+        "created_at": "2026-11-28T02:38:44.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T03:38:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126506043601739919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "570201887",
+              "start": 3,
+              "username": "tutubuguaile"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126506043601739919",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126251923225661758",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tutubuguaile: 为什么一有女孩问纳入式性爱就有人说纳入式是被洗脑了？逼在我身上爽不爽我不知道吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "570201887",
+        "conversation_id": "2126251923225661758",
+        "created_at": "2026-11-27T09:48:57.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:48:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126251923225661758"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126251923225661758",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 57820,
+          "like_count": 621,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "为什么一有女孩问纳入式性爱就有人说纳入式是被洗脑了？逼在我身上爽不爽我不知道吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126506043601739919",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 946,
+          "following_count": 1127,
+          "like_count": 6412,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 2886
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-05-03T18:56:23.000Z",
+        "description": "",
+        "id": "570201887",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126457506524545445",
+        "name": "兔兔不乖了",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111564305426694144/J_5KUqly_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5626,
+          "following_count": 3,
+          "like_count": 26,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 954
+        },
+        "url": "",
+        "username": "tutubuguaile",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

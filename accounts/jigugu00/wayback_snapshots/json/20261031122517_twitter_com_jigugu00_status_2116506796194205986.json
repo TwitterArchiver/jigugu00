@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2116491718963171740",
+    "created_at": "2026-10-31T12:25:17.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T13:25:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116506796194205986"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2107115481236930560",
+          "start": 0,
+          "username": "Jiaaovy_2nd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116506796194205986",
+    "in_reply_to_user_id": "2107115481236930560",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116491718963171740",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jiaaovy_2nd 抱抱宝宝。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2116491718963171740",
+        "created_at": "2026-10-31T12:25:17.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T13:25:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116506796194205986"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2107115481236930560",
+              "start": 0,
+              "username": "Jiaaovy_2nd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116506796194205986",
+        "in_reply_to_user_id": "2107115481236930560",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116491718963171740",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jiaaovy_2nd 抱抱宝宝。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107115481236930560",
+        "conversation_id": "2116491718963171740",
+        "created_at": "2026-10-31T11:25:22.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:25:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116491718963171740"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116491718963171740",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 108,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "又一次自杀未遂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2116506796194205986",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 922,
+          "following_count": 1098,
+          "like_count": 5726,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 2580
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-05T14:29:31.000Z",
+        "description": "加博尔·马泰医生说，成瘾的背后是痛苦。不要问他为什么成瘾，你要问他的痛苦是什么。\n\n一个普通的低能儿｜生产日期2013.5.28｜回信息慢且不及时\n\n🔪💊🚬 | 友一切 | 同类互fo｜品客勿扰\n\n男的加我v/q只过同类\n\n第一人格@Jiaaov_y",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 125,
+                "start": 116,
+                "username": "Jiaaov_y"
+              }
+            ]
+          }
+        },
+        "id": "2107115481236930560",
+        "is_identity_verified": false,
+        "location": "第三新東京市",
+        "most_recent_tweet_id": "2116491718963171740",
+        "name": "²颜慕（寻回互fo 普瑞停售",
+        "pinned_tweet_id": "2113205232058659000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107115481236930560/1792300668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111687024298295296/4WoV0Wcd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 185,
+          "following_count": 165,
+          "like_count": 1063,
+          "listed_count": 0,
+          "media_count": 44,
+          "tweet_count": 394
+        },
+        "url": "",
+        "username": "Jiaaovy_2nd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

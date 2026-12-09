@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2108871411251183690",
+    "created_at": "2026-10-10T14:09:11.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T15:09:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108922797057860034"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2102942225630113792",
+          "start": 0,
+          "username": "Zzz_error_3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108922797057860034",
+    "in_reply_to_user_id": "2102942225630113792",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108871411251183690",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Zzz_error_3 ！？富富？！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2108871403537924096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQ3XkTbgAAW8il.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2108871411251183690",
+        "created_at": "2026-10-10T14:09:11.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T15:09:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108922797057860034"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2102942225630113792",
+              "start": 0,
+              "username": "Zzz_error_3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108922797057860034",
+        "in_reply_to_user_id": "2102942225630113792",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108871411251183690",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zzz_error_3 ！？富富？！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108871403537924096"
+          ]
+        },
+        "author_id": "2102942225630113792",
+        "conversation_id": "2108871411251183690",
+        "created_at": "2026-10-10T10:45:00.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T11:45:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108871411251183690"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jFRyb7DAke",
+              "end": 33,
+              "expanded_url": "https://x.com/Zzz_error_3/status/2108871411251183690/photo/1",
+              "media_key": "3_2108871403537924096",
+              "start": 10,
+              "url": "https://t.co/jFRyb7DAke"
+            },
+            {
+              "display_url": "x.com/eggtarts_king/…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/eggtarts_king/status/2108841748642628079",
+              "start": 34,
+              "url": "https://t.co/WvTqZbkZCq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108871411251183690",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108871403537924096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 250,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108841748642628079",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我是富有的oder https://t.co/jFRyb7DAke https://t.co/WvTqZbkZCq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2108922797057860034",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 747,
+          "following_count": 951,
+          "like_count": 4958,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2326
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-24T02:05:33.000Z",
+        "description": "07｜💊｜雙向 重鬱 重焦 ADHD OCD｜查成分互fo\n中文/en｜she/her｜Pansexual\n睏睏/困困/Zzz\n\n@Zzz_c202_2 備用帳號",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 76,
+                "start": 65,
+                "username": "Zzz_c202_2"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zzz_error_3",
+                "end": 23,
+                "expanded_url": "https://ngl.link/zzz_error_3",
+                "start": 0,
+                "url": "https://t.co/NxQBzx3XLz"
+              }
+            ]
+          }
+        },
+        "id": "2102942225630113792",
+        "is_identity_verified": false,
+        "location": "台灣中部",
+        "most_recent_tweet_id": "2108903890028761225",
+        "name": "Zzz ERROR",
+        "pinned_tweet_id": "2108831638763495850",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102942225630113792/1790215759",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102942830641684480/SiW_yP1E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 121,
+          "following_count": 106,
+          "like_count": 592,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 310
+        },
+        "url": "https://t.co/NxQBzx3XLz",
+        "username": "Zzz_error_3",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

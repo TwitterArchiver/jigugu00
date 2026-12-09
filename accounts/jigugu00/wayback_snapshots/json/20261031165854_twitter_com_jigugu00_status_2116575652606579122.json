@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2116575652606579122",
+    "created_at": "2026-10-31T16:58:54.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T17:58:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116575652606579122"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1503621214551494657",
+          "start": 3,
+          "username": "zrktoin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116575652606579122",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116457833231417832",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zrktoin: 如果你敢在现充朋友面前暴露你心理状态不是很好的事实那么有概率获得\n1.你怎么会这样想这也太悲观了吧\n2.我也很痛苦啊这世界上还有比你痛苦的多的人\n3.你就是整天想这些有的没的才这样的，多出门多锻炼多和人交流\n4.你心理承受能力太差了\n5.无病呻吟矫揉造…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2116575652606579122",
+        "created_at": "2026-10-31T16:58:54.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:58:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116575652606579122"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1503621214551494657",
+              "start": 3,
+              "username": "zrktoin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116575652606579122",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116457833231417832",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zrktoin: 如果你敢在现充朋友面前暴露你心理状态不是很好的事实那么有概率获得\n1.你怎么会这样想这也太悲观了吧\n2.我也很痛苦啊这世界上还有比你痛苦的多的人\n3.你就是整天想这些有的没的才这样的，多出门多锻炼多和人交流\n4.你心理承受能力太差了\n5.无病呻吟矫揉造…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1503621214551494657",
+        "conversation_id": "2116457833231417832",
+        "created_at": "2026-10-31T09:10:43.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T10:10:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116457833231417832"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116457833231417832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 3659,
+          "like_count": 157,
+          "quote_count": 2,
+          "reply_count": 10,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "如果你敢在现充朋友面前暴露你心理状态不是很好的事实那么有概率获得\n1.你怎么会这样想这也太悲观了吧\n2.我也很痛苦啊这世界上还有比你痛苦的多的人\n3.你就是整天想这些有的没的才这样的，多出门多锻炼多和人交流\n4.你心理承受能力太差了\n5.无病呻吟矫揉造作顾影自怜自嬷上瘾\n6.和其他人蛐蛐你。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2116575652606579122",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 930,
+          "following_count": 1112,
+          "like_count": 5770,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 2601
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-15T06:39:15.000Z",
+        "description": "精神状态时好时坏     \n推文内容为日常生活内心os，想到什么说什么\n本账号包含号主的经历思考xpoc等一切\n\n纯负能   喋喋不休者  每日输出一大堆废话者   \n如果有人被我吵到那么很抱歉。取关随意\n\n人生长恨\n回憶錄",
+        "id": "1503621214551494657",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116572383738016220",
+        "name": "鸿泥",
+        "pinned_tweet_id": "2070742770583777763",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1503621214551494657/1655493476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1537877358685741056/Kf691MgU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 99,
+          "following_count": 442,
+          "like_count": 14557,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 5338
+        },
+        "url": "",
+        "username": "zrktoin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

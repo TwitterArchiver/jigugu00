@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2128834216452641113",
+    "created_at": "2026-12-04T12:50:03.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T13:50:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128834216452641113"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2030372162503053312",
+          "start": 3,
+          "username": "KeitoQwQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128834216452641113",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 276
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128148554573058118",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KeitoQwQ: 我操，我感觉能和朋友打上炮的还是太牛逼了…总感觉像乱伦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2128834216452641113",
+        "created_at": "2026-12-04T12:50:03.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T13:50:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128834216452641113"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2030372162503053312",
+              "start": 3,
+              "username": "KeitoQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128834216452641113",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 276
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128148554573058118",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KeitoQwQ: 我操，我感觉能和朋友打上炮的还是太牛逼了…总感觉像乱伦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2030372162503053312",
+        "conversation_id": "2128148554573058118",
+        "created_at": "2026-12-02T15:25:29.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:25:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128148554573058118"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128148554573058118",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 662,
+          "impression_count": 1420322,
+          "like_count": 10745,
+          "quote_count": 65,
+          "reply_count": 201,
+          "retweet_count": 276
+        },
+        "reply_settings": "everyone",
+        "text": "我操，我感觉能和朋友打上炮的还是太牛逼了…总感觉像乱伦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2128834216452641113",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 953,
+          "following_count": 1154,
+          "like_count": 6672,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 2984
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-07T19:59:15.000Z",
+        "description": "神秘的人…我就发发牢骚呀\n防走丢@li1yuan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 16,
+                "username": "li1yuan"
+              }
+            ]
+          }
+        },
+        "id": "2030372162503053312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128164002274451940",
+        "name": "Keito",
+        "pinned_tweet_id": "2104230222652473716",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2030372162503053312/1790538234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107173180842393600/8cl4iOLm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2090,
+          "following_count": 41,
+          "like_count": 2511,
+          "listed_count": 2,
+          "media_count": 31,
+          "tweet_count": 828
+        },
+        "url": "",
+        "username": "KeitoQwQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

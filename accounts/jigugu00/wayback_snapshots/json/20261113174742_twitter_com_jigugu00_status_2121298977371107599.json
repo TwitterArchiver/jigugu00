@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2121298977371107599",
+    "created_at": "2026-11-13T17:47:42.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T18:47:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121298977371107599"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2041566777335750656",
+          "start": 3,
+          "username": "candiedecay"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121298977371107599",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 281
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121055377378979972",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @candiedecay: i wanna get high with another mentally ill girl"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2121298977371107599",
+        "created_at": "2026-11-13T17:47:42.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T18:47:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121298977371107599"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2041566777335750656",
+              "start": 3,
+              "username": "candiedecay"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121298977371107599",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 281
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121055377378979972",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @candiedecay: i wanna get high with another mentally ill girl"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041566777335750656",
+        "conversation_id": "2121055377378979972",
+        "created_at": "2026-11-13T01:39:43.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:39:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121055377378979972"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121055377378979972",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 10064,
+          "like_count": 994,
+          "quote_count": 19,
+          "reply_count": 31,
+          "retweet_count": 281
+        },
+        "reply_settings": "everyone",
+        "text": "i wanna get high with another mentally ill girl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121298977371107599",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1125,
+          "like_count": 6077,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2716
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T17:22:47.000Z",
+        "description": "oh who cares about anything anymore? one, two, the internet is the fuckin best !!! 🎀",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelcandy.straw.page",
+                "end": 23,
+                "expanded_url": "https://angelcandy.straw.page",
+                "start": 0,
+                "url": "https://t.co/nYcegXFINh"
+              }
+            ]
+          }
+        },
+        "id": "2041566777335750656",
+        "is_identity_verified": false,
+        "location": "heaven ",
+        "most_recent_tweet_id": "2121143583587840254",
+        "name": "angel 𝜗𝜚",
+        "pinned_tweet_id": "2105398035471581622",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041566777335750656/1791068191",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106520401798987776/yEp_uBCh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1547,
+          "following_count": 308,
+          "like_count": 4398,
+          "listed_count": 3,
+          "media_count": 243,
+          "tweet_count": 1806
+        },
+        "url": "https://t.co/nYcegXFINh",
+        "username": "candiedecay",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

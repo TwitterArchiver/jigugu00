@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2124334058297757887",
+    "created_at": "2026-11-22T02:48:02.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T03:48:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124334058297757887"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1426976880561901569",
+          "start": 3,
+          "username": "Cinnamonstar__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124334058297757887",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 530
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123998431739883574",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Cinnamonstar__: Eu fiz \"pspsps\" pra ela e apontei a câmera, ela olhou, parou, sentou e ficou me olhando com essa carinha adorável :( \nA…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2278,
+        "media_key": "3_2123998424575967232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXn1UFBXAAAw6A8.jpg",
+        "width": 2304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2124334058297757887",
+        "created_at": "2026-11-22T02:48:02.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T03:48:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124334058297757887"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1426976880561901569",
+              "start": 3,
+              "username": "Cinnamonstar__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124334058297757887",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 530
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123998431739883574",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Cinnamonstar__: Eu fiz \"pspsps\" pra ela e apontei a câmera, ela olhou, parou, sentou e ficou me olhando com essa carinha adorável :( \nA…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123998424575967232"
+          ]
+        },
+        "author_id": "1426976880561901569",
+        "conversation_id": "2123998431739883574",
+        "created_at": "2026-11-21T04:34:22.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T05:34:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123998431739883574"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rPzdZ2zNed",
+              "end": 184,
+              "expanded_url": "https://x.com/Cinnamonstar__/status/2123998431739883574/photo/1",
+              "media_key": "3_2123998424575967232",
+              "start": 161,
+              "url": "https://t.co/rPzdZ2zNed"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123998431739883574",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2123998424575967232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 215,
+          "impression_count": 96396,
+          "like_count": 14410,
+          "quote_count": 12,
+          "reply_count": 48,
+          "retweet_count": 530
+        },
+        "reply_settings": "everyone",
+        "text": "Eu fiz \"pspsps\" pra ela e apontei a câmera, ela olhou, parou, sentou e ficou me olhando com essa carinha adorável :( \nAmelie mamãe te ama tanto que chega a doer https://t.co/rPzdZ2zNed"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2124334058297757887",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 1131,
+          "like_count": 6342,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 2852
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-15T18:40:10.000Z",
+        "description": "— 𝘐𝘵'𝘴 𝘰𝘯 𝘮𝘦, 𝘺𝘰𝘶 𝘢𝘯𝘥 𝘐, 𝘚𝘵𝘶𝘤𝘬 𝘪𝘯 𝘵𝘩𝘪𝘴 𝘱𝘢𝘳𝘢𝘥𝘰𝘹.\n     – 𝘚𝘵𝘢𝘺 ⋮ 𝘌𝘯𝘨𝘦𝘯𝘦 ⋮ 𝘈𝘵𝘪𝘯𝘺 𖹭 ₊˚⊹⋆౨ৎ",
+        "id": "1426976880561901569",
+        "is_identity_verified": false,
+        "location": "She ⋮ He ‎꒰ᐢ. .ᐢ꒱₊˚⊹",
+        "most_recent_tweet_id": "2124323465574420754",
+        "name": "₊˚⊹ Ollie ✿",
+        "pinned_tweet_id": "2115679182315245900",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1426976880561901569/1795042959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122420951019032576/jbrygjof_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118,
+          "following_count": 187,
+          "like_count": 5766,
+          "listed_count": 1,
+          "media_count": 944,
+          "tweet_count": 18986
+        },
+        "url": "",
+        "username": "Cinnamonstar__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

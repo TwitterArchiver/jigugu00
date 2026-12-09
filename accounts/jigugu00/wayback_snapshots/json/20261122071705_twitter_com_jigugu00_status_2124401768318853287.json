@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124180777399128064"
+      ],
+      "media_source_tweet_id": [
+        "2124180784341033318"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2124401768318853287",
+    "created_at": "2026-11-22T07:17:05.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T08:17:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124401768318853287"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1940974189839884288",
+          "start": 3,
+          "username": "fuyutoranikukyu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/l0SG0ooUEN",
+          "end": 58,
+          "expanded_url": "https://x.com/fuyutoranikukyu/status/2124180784341033318/photo/1",
+          "media_key": "3_2124180777399128064",
+          "start": 35,
+          "url": "https://t.co/l0SG0ooUEN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124401768318853287",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2124180777399128064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 144
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124180784341033318",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fuyutoranikukyu: is this canon https://t.co/l0SG0ooUEN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124180777399128064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqbKaOWkAAa3FE.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124180777386561536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqbKaLW0AAzFoS.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124180777399128064"
+          ],
+          "media_source_tweet_id": [
+            "2124180784341033318"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2124401768318853287",
+        "created_at": "2026-11-22T07:17:05.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T08:17:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124401768318853287"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1940974189839884288",
+              "start": 3,
+              "username": "fuyutoranikukyu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/l0SG0ooUEN",
+              "end": 58,
+              "expanded_url": "https://x.com/fuyutoranikukyu/status/2124180784341033318/photo/1",
+              "media_key": "3_2124180777399128064",
+              "start": 35,
+              "url": "https://t.co/l0SG0ooUEN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124401768318853287",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2124180777399128064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 144
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124180784341033318",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fuyutoranikukyu: is this canon https://t.co/l0SG0ooUEN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124180777399128064",
+            "3_2124180777386561536"
+          ]
+        },
+        "author_id": "1940974189839884288",
+        "conversation_id": "2124180784341033318",
+        "created_at": "2026-11-21T16:38:59.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T17:38:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124180784341033318"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l0SG0ooUEN",
+              "end": 37,
+              "expanded_url": "https://x.com/fuyutoranikukyu/status/2124180784341033318/photo/1",
+              "media_key": "3_2124180777399128064",
+              "start": 14,
+              "url": "https://t.co/l0SG0ooUEN"
+            },
+            {
+              "display_url": "pic.x.com/l0SG0ooUEN",
+              "end": 37,
+              "expanded_url": "https://x.com/fuyutoranikukyu/status/2124180784341033318/photo/2",
+              "media_key": "3_2124180777386561536",
+              "start": 14,
+              "url": "https://t.co/l0SG0ooUEN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124180784341033318",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2124180777399128064"
+          },
+          {
+            "media_key": "3_2124180777386561536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 4592,
+          "like_count": 788,
+          "quote_count": 4,
+          "reply_count": 9,
+          "retweet_count": 144
+        },
+        "reply_settings": "everyone",
+        "text": "is this canon https://t.co/l0SG0ooUEN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2124401768318853287",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1131,
+          "like_count": 6374,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 2866
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-04T03:21:31.000Z",
+        "description": ":¨ ·.· ¨:\n `· . ≽^•˕•^≼⟆ irl tiger\n꒰ artist , figure collector ꒱\n ♡ jacko valentine - aria hale﹒ ₊⊹\npfp @kitty_a1a banner @Lainey153045 priv @tigerpawpads",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 114,
+                "start": 104,
+                "username": "kitty_a1a"
+              },
+              {
+                "end": 135,
+                "start": 122,
+                "username": "Lainey153045"
+              },
+              {
+                "end": 154,
+                "start": 141,
+                "username": "tigerpawpads"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "vgen.co/fuyutoranikukyu",
+                "end": 23,
+                "expanded_url": "https://vgen.co/fuyutoranikukyu",
+                "start": 0,
+                "url": "https://t.co/Bm9gKMLjaA"
+              }
+            ]
+          }
+        },
+        "id": "1940974189839884288",
+        "is_identity_verified": false,
+        "location": "my room",
+        "most_recent_tweet_id": "2124198620823982560",
+        "name": "tabi 🐯🤍",
+        "pinned_tweet_id": "2011682098109956135",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1940974189839884288/1792051593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110633697481224192/Pu4oghUB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 410,
+          "following_count": 86,
+          "like_count": 3861,
+          "listed_count": 1,
+          "media_count": 339,
+          "tweet_count": 1700
+        },
+        "url": "https://t.co/Bm9gKMLjaA",
+        "username": "fuyutoranikukyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

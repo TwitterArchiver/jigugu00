@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2127758939848925207",
+    "created_at": "2026-12-01T15:03:11.000Z",
+    "display_text_range": [
+      7,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T16:03:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127780555433607498"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1912156414111342592",
+          "start": 0,
+          "username": "JXqnq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127780555433607498",
+    "in_reply_to_user_id": "1912156414111342592",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127758939848925207",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JXqnq 这谁不想吃。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127758929178570752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdReQVasAANXZN.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127758929136660481",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdReQLbMAEzui7.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2127758939848925207",
+        "created_at": "2026-12-01T15:03:11.000Z",
+        "display_text_range": [
+          7,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T16:03:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127780555433607498"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1912156414111342592",
+              "start": 0,
+              "username": "JXqnq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127780555433607498",
+        "in_reply_to_user_id": "1912156414111342592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127758939848925207",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JXqnq 这谁不想吃。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127758929178570752",
+            "3_2127758929136660481"
+          ]
+        },
+        "author_id": "1912156414111342592",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2127758939848925207",
+        "created_at": "2026-12-01T13:37:17.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T14:37:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127758939848925207"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/U5EyR6LBL8",
+              "end": 64,
+              "expanded_url": "https://x.com/JXqnq/status/2127758939848925207/photo/1",
+              "media_key": "3_2127758929178570752",
+              "start": 41,
+              "url": "https://t.co/U5EyR6LBL8"
+            },
+            {
+              "display_url": "pic.x.com/U5EyR6LBL8",
+              "end": 64,
+              "expanded_url": "https://x.com/JXqnq/status/2127758939848925207/photo/2",
+              "media_key": "3_2127758929136660481",
+              "start": 41,
+              "url": "https://t.co/U5EyR6LBL8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127758939848925207",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127758929178570752"
+          },
+          {
+            "media_key": "3_2127758929136660481"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 176,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "刚出炉的400mg pr*46t🧟\n\n45t氯硝、68t唑吡坦\n\n听着有无感觉🥰 https://t.co/U5EyR6LBL8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2127780555433607498",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 952,
+          "following_count": 1153,
+          "like_count": 6645,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 2972
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-15T14:50:17.000Z",
+        "description": "同类互fo喵🍥\n🚪：58聊/388可/588可/888夜\n匿名提问：https://t.co/clOpxF0Jdr\n一只戒当杯子的木桶饭，半证含🍬？，小o💊，全部炸柜，hrt：26.5.1，67家长，重度焦郁，🔥0 ，169，58kg\n宝宝：@Seven_Eraya好哥哥：@tongzi90003",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Seven_Eraya"
+              },
+              {
+                "end": 149,
+                "start": 137,
+                "username": "tongzi90003"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/jxqnq",
+                "end": 57,
+                "expanded_url": "https://ngl.link/jxqnq",
+                "start": 34,
+                "url": "https://t.co/clOpxF0Jdr"
+              }
+            ]
+          }
+        },
+        "id": "1912156414111342592",
+        "is_identity_verified": false,
+        "location": "距你721m",
+        "most_recent_tweet_id": "2127774133589254331",
+        "name": "江寻喵🍥",
+        "pinned_tweet_id": "2124508638484255192",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1912156414111342592/1777643724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050209151322935296/RoMWjZ67_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1716,
+          "following_count": 478,
+          "like_count": 152,
+          "listed_count": 3,
+          "media_count": 138,
+          "tweet_count": 689
+        },
+        "url": "",
+        "username": "JXqnq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126769678190321838",
+    "created_at": "2026-11-28T20:06:19.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T21:06:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126769678190321838"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/RatInControl/s…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/RatInControl/status/2126496299604164918",
+          "start": 9,
+          "url": "https://t.co/dzJ88MMI8C"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126769678190321838",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126496299604164918",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "小肥鼠让我先亲。 https://t.co/dzJ88MMI8C"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 21802,
+        "height": 1280,
+        "media_key": "13_2126406225562685440",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126406225562685440/img/BXpcgbpQxNPQJKR5.jpg",
+        "public_metrics": {
+          "view_count": 77196
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126406225562685440/vid/avc1/320x568/qMwP5zmw8ldsts5q.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126406225562685440/vid/avc1/480x852/a1Dtw5_PR5pigFsA.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126406225562685440/vid/avc1/720x1280/wSWRb_zR-IWe2Vpj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126406225562685440/pl/1dR6y7VE_3gpFnBR.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126769678190321838",
+        "created_at": "2026-11-28T20:06:19.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T21:06:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126769678190321838"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/RatInControl/s…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/RatInControl/status/2126496299604164918",
+              "start": 9,
+              "url": "https://t.co/dzJ88MMI8C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126769678190321838",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126496299604164918",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "小肥鼠让我先亲。 https://t.co/dzJ88MMI8C"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126406225562685440"
+          ]
+        },
+        "author_id": "1961723126158397440",
+        "conversation_id": "2126496299604164918",
+        "created_at": "2026-11-28T02:00:00.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T03:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126496299604164918"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gbcHnPnZED",
+              "end": 50,
+              "expanded_url": "https://x.com/RatInControl/status/2126496299604164918/video/1",
+              "media_key": "13_2126406225562685440",
+              "start": 27,
+              "url": "https://t.co/gbcHnPnZED"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126496299604164918",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2126406225562685440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1189,
+          "impression_count": 235842,
+          "like_count": 9031,
+          "quote_count": 157,
+          "reply_count": 28,
+          "retweet_count": 1246
+        },
+        "reply_settings": "everyone",
+        "text": "they call him mr bombastic https://t.co/gbcHnPnZED"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126769678190321838",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1149,
+          "like_count": 6481,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 2916
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-30T09:30:45.000Z",
+        "description": "ratthew the rat | dm for removal, credit or submission.",
+        "id": "1961723126158397440",
+        "is_identity_verified": false,
+        "location": "look under your bed ",
+        "most_recent_tweet_id": "2126647312147439659",
+        "name": "Rat",
+        "pinned_tweet_id": "2119054491563577418",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1961723126158397440/1777671654",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050329640502173697/LmVm9UQ1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16304,
+          "following_count": 98,
+          "like_count": 7933,
+          "listed_count": 74,
+          "media_count": 2077,
+          "tweet_count": 8895
+        },
+        "url": "",
+        "username": "RatInControl",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

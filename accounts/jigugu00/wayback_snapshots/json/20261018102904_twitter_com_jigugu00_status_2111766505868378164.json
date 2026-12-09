@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111616914287976448"
+      ],
+      "media_source_tweet_id": [
+        "2111616928628294006"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2111766505868378164",
+    "created_at": "2026-10-18T10:29:04.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T11:29:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111766505868378164"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2080919208901095424",
+          "start": 3,
+          "username": "lycholily"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HU4hHjxsEi",
+          "end": 122,
+          "expanded_url": "https://x.com/lycholily/status/2111616928628294006/video/1",
+          "media_key": "13_2111616914287976448",
+          "start": 99,
+          "url": "https://t.co/HU4hHjxsEi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111766505868378164",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2111616914287976448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3264
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111616928628294006",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lycholily: How it feels to say “but it has serious topics” when it’s a show/game made for kids https://t.co/HU4hHjxsEi"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10000,
+        "height": 394,
+        "media_key": "13_2111616914287976448",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111616914287976448/img/fYzgrVQ582hBG06V.jpg",
+        "public_metrics": {
+          "view_count": 110968
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111616914287976448/vid/avc1/372x270/h5dhry3WSvBUiTkn.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111616914287976448/vid/avc1/544x394/IsYOJ3T9Z0-hjFGj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111616914287976448/pl/60j9KqM9SdtJzFI9.m3u8"
+          }
+        ],
+        "width": 544
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111616914287976448"
+          ],
+          "media_source_tweet_id": [
+            "2111616928628294006"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2111766505868378164",
+        "created_at": "2026-10-18T10:29:04.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:29:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111766505868378164"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2080919208901095424",
+              "start": 3,
+              "username": "lycholily"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HU4hHjxsEi",
+              "end": 122,
+              "expanded_url": "https://x.com/lycholily/status/2111616928628294006/video/1",
+              "media_key": "13_2111616914287976448",
+              "start": 99,
+              "url": "https://t.co/HU4hHjxsEi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111766505868378164",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2111616914287976448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3264
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111616928628294006",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lycholily: How it feels to say “but it has serious topics” when it’s a show/game made for kids https://t.co/HU4hHjxsEi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111616914287976448"
+          ]
+        },
+        "author_id": "2080919208901095424",
+        "conversation_id": "2111616928628294006",
+        "created_at": "2026-10-18T00:34:42.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T01:34:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111616928628294006"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HU4hHjxsEi",
+              "end": 107,
+              "expanded_url": "https://x.com/lycholily/status/2111616928628294006/video/1",
+              "media_key": "13_2111616914287976448",
+              "start": 84,
+              "url": "https://t.co/HU4hHjxsEi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111616928628294006",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2111616914287976448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1949,
+          "impression_count": 158913,
+          "like_count": 20229,
+          "quote_count": 192,
+          "reply_count": 54,
+          "retweet_count": 3264
+        },
+        "reply_settings": "everyone",
+        "text": "How it feels to say “but it has serious topics” when it’s a show/game made for kids https://t.co/HU4hHjxsEi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2111766505868378164",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 786,
+          "following_count": 994,
+          "like_count": 5355,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 2429
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-25T07:33:14.000Z",
+        "description": "I ♡ my precious White Lily!\n#CRTWT\nFree Palestine 🇵🇸",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 34,
+                "start": 28,
+                "tag": "CRTWT"
+              }
+            ]
+          }
+        },
+        "id": "2080919208901095424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111734534190604409",
+        "name": "Lycho",
+        "pinned_tweet_id": "2106679201952600463",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2080919208901095424/1792264265",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111535188169596929/onkQVeOP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 879,
+          "following_count": 266,
+          "like_count": 2175,
+          "listed_count": 2,
+          "media_count": 790,
+          "tweet_count": 4356
+        },
+        "url": "",
+        "username": "lycholily",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

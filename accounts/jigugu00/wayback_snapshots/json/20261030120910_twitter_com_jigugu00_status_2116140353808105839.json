@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2115610554685599745",
+    "created_at": "2026-10-30T12:09:10.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T13:09:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116140353808105839"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1519632988815839233",
+          "start": 0,
+          "username": "Anagennisi_DP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116140353808105839",
+    "in_reply_to_user_id": "1519632988815839233",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115610554685599745",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Anagennisi_DP 。。抱抱宝"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2115610554685599745",
+        "created_at": "2026-10-30T12:09:10.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T13:09:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116140353808105839"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1519632988815839233",
+              "start": 0,
+              "username": "Anagennisi_DP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116140353808105839",
+        "in_reply_to_user_id": "1519632988815839233",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115610554685599745",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Anagennisi_DP 。。抱抱宝"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1519632988815839233",
+        "conversation_id": "2115610554685599745",
+        "created_at": "2026-10-29T01:03:57.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T02:03:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115610554685599745"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2115610554685599745",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 13063,
+          "like_count": 169,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "操你妈我被晶了。我药全被收了拼死保下两盒盐野义。\n很好笑的是那个警察哪些我的白兔问我为啥不买阿片类。他说白兔是右美沙芬，\n不要买单方右美！不要买单方右美！任何需要邮寄的都不行！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2116140353808105839",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 897,
+          "following_count": 1007,
+          "like_count": 5608,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 2516
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-28T11:02:03.000Z",
+        "description": "",
+        "id": "1519632988815839233",
+        "is_identity_verified": false,
+        "location": "？？？",
+        "most_recent_tweet_id": "2116134122808844479",
+        "name": "Anagennisi...",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1519632988815839233/1792879864",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106453899272155136/3fxzYRcA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 783,
+          "like_count": 5385,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 1093
+        },
+        "url": "",
+        "username": "Anagennisi_DP",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2108540776422797571",
+    "created_at": "2026-10-10T12:53:08.000Z",
+    "display_text_range": [
+      17,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T13:53:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108903659228762236"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1537009225716576257",
+          "start": 0,
+          "username": "JINPINGslutflop"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108903659228762236",
+    "in_reply_to_user_id": "1537009225716576257",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108540776422797571",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JINPINGslutflop 我操这个脸看得我好舒服。。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 976,
+        "media_key": "3_2108540767224651776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUMKqADa4AACzeT.jpg",
+        "width": 1011
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2108540776422797571",
+        "created_at": "2026-10-10T12:53:08.000Z",
+        "display_text_range": [
+          17,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T13:53:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108903659228762236"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1537009225716576257",
+              "start": 0,
+              "username": "JINPINGslutflop"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108903659228762236",
+        "in_reply_to_user_id": "1537009225716576257",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108540776422797571",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JINPINGslutflop 我操这个脸看得我好舒服。。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108540767224651776"
+          ]
+        },
+        "author_id": "1537009225716576257",
+        "conversation_id": "2108540776422797571",
+        "created_at": "2026-10-09T12:51:10.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T13:51:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108540776422797571"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Zh0vIdNGqw",
+              "end": 27,
+              "expanded_url": "https://x.com/JINPINGslutflop/status/2108540776422797571/photo/1",
+              "media_key": "3_2108540767224651776",
+              "start": 4,
+              "url": "https://t.co/Zh0vIdNGqw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108540776422797571",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108540767224651776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 218,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "自设酱 https://t.co/Zh0vIdNGqw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2108903659228762236",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 746,
+          "following_count": 951,
+          "like_count": 4948,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2323
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-15T09:49:00.000Z",
+        "description": "(°ロ°)\nDMC VN/新VN🔁❌ 泥塑公泥塑嬷",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "archiveofourown.org/users/Mie_mie5…",
+                "end": 23,
+                "expanded_url": "https://archiveofourown.org/users/Mie_mie555/pseuds/Mie_mie555",
+                "start": 0,
+                "url": "https://t.co/MyLhgTMBYr"
+              }
+            ]
+          }
+        },
+        "id": "1537009225716576257",
+        "is_identity_verified": false,
+        "location": "咩之国",
+        "most_recent_tweet_id": "2108891604207722556",
+        "name": "咩工刀",
+        "pinned_tweet_id": "2108050049448198336",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1537009225716576257/1791630180",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107085625514164224/WoWY6zbs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 964,
+          "following_count": 2373,
+          "like_count": 115716,
+          "listed_count": 3,
+          "media_count": 1663,
+          "tweet_count": 13789
+        },
+        "url": "https://t.co/MyLhgTMBYr",
+        "username": "JINPINGslutflop",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

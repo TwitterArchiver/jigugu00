@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2119305002242150904",
+    "created_at": "2026-11-08T05:44:21.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T06:44:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119305002242150904"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2119034295969091584",
+          "start": 3,
+          "username": "wR6nM9xP2kT"
+        },
+        {
+          "end": 42,
+          "id": "2102204360327671809",
+          "start": 32,
+          "username": "4nVi2ge7Y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119305002242150904",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119260296397353284",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wR6nM9xP2kT: 这个人让她家狗用ai爬了我大号@4nVi2ge7Y 的全部帖子训练出一个蒸馏我的agent。\n真的很恶心，一开始就是因为这个学人精copy我才让我不适痛苦的，现在把这一点直接做到登峰造极惹。\n我讲实话哦，你们如果有谁和她一起玩的就把我B掉。\n同…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119260288411463680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWkgAQVbcAA2huh.jpg",
+        "width": 1244
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2119305002242150904",
+        "created_at": "2026-11-08T05:44:21.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T06:44:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119305002242150904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2119034295969091584",
+              "start": 3,
+              "username": "wR6nM9xP2kT"
+            },
+            {
+              "end": 42,
+              "id": "2102204360327671809",
+              "start": 32,
+              "username": "4nVi2ge7Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119305002242150904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119260296397353284",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wR6nM9xP2kT: 这个人让她家狗用ai爬了我大号@4nVi2ge7Y 的全部帖子训练出一个蒸馏我的agent。\n真的很恶心，一开始就是因为这个学人精copy我才让我不适痛苦的，现在把这一点直接做到登峰造极惹。\n我讲实话哦，你们如果有谁和她一起玩的就把我B掉。\n同…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119260288411463680"
+          ]
+        },
+        "author_id": "2119034295969091584",
+        "conversation_id": "2119260296397353284",
+        "created_at": "2026-11-08T02:46:43.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T03:46:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119260296397353284"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 25,
+              "id": "2102204360327671809",
+              "start": 15,
+              "username": "4nVi2ge7Y"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wMmaNmKM3B",
+              "end": 175,
+              "expanded_url": "https://x.com/wR6nM9xP2kT/status/2119260296397353284/photo/1",
+              "media_key": "3_2119260288411463680",
+              "start": 152,
+              "url": "https://t.co/wMmaNmKM3B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119260296397353284",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119260288411463680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 934,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "这个人让她家狗用ai爬了我大号@4nVi2ge7Y 的全部帖子训练出一个蒸馏我的agent。\n真的很恶心，一开始就是因为这个学人精copy我才让我不适痛苦的，现在把这一点直接做到登峰造极惹。\n我讲实话哦，你们如果有谁和她一起玩的就把我B掉。\n同时你们自己也请小心，哪天惹她不开心了被她家狗开盒开全家哦。 https://t.co/wMmaNmKM3B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2119305002242150904",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1120,
+          "like_count": 6043,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 2700
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-07T11:49:56.000Z",
+        "description": "愛，愛，愛\n大号：@4nVi2ge7Y",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 9,
+                "username": "4nVi2ge7Y"
+              }
+            ]
+          }
+        },
+        "id": "2119034295969091584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119277813832495189",
+        "name": "mZ8wL4cX3vN",
+        "pinned_tweet_id": "2119040394675777625",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119034295969091584/1794052834",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119037048556539904/RUZg0tLp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 42,
+          "like_count": 19,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "wR6nM9xP2kT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T01:14:40.000Z",
+        "description": "愛，愛，愛",
+        "id": "2102204360327671809",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118986949268754809",
+        "name": "zT3xL8mP0vC",
+        "pinned_tweet_id": "2102583199788593529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102204360327671809/1790039808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102205066707156992/t_4XPOTa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 413,
+          "following_count": 391,
+          "like_count": 6546,
+          "listed_count": 0,
+          "media_count": 609,
+          "tweet_count": 1889
+        },
+        "url": "",
+        "username": "4nVi2ge7Y",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

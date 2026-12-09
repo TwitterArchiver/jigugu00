@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118285954138189824"
+      ],
+      "media_source_tweet_id": [
+        "2121913096877031821"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2124068553716580371",
+    "created_at": "2026-11-21T09:13:01.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T10:13:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124068553716580371"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1313122922886643714",
+          "start": 3,
+          "username": "x_angelkawaii_x"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fXINhsad2W",
+          "end": 58,
+          "expanded_url": "https://x.com/x_angelkawaii_x/status/2121913096877031821/photo/1",
+          "media_key": "3_2118285954138189824",
+          "start": 35,
+          "url": "https://t.co/fXINhsad2W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124068553716580371",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2118285954138189824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1075
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121913096877031821",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @x_angelkawaii_x: いんたーねっと・えんじぇぅ https://t.co/fXINhsad2W"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 684,
+        "media_key": "3_2118285954138189824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWWp2iUbMAAfi4I.png",
+        "width": 596
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118285954138189824"
+          ],
+          "media_source_tweet_id": [
+            "2121913096877031821"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2124068553716580371",
+        "created_at": "2026-11-21T09:13:01.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T10:13:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124068553716580371"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1313122922886643714",
+              "start": 3,
+              "username": "x_angelkawaii_x"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fXINhsad2W",
+              "end": 58,
+              "expanded_url": "https://x.com/x_angelkawaii_x/status/2121913096877031821/photo/1",
+              "media_key": "3_2118285954138189824",
+              "start": 35,
+              "url": "https://t.co/fXINhsad2W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124068553716580371",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118285954138189824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1075
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121913096877031821",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @x_angelkawaii_x: いんたーねっと・えんじぇぅ https://t.co/fXINhsad2W"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118285954138189824"
+          ]
+        },
+        "author_id": "1313122922886643714",
+        "conversation_id": "2121913096877031821",
+        "created_at": "2026-11-15T10:28:00.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T11:28:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121913096877031821"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fXINhsad2W",
+              "end": 37,
+              "expanded_url": "https://x.com/x_angelkawaii_x/status/2121913096877031821/photo/1",
+              "media_key": "3_2118285954138189824",
+              "start": 14,
+              "url": "https://t.co/fXINhsad2W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121913096877031821",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118285954138189824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 357,
+          "impression_count": 92293,
+          "like_count": 9644,
+          "quote_count": 10,
+          "reply_count": 9,
+          "retweet_count": 1075
+        },
+        "reply_settings": "everyone",
+        "text": "いんたーねっと・えんじぇぅ https://t.co/fXINhsad2W"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2124068553716580371",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 1127,
+          "like_count": 6288,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2822
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-05T14:24:53.000Z",
+        "description": "ほんとうは幸せを知っているのに 不幸なフリ辞められないね",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.com",
+                "end": 23,
+                "expanded_url": "https://angelkawaii.com/",
+                "start": 0,
+                "url": "https://t.co/vvQuMSgTJf"
+              }
+            ]
+          }
+        },
+        "id": "1313122922886643714",
+        "is_identity_verified": false,
+        "location": "キミのぱそこん",
+        "most_recent_tweet_id": "2123998337300885795",
+        "name": "🎀超絶最かわ🎀てんしちゃん",
+        "pinned_tweet_id": "2089188969435246918",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1313122922886643714/1767944915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071122258123431936/Sz2KrF5P_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 549321,
+          "following_count": 1,
+          "like_count": 43,
+          "listed_count": 1142,
+          "media_count": 920,
+          "tweet_count": 2098
+        },
+        "url": "https://t.co/vvQuMSgTJf",
+        "username": "x_angelkawaii_x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

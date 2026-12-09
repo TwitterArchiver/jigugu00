@@ -1,0 +1,462 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2113996603849851348",
+    "created_at": "2026-10-24T14:10:41.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T15:10:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113996603849851348"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/DevilConnectio…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/DevilConnection/status/2113933518908936397",
+          "start": 9,
+          "url": "https://t.co/NpMjjy439j"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113996603849851348",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113933518908936397",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实我喜欢这个。 https://t.co/NpMjjy439j"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2113465480984113152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVSJqEcbsAAbxVx.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2113996603849851348",
+        "created_at": "2026-10-24T14:10:41.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T15:10:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113996603849851348"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/DevilConnectio…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/DevilConnection/status/2113933518908936397",
+              "start": 9,
+              "url": "https://t.co/NpMjjy439j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113996603849851348",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113933518908936397",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实我喜欢这个。 https://t.co/NpMjjy439j"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113465480984113152"
+          ]
+        },
+        "author_id": "1610134844180430850",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2113933518908936397",
+        "created_at": "2026-10-24T10:00:00.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T11:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113933518908936397"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 36,
+              "tag": "でびコネ"
+            },
+            {
+              "end": 121,
+              "start": 113,
+              "tag": "でびコネ1周年"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QXdJSYuRsi",
+              "end": 145,
+              "expanded_url": "https://x.com/DevilConnection/status/2113933518908936397/photo/1",
+              "media_key": "3_2113465480984113152",
+              "start": 122,
+              "url": "https://t.co/QXdJSYuRsi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113933518908936397",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113465480984113152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 41,
+                "start": 36,
+                "tag": "でびコネ"
+              },
+              {
+                "end": 121,
+                "start": 113,
+                "tag": "でびコネ1周年"
+              }
+            ]
+          },
+          "text": "【でびるコネクショん1st Anniversary カウントダウン😈】\n#でびコネ 1周年まで、あと7日！\n\n本日より、1周年バージョンアップデートに向けたカウントダウンがスタート！1日1枚ステキなイラストをお届けします🎨\n\n#でびコネ1周年"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 193,
+          "impression_count": 34224,
+          "like_count": 1611,
+          "quote_count": 27,
+          "reply_count": 6,
+          "retweet_count": 572
+        },
+        "reply_settings": "everyone",
+        "text": "【でびるコネクショん1st Anniversary カウントダウン😈】\n#でびコネ 1周年まで、あと7日！\n\n本日より、1周年バージョンアップデートに向けたカウントダウンがスタート！1日1枚ステキなイラストをお届けします🎨\n\n#でびコネ1周年 https://t.co/QXdJSYuRsi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2113996603849851348",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 798,
+          "following_count": 1005,
+          "like_count": 5530,
+          "listed_count": 0,
+          "media_count": 83,
+          "tweet_count": 2492
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-03T04:44:12.000Z",
+        "description": "「背徳的なコト…しちまう～？」悪魔わからせアドベンチャー『でびるコネクショん』#でびコネ の情報を発信していきます😈 公式サイト▹▹▹ https://t.co/nhd0uMLBn6",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 44,
+                "start": 39,
+                "tag": "でびコネ"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "bayachao.com/devil-connecti…",
+                "end": 91,
+                "expanded_url": "https://bayachao.com/devil-connection",
+                "start": 68,
+                "url": "https://t.co/nhd0uMLBn6"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "store.steampowered.com/app/3054820",
+                "end": 23,
+                "expanded_url": "https://store.steampowered.com/app/3054820",
+                "start": 0,
+                "url": "https://t.co/qKCKt5lKig"
+              }
+            ]
+          }
+        },
+        "id": "1610134844180430850",
+        "is_identity_verified": false,
+        "location": "マジリシア",
+        "most_recent_tweet_id": "2113933518908936397",
+        "name": "でびるコネクショん【公式】",
+        "pinned_tweet_id": "2111019319941603337",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1610134844180430850/1731642186",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1857356464253554688/9zU65oAv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27787,
+          "following_count": 4,
+          "like_count": 2973,
+          "listed_count": 69,
+          "media_count": 256,
+          "tweet_count": 1667
+        },
+        "url": "https://t.co/qKCKt5lKig",
+        "username": "DevilConnection",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

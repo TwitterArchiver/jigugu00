@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2124030996018512259",
+    "created_at": "2026-11-21T06:43:46.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T07:43:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124030996018512259"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lvovl3/status/…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/lvovl3/status/2124023560268382356",
+          "start": 9,
+          "url": "https://t.co/rmJjfbcTl3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124030996018512259",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124023560268382356",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "请帮帮这个宝宝… https://t.co/rmJjfbcTl3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2124030996018512259",
+        "created_at": "2026-11-21T06:43:46.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T07:43:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124030996018512259"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lvovl3/status/…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/lvovl3/status/2124023560268382356",
+              "start": 9,
+              "url": "https://t.co/rmJjfbcTl3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124030996018512259",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124023560268382356",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "请帮帮这个宝宝… https://t.co/rmJjfbcTl3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1994724283176947712",
+        "conversation_id": "2124023560268382356",
+        "created_at": "2026-11-21T06:14:13.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T07:14:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124023560268382356"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124023560268382356",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我想知道，跨女对雌激素貌似比我了解得更多\n\n我只要激素一波动就开始发疯然后计划自杀，一个月有半个月都在疯疯癫癫\n偶尔会有胸胀胸痛这种跟月经有关的症状\n来了月经就全都好了\n\n我在咨询了医生之后六月开始吃优思悦 只吃粉片\n貌似，改善了这个问题，很久没有回到这么疯的状态了\n\n但是，最近又开始出现之前这种精神状态和胸胀胸痛\n\n我唯一做的，不“正确”的事\n是有一天漏服\n大概在接近12h的时候补服了一颗\n然后就开始不太好\n\n我大概吃了这么多天只有这一天漏服然后补服\n\n除了等待慢慢改善，有什么，让雌激素或别的什么激素总之是这些相关的\n稍微改善一点的办法吗\n我有在补镁和鱼油 我听说这样会好一些\n我真的快坚持不下去了\n\n我是双A，在我咨询医生之前，查到的资料顺女中会因为这个增加对激素的敏感程度所以更多可能性有经期综合征"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 83,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我想知道，跨女对雌激素貌似比我了解得更多\n\n我只要激素一波动就开始发疯然后计划自杀，一个月有半个月都在疯疯癫癫\n偶尔会有胸胀胸痛这种跟月经有关的症状\n来了月经就全都好了\n\n我在咨询了医生之后六月开始吃优思悦 只吃粉片\n貌似，改善了这个问题，很久没有回到这么疯的状态了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2124030996018512259",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 1126,
+          "like_count": 6267,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2815
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-29T11:05:37.000Z",
+        "description": "22岁AUDHD/双相/精神分裂/ed/所有过量只是为了活着\ngirl but not human/not alien不是外星人\n精神没有正常过/人生是被恐惧追赶着逃跑\n有🚪88/爱我请口令红包@luciawannadone",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 97,
+                "username": "luciawannadone"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/pwcy8h7qxdid8i…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/pwcy8h7qxdid8ih?t=46aaLE&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/F9es2wWCNH"
+              }
+            ]
+          }
+        },
+        "id": "1994724283176947712",
+        "is_identity_verified": false,
+        "location": "蓝名里推  链接提问箱",
+        "most_recent_tweet_id": "2124026518334742821",
+        "name": "只是想不存在",
+        "pinned_tweet_id": "2111143458459222025",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1994724283176947712/1784616875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079459942181007360/74nzgbYS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 706,
+          "following_count": 1018,
+          "like_count": 11544,
+          "listed_count": 4,
+          "media_count": 1232,
+          "tweet_count": 12484
+        },
+        "url": "https://t.co/F9es2wWCNH",
+        "username": "lvovl3",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

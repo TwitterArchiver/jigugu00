@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126637740410417152"
+      ],
+      "media_source_tweet_id": [
+        "2126637767279153182"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126743274589507626",
+    "created_at": "2026-11-28T18:21:24.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T19:21:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126743274589507626"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1420182321907609600",
+          "start": 3,
+          "username": "3aniiin_ovo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3lKOULjp47",
+          "end": 54,
+          "expanded_url": "https://x.com/3aniiin_ovo/status/2126637767279153182/video/1",
+          "media_key": "13_2126637740410417152",
+          "start": 31,
+          "url": "https://t.co/3lKOULjp47"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126743274589507626",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2126637740410417152"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126637767279153182",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @3aniiin_ovo: 进我被窝？那就是被我玩的命 https://t.co/3lKOULjp47"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5835,
+        "height": 1280,
+        "media_key": "13_2126637740410417152",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126637740410417152/img/9AM2DL94F4ZrA3-i.jpg",
+        "public_metrics": {
+          "view_count": 587
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126637740410417152/vid/avc1/320x568/fTLhoxdQa-HrI740.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126637740410417152/vid/avc1/480x852/4j3tEYcivvuRvo7g.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126637740410417152/vid/avc1/720x1280/1yOwNdzlZC-kIiO8.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126637740410417152/pl/FETPRFj_Bv6uSo3n.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126637740410417152"
+          ],
+          "media_source_tweet_id": [
+            "2126637767279153182"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126743274589507626",
+        "created_at": "2026-11-28T18:21:24.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T19:21:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126743274589507626"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1420182321907609600",
+              "start": 3,
+              "username": "3aniiin_ovo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3lKOULjp47",
+              "end": 54,
+              "expanded_url": "https://x.com/3aniiin_ovo/status/2126637767279153182/video/1",
+              "media_key": "13_2126637740410417152",
+              "start": 31,
+              "url": "https://t.co/3lKOULjp47"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126743274589507626",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126637740410417152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126637767279153182",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @3aniiin_ovo: 进我被窝？那就是被我玩的命 https://t.co/3lKOULjp47"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126637740410417152"
+          ]
+        },
+        "author_id": "1420182321907609600",
+        "conversation_id": "2126637767279153182",
+        "created_at": "2026-11-28T11:22:09.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:22:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126637767279153182"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3lKOULjp47",
+              "end": 37,
+              "expanded_url": "https://x.com/3aniiin_ovo/status/2126637767279153182/video/1",
+              "media_key": "13_2126637740410417152",
+              "start": 14,
+              "url": "https://t.co/3lKOULjp47"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126637767279153182",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126637740410417152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 1592,
+          "like_count": 172,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "进我被窝？那就是被我玩的命 https://t.co/3lKOULjp47"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126743274589507626",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 948,
+          "following_count": 1150,
+          "like_count": 6458,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 2906
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-28T00:40:42.000Z",
+        "description": "🇨🇳/world peace\n是喜欢老鼠和日本学生制服的一位女子",
+        "id": "1420182321907609600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126696439208391064",
+        "name": "チョウ",
+        "pinned_tweet_id": "2124061730812895536",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1420182321907609600/1794922734",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125506380165734400/KwE7q4kd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 185,
+          "following_count": 75,
+          "like_count": 9362,
+          "listed_count": 3,
+          "media_count": 573,
+          "tweet_count": 4155
+        },
+        "url": "",
+        "username": "3aniiin_ovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

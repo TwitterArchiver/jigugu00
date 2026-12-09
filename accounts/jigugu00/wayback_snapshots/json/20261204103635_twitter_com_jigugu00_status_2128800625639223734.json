@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2128800625639223734",
+    "created_at": "2026-12-04T10:36:35.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T11:36:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128800625639223734"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1677944651310047232",
+          "start": 3,
+          "username": "Sophieee_simp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128800625639223734",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1627
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128182774922403876",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Sophieee_simp: 你妈的我搜自残教程给我出了自慰教程"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2128800625639223734",
+        "created_at": "2026-12-04T10:36:35.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T11:36:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128800625639223734"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1677944651310047232",
+              "start": 3,
+              "username": "Sophieee_simp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128800625639223734",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1627
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128182774922403876",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Sophieee_simp: 你妈的我搜自残教程给我出了自慰教程"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1677944651310047232",
+        "conversation_id": "2128182774922403876",
+        "created_at": "2026-12-02T17:41:27.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T18:41:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128182774922403876"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128182774922403876",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 419,
+          "impression_count": 258869,
+          "like_count": 12905,
+          "quote_count": 107,
+          "reply_count": 189,
+          "retweet_count": 1627
+        },
+        "reply_settings": "everyone",
+        "text": "你妈的我搜自残教程给我出了自慰教程"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2128800625639223734",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 953,
+          "following_count": 1154,
+          "like_count": 6653,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 2976
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-09T07:36:12.000Z",
+        "description": "☆#重力系女子",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 7,
+                "start": 1,
+                "tag": "重力系女子"
+              }
+            ]
+          }
+        },
+        "id": "1677944651310047232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128795818165780883",
+        "name": "i know im sick",
+        "pinned_tweet_id": "2128182774922403876",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1677944651310047232/1796377170",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128518035246043136/lHDnpxvK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 1251,
+          "like_count": 15669,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 2029
+        },
+        "url": "",
+        "username": "Sophieee_simp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

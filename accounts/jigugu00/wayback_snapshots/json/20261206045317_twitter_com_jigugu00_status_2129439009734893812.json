@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129323273242501120"
+      ],
+      "media_source_tweet_id": [
+        "2129323281715265550"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2129439009734893812",
+    "created_at": "2026-12-06T04:53:17.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T05:53:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129439009734893812"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1646906766414819339",
+          "start": 3,
+          "username": "_DumbBlondie"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/P1qHyChHhk",
+          "end": 84,
+          "expanded_url": "https://x.com/_DumbBlondie/status/2129323281715265550/photo/1",
+          "media_key": "3_2129323273242501120",
+          "start": 61,
+          "url": "https://t.co/P1qHyChHhk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129439009734893812",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2129323273242501120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1093
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129323281715265550",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_DumbBlondie: amg em q mundo vc vive ele é MINUSCULO sim https://t.co/P1qHyChHhk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1081,
+        "media_key": "3_2129323273242501120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYzgPEGXYAANMh8.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129323273242501120"
+          ],
+          "media_source_tweet_id": [
+            "2129323281715265550"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2129439009734893812",
+        "created_at": "2026-12-06T04:53:17.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T05:53:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129439009734893812"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1646906766414819339",
+              "start": 3,
+              "username": "_DumbBlondie"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/P1qHyChHhk",
+              "end": 84,
+              "expanded_url": "https://x.com/_DumbBlondie/status/2129323281715265550/photo/1",
+              "media_key": "3_2129323273242501120",
+              "start": 61,
+              "url": "https://t.co/P1qHyChHhk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129439009734893812",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2129323273242501120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1093
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129323281715265550",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_DumbBlondie: amg em q mundo vc vive ele é MINUSCULO sim https://t.co/P1qHyChHhk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129323273242501120"
+          ]
+        },
+        "author_id": "1646906766414819339",
+        "conversation_id": "2129323281715265550",
+        "created_at": "2026-12-05T21:13:25.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T22:13:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129323281715265550"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/P1qHyChHhk",
+              "end": 66,
+              "expanded_url": "https://x.com/_DumbBlondie/status/2129323281715265550/photo/1",
+              "media_key": "3_2129323273242501120",
+              "start": 43,
+              "url": "https://t.co/P1qHyChHhk"
+            },
+            {
+              "display_url": "x.com/marusynha/stat…",
+              "end": 90,
+              "expanded_url": "https://twitter.com/marusynha/status/2128979654677512549",
+              "start": 67,
+              "url": "https://t.co/UPRIbF4KaZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129323281715265550",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2129323273242501120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 164,
+          "impression_count": 67774,
+          "like_count": 9414,
+          "quote_count": 20,
+          "reply_count": 19,
+          "retweet_count": 1093
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128979654677512549",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "amg em q mundo vc vive ele é MINUSCULO sim https://t.co/P1qHyChHhk https://t.co/UPRIbF4KaZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2129439009734893812",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 963,
+          "following_count": 1170,
+          "like_count": 6837,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 3039
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-14T16:02:35.000Z",
+        "description": "me faço de burrinha mas meio q eu sei das coisas",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/ml.schuller?ig…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/ml.schuller?igsh=djBqMTBiNWR3aG8z&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/s9ZkR7a2Ze"
+              }
+            ]
+          }
+        },
+        "id": "1646906766414819339",
+        "is_identity_verified": false,
+        "location": "São Paulo",
+        "most_recent_tweet_id": "2129432122570297553",
+        "name": "𝐿𝑜𝑟𝑎 ᯓ★",
+        "pinned_tweet_id": "1914539829301293439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1646906766414819339/1759386324",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115508153748008960/hEaMUO6v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4509,
+          "following_count": 6326,
+          "like_count": 459044,
+          "listed_count": 12,
+          "media_count": 4663,
+          "tweet_count": 97392
+        },
+        "url": "https://t.co/s9ZkR7a2Ze",
+        "username": "_DumbBlondie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121708355014037504"
+      ],
+      "media_source_tweet_id": [
+        "2121708360181682558"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2121809696898404690",
+    "created_at": "2026-11-15T03:37:07.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T04:37:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121809696898404690"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "924814145781891072",
+          "start": 3,
+          "username": "ragingxngxl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ipQAQLYZkX",
+          "end": 105,
+          "expanded_url": "https://x.com/ragingxngxl/status/2121708360181682558/photo/1",
+          "media_key": "3_2121708355014037504",
+          "start": 82,
+          "url": "https://t.co/ipQAQLYZkX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121809696898404690",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2121708355014037504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1356
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121708360181682558",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ragingxngxl: How it feels to go out with your friends after a suicide attempt https://t.co/ipQAQLYZkX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 700,
+        "media_key": "3_2121708355014037504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXHSgfGXEAA1GK6.jpg",
+        "width": 959
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121708355014037504"
+          ],
+          "media_source_tweet_id": [
+            "2121708360181682558"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2121809696898404690",
+        "created_at": "2026-11-15T03:37:07.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T04:37:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121809696898404690"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "924814145781891072",
+              "start": 3,
+              "username": "ragingxngxl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ipQAQLYZkX",
+              "end": 105,
+              "expanded_url": "https://x.com/ragingxngxl/status/2121708360181682558/photo/1",
+              "media_key": "3_2121708355014037504",
+              "start": 82,
+              "url": "https://t.co/ipQAQLYZkX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121809696898404690",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121708355014037504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1356
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121708360181682558",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ragingxngxl: How it feels to go out with your friends after a suicide attempt https://t.co/ipQAQLYZkX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121708355014037504"
+          ]
+        },
+        "author_id": "924814145781891072",
+        "conversation_id": "2121708360181682558",
+        "created_at": "2026-11-14T20:54:27.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T21:54:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121708360181682558"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ipQAQLYZkX",
+              "end": 88,
+              "expanded_url": "https://x.com/ragingxngxl/status/2121708360181682558/photo/1",
+              "media_key": "3_2121708355014037504",
+              "start": 65,
+              "url": "https://t.co/ipQAQLYZkX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121708360181682558",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121708355014037504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 291,
+          "impression_count": 50944,
+          "like_count": 6928,
+          "quote_count": 49,
+          "reply_count": 17,
+          "retweet_count": 1356
+        },
+        "reply_settings": "everyone",
+        "text": "How it feels to go out with your friends after a suicide attempt https://t.co/ipQAQLYZkX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121809696898404690",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 945,
+          "following_count": 1121,
+          "like_count": 6129,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2740
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-10-30T01:44:09.000Z",
+        "description": "",
+        "id": "924814145781891072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121809629868929281",
+        "name": "۟",
+        "pinned_tweet_id": "1778861613493182975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/924814145781891072/1773010053",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107643654022008832/HQ1ikgwI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6117,
+          "following_count": 743,
+          "like_count": 160934,
+          "listed_count": 17,
+          "media_count": 5458,
+          "tweet_count": 38736
+        },
+        "url": "",
+        "username": "ragingxngxl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

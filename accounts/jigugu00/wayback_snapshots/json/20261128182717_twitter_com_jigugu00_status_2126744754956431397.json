@@ -1,0 +1,537 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126652140911501312"
+      ],
+      "media_source_tweet_id": [
+        "2126656180030521704"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126744754956431397",
+    "created_at": "2026-11-28T18:27:17.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T19:27:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126744754956431397"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 25,
+          "start": 20,
+          "tag": "蛋仔派对"
+        },
+        {
+          "end": 31,
+          "start": 26,
+          "tag": "无畏契约"
+        },
+        {
+          "end": 35,
+          "start": 32,
+          "tag": "甜双"
+        },
+        {
+          "end": 39,
+          "start": 36,
+          "tag": "黄双"
+        },
+        {
+          "end": 43,
+          "start": 40,
+          "tag": "小狗"
+        },
+        {
+          "end": 47,
+          "start": 44,
+          "tag": "kp"
+        },
+        {
+          "end": 52,
+          "start": 49,
+          "tag": "bl"
+        },
+        {
+          "end": 56,
+          "start": 53,
+          "tag": "gl"
+        },
+        {
+          "end": 60,
+          "start": 57,
+          "tag": "gb"
+        },
+        {
+          "end": 64,
+          "start": 61,
+          "tag": "4i"
+        },
+        {
+          "end": 68,
+          "start": 65,
+          "tag": "0m"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2125932842614185984",
+          "start": 3,
+          "username": "YuzukiAoba0731"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3dbFEwjN9n",
+          "end": 113,
+          "expanded_url": "https://x.com/YuzukiAoba0731/status/2126656180030521704/video/1",
+          "media_key": "13_2126652140911501312",
+          "start": 90,
+          "url": "https://t.co/3dbFEwjN9n"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126744754956431397",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2126652140911501312"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126656180030521704",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YuzukiAoba0731: #蛋仔派对 #无畏契约 #甜双 #黄双 #小狗 #kp  #bl #gl #gb #4i #0m \n好喜欢给主人舔….被主人抓头发着操…. https://t.co/3dbFEwjN9n"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 47158,
+        "height": 588,
+        "media_key": "13_2126652140911501312",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126652140911501312/img/dZe7SJISgmAickXv.jpg",
+        "public_metrics": {
+          "view_count": 65553
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126652140911501312/vid/avc1/586x270/XbDJV3-6R-tx4ojp.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126652140911501312/vid/avc1/782x360/9x9qfe0TXcO7_bBB.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126652140911501312/vid/avc1/1280x588/22v3jHjmlTkbK0vq.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126652140911501312/pl/Z17J1eSUN6IpRUEq.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126652140911501312"
+          ],
+          "media_source_tweet_id": [
+            "2126656180030521704"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126744754956431397",
+        "created_at": "2026-11-28T18:27:17.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T19:27:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126744754956431397"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 20,
+              "tag": "蛋仔派对"
+            },
+            {
+              "end": 31,
+              "start": 26,
+              "tag": "无畏契约"
+            },
+            {
+              "end": 35,
+              "start": 32,
+              "tag": "甜双"
+            },
+            {
+              "end": 39,
+              "start": 36,
+              "tag": "黄双"
+            },
+            {
+              "end": 43,
+              "start": 40,
+              "tag": "小狗"
+            },
+            {
+              "end": 47,
+              "start": 44,
+              "tag": "kp"
+            },
+            {
+              "end": 52,
+              "start": 49,
+              "tag": "bl"
+            },
+            {
+              "end": 56,
+              "start": 53,
+              "tag": "gl"
+            },
+            {
+              "end": 60,
+              "start": 57,
+              "tag": "gb"
+            },
+            {
+              "end": 64,
+              "start": 61,
+              "tag": "4i"
+            },
+            {
+              "end": 68,
+              "start": 65,
+              "tag": "0m"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2125932842614185984",
+              "start": 3,
+              "username": "YuzukiAoba0731"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3dbFEwjN9n",
+              "end": 113,
+              "expanded_url": "https://x.com/YuzukiAoba0731/status/2126656180030521704/video/1",
+              "media_key": "13_2126652140911501312",
+              "start": 90,
+              "url": "https://t.co/3dbFEwjN9n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126744754956431397",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126652140911501312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126656180030521704",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YuzukiAoba0731: #蛋仔派对 #无畏契约 #甜双 #黄双 #小狗 #kp  #bl #gl #gb #4i #0m \n好喜欢给主人舔….被主人抓头发着操…. https://t.co/3dbFEwjN9n"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126652140911501312"
+          ]
+        },
+        "author_id": "2125932842614185984",
+        "conversation_id": "2126656180030521704",
+        "created_at": "2026-11-28T12:35:19.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T13:35:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126656180030521704"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "蛋仔派对"
+            },
+            {
+              "end": 11,
+              "start": 6,
+              "tag": "无畏契约"
+            },
+            {
+              "end": 15,
+              "start": 12,
+              "tag": "甜双"
+            },
+            {
+              "end": 19,
+              "start": 16,
+              "tag": "黄双"
+            },
+            {
+              "end": 23,
+              "start": 20,
+              "tag": "小狗"
+            },
+            {
+              "end": 27,
+              "start": 24,
+              "tag": "kp"
+            },
+            {
+              "end": 32,
+              "start": 29,
+              "tag": "bl"
+            },
+            {
+              "end": 36,
+              "start": 33,
+              "tag": "gl"
+            },
+            {
+              "end": 40,
+              "start": 37,
+              "tag": "gb"
+            },
+            {
+              "end": 44,
+              "start": 41,
+              "tag": "4i"
+            },
+            {
+              "end": 48,
+              "start": 45,
+              "tag": "0m"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3dbFEwjN9n",
+              "end": 93,
+              "expanded_url": "https://x.com/YuzukiAoba0731/status/2126656180030521704/video/1",
+              "media_key": "13_2126652140911501312",
+              "start": 70,
+              "url": "https://t.co/3dbFEwjN9n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126656180030521704",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126652140911501312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 185,
+          "impression_count": 145004,
+          "like_count": 620,
+          "quote_count": 104,
+          "reply_count": 278,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "#蛋仔派对 #无畏契约 #甜双 #黄双 #小狗 #kp  #bl #gl #gb #4i #0m \n好喜欢给主人舔….被主人抓头发着操…. https://t.co/3dbFEwjN9n"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126744754956431397",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 948,
+          "following_count": 1150,
+          "like_count": 6461,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 2908
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-26T12:41:57.000Z",
+        "description": "@YuzukiAoba0731 is temporarily unavailable because it violates the X Hateful Profile policy.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Hateful Profile",
+                "end": 84,
+                "expanded_url": "https://help.x.com/en/rules-and-policies/hateful-conduct-policy",
+                "start": 69,
+                "url": "https://help.x.com/en/rules-and-policies/hateful-conduct-policy"
+              }
+            ]
+          }
+        },
+        "id": "2125932842614185984",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126689804884844550",
+        "name": "",
+        "pinned_tweet_id": "2126589383315009769",
+        "profile_banner_url": "",
+        "profile_image_url": "",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 85,
+          "following_count": 36,
+          "like_count": 127,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 34
+        },
+        "username": "YuzukiAoba0731",
+        "verified": false,
+        "verified_type": "none",
+        "withheld": {
+          "scope": "user"
+        }
+      }
+    ]
+  }
+}

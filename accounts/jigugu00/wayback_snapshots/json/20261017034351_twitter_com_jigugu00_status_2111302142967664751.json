@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2111302142967664751",
+    "created_at": "2026-10-17T03:43:51.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T04:43:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111302142967664751"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 88,
+          "start": 84,
+          "tag": "病み垢"
+        },
+        {
+          "end": 96,
+          "start": 90,
+          "tag": "病み垢女子"
+        },
+        {
+          "end": 110,
+          "start": 98,
+          "tag": "病み垢さんと繋がりたい"
+        },
+        {
+          "end": 124,
+          "start": 112,
+          "tag": "病み垢女子と繋がりたい"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2085325865928499200",
+          "start": 3,
+          "username": "itigomilk_x_x_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "amandeep.ca/tco",
+          "end": 139,
+          "expanded_url": "http://amandeep.ca/tco",
+          "start": 125,
+          "status": 404,
+          "unwound_url": "http://amandeep.ca/tco",
+          "url": "https://t.co/A"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111302142967664751",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106361180487114850",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @itigomilk_x_x_: たぐ🏷𓈒𓏸︎\n\n05┊躁鬱┊ OD┊ 自発┊ メンヘラ┊ 依存\n\nずーっと一緒にいてね？\n♡で全反応気になりさんお迎え❤︎\n\n #病み垢  #病み垢女子  #病み垢さんと繋がりたい  #病み垢女子と繋がりたい https://t.co/A…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 256,
+        "media_key": "3_2106361169900650496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtMUvSawAAzvBf.jpg",
+        "width": 256
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2106361169892261888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtMUvQawAAIPWa.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2111302142967664751",
+        "created_at": "2026-10-17T03:43:51.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T04:43:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111302142967664751"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 88,
+              "start": 84,
+              "tag": "病み垢"
+            },
+            {
+              "end": 96,
+              "start": 90,
+              "tag": "病み垢女子"
+            },
+            {
+              "end": 110,
+              "start": 98,
+              "tag": "病み垢さんと繋がりたい"
+            },
+            {
+              "end": 124,
+              "start": 112,
+              "tag": "病み垢女子と繋がりたい"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2085325865928499200",
+              "start": 3,
+              "username": "itigomilk_x_x_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "amandeep.ca/tco",
+              "end": 139,
+              "expanded_url": "http://amandeep.ca/tco",
+              "start": 125,
+              "status": 404,
+              "unwound_url": "http://amandeep.ca/tco",
+              "url": "https://t.co/A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111302142967664751",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106361180487114850",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @itigomilk_x_x_: たぐ🏷𓈒𓏸︎\n\n05┊躁鬱┊ OD┊ 自発┊ メンヘラ┊ 依存\n\nずーっと一緒にいてね？\n♡で全反応気になりさんお迎え❤︎\n\n #病み垢  #病み垢女子  #病み垢さんと繋がりたい  #病み垢女子と繋がりたい https://t.co/A…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106361169900650496",
+            "3_2106361169892261888"
+          ]
+        },
+        "author_id": "2085325865928499200",
+        "conversation_id": "2106361180487114850",
+        "created_at": "2026-10-03T12:30:14.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T13:30:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106361180487114850"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 68,
+              "start": 64,
+              "tag": "病み垢"
+            },
+            {
+              "end": 76,
+              "start": 70,
+              "tag": "病み垢女子"
+            },
+            {
+              "end": 90,
+              "start": 78,
+              "tag": "病み垢さんと繋がりたい"
+            },
+            {
+              "end": 104,
+              "start": 92,
+              "tag": "病み垢女子と繋がりたい"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/A5uN4Cp5rJ",
+              "end": 128,
+              "expanded_url": "https://x.com/itigomilk_x_x_/status/2106361180487114850/photo/1",
+              "media_key": "3_2106361169900650496",
+              "start": 105,
+              "url": "https://t.co/A5uN4Cp5rJ"
+            },
+            {
+              "display_url": "pic.x.com/A5uN4Cp5rJ",
+              "end": 128,
+              "expanded_url": "https://x.com/itigomilk_x_x_/status/2106361180487114850/photo/1",
+              "media_key": "3_2106361169892261888",
+              "start": 105,
+              "url": "https://t.co/A5uN4Cp5rJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106361180487114850",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2106361169900650496"
+          },
+          {
+            "media_key": "3_2106361169892261888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1918,
+          "like_count": 59,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "たぐ🏷𓈒𓏸︎\n\n05┊躁鬱┊ OD┊ 自発┊ メンヘラ┊ 依存\n\nずーっと一緒にいてね？\n♡で全反応気になりさんお迎え❤︎\n\n #病み垢  #病み垢女子  #病み垢さんと繋がりたい  #病み垢女子と繋がりたい https://t.co/A5uN4Cp5rJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2111302142967664751",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 759,
+          "following_count": 966,
+          "like_count": 5157,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2378
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-06T11:26:25.000Z",
+        "description": "05┊ ︎︎ 🚺┊ 躁鬱┊ 薬厨┊ 片思い2日\nタメ&DM大歓迎🙌",
+        "id": "2085325865928499200",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111295644703060385",
+        "name": "ルル@病み垢",
+        "pinned_tweet_id": "2106361180487114850",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085326842018627584/P8o1aDDM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 280,
+          "following_count": 207,
+          "like_count": 6385,
+          "listed_count": 5,
+          "media_count": 89,
+          "tweet_count": 727
+        },
+        "url": "",
+        "username": "itigomilk_x_x_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

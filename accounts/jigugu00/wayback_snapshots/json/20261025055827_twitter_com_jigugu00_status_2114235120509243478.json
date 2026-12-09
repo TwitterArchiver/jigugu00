@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2114018056678556084",
+    "created_at": "2026-10-25T05:58:27.000Z",
+    "display_text_range": [
+      13,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T06:58:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114235120509243478"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2010980426542956544",
+          "start": 0,
+          "username": "zolaz395264"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114235120509243478",
+    "in_reply_to_user_id": "2010980426542956544",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114018056678556084",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zolaz395264 我证明一下我们磕药的不都这么傻逼。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2114018056678556084",
+        "created_at": "2026-10-25T05:58:27.000Z",
+        "display_text_range": [
+          13,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T06:58:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114235120509243478"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2010980426542956544",
+              "start": 0,
+              "username": "zolaz395264"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114235120509243478",
+        "in_reply_to_user_id": "2010980426542956544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114018056678556084",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zolaz395264 我证明一下我们磕药的不都这么傻逼。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2010980426542956544",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1427352573401452555",
+              "name": "Crisis in Afghanistan"
+            }
+          }
+        ],
+        "conversation_id": "2114018056678556084",
+        "created_at": "2026-10-24T15:35:55.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T16:35:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114018056678556084"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/JohnSmithvb3x/…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/JohnSmithvb3x/status/2113973651787690052",
+              "start": 15,
+              "url": "https://t.co/a0sBlkPFrd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114018056678556084",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 63612,
+          "like_count": 1607,
+          "quote_count": 3,
+          "reply_count": 43,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113973651787690052",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "？？这人是没上过学还是嗑药了 https://t.co/a0sBlkPFrd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2114235120509243478",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 800,
+          "following_count": 1007,
+          "like_count": 5577,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 2502
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-13T07:41:22.000Z",
+        "description": "乐急典孝绷麻赢寄。",
+        "id": "2010980426542956544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114233637520711835",
+        "name": "Zola",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086812764350418944/UY8TNwvC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 238,
+          "following_count": 392,
+          "like_count": 3351,
+          "listed_count": 1,
+          "media_count": 55,
+          "tweet_count": 2414
+        },
+        "url": "",
+        "username": "zolaz395264",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

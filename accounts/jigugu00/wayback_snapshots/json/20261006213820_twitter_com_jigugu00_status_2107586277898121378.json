@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2107586277898121378",
+    "created_at": "2026-10-06T21:38:20.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T22:38:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107586277898121378"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/7o0gu/status/2…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/7o0gu/status/2107087060670849100",
+          "start": 15,
+          "url": "https://t.co/Zqyt0zftwf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107586277898121378",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107087060670849100",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "感觉这位嘉豪同学脑子不太正常 https://t.co/Zqyt0zftwf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2376,
+        "media_key": "3_2107087045885911043",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3ggSDbYAM5Vpm.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2760,
+        "media_key": "3_2107087052928122880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT3ggsSbAAAG5DO.jpg",
+        "width": 1076
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2107586277898121378",
+        "created_at": "2026-10-06T21:38:20.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T22:38:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107586277898121378"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/7o0gu/status/2…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/7o0gu/status/2107087060670849100",
+              "start": 15,
+              "url": "https://t.co/Zqyt0zftwf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107586277898121378",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107087060670849100",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "感觉这位嘉豪同学脑子不太正常 https://t.co/Zqyt0zftwf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107087045885911043",
+            "3_2107087052928122880"
+          ]
+        },
+        "author_id": "2096588176676757504",
+        "conversation_id": "2107087060670849100",
+        "created_at": "2026-10-05T12:34:37.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T13:34:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107087060670849100"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mS7V42q3O3",
+              "end": 39,
+              "expanded_url": "https://x.com/7o0gu/status/2107087060670849100/photo/1",
+              "media_key": "3_2107087045885911043",
+              "start": 16,
+              "url": "https://t.co/mS7V42q3O3"
+            },
+            {
+              "display_url": "pic.x.com/mS7V42q3O3",
+              "end": 39,
+              "expanded_url": "https://x.com/7o0gu/status/2107087060670849100/photo/1",
+              "media_key": "3_2107087052928122880",
+              "start": 16,
+              "url": "https://t.co/mS7V42q3O3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107087060670849100",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107087045885911043"
+          },
+          {
+            "media_key": "3_2107087052928122880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 156034,
+          "like_count": 157,
+          "quote_count": 86,
+          "reply_count": 177,
+          "retweet_count": 7
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "感觉这位品客同学脑子不太正常😅 https://t.co/mS7V42q3O3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2107586277898121378",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 749,
+          "following_count": 955,
+          "like_count": 4902,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 2314
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-06T13:16:58.000Z",
+        "description": "法西斯主义|国家社会主义|民族沙文主义|另类右翼\n反共，反汉奸，反粉红，反移民，反民主，反少数民族，反LGBT，反女权，反左翼\n驱逐马列，恢复中华",
+        "id": "2096588176676757504",
+        "is_identity_verified": false,
+        "location": "中華帝國",
+        "most_recent_tweet_id": "2107458225717334431",
+        "name": "荣耀属于汉人❂✠︎",
+        "pinned_tweet_id": "2106902854724190656",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096588176676757504/1790980934",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107351818196189184/71LHO1eh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 43,
+          "like_count": 788,
+          "listed_count": 1,
+          "media_count": 79,
+          "tweet_count": 294
+        },
+        "url": "",
+        "username": "7o0gu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

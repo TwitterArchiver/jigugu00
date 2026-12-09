@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123833710487445504"
+      ],
+      "media_source_tweet_id": [
+        "2123833718989361335"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2124008190627246536",
+    "created_at": "2026-11-21T05:13:09.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T06:13:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124008190627246536"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 38,
+          "start": 25,
+          "tag": "deltaruneㅤㅤㅤ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1873038811653115904",
+          "start": 3,
+          "username": "_CONFEX"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3ueNCoNWD8",
+          "end": 62,
+          "expanded_url": "https://x.com/_CONFEX/status/2123833718989361335/photo/1",
+          "media_key": "3_2123833710487445504",
+          "start": 39,
+          "url": "https://t.co/3ueNCoNWD8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124008190627246536",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123833710487445504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 302
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123833718989361335",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_CONFEX: 术曲加美少女还是太顶了\n#deltaruneㅤㅤㅤ https://t.co/3ueNCoNWD8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1423,
+        "media_key": "3_2123833710487445504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlfgdOaoAAz2Ae.jpg",
+        "width": 1123
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123833710487445504"
+          ],
+          "media_source_tweet_id": [
+            "2123833718989361335"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2124008190627246536",
+        "created_at": "2026-11-21T05:13:09.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T06:13:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124008190627246536"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 25,
+              "tag": "deltaruneㅤㅤㅤ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1873038811653115904",
+              "start": 3,
+              "username": "_CONFEX"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3ueNCoNWD8",
+              "end": 62,
+              "expanded_url": "https://x.com/_CONFEX/status/2123833718989361335/photo/1",
+              "media_key": "3_2123833710487445504",
+              "start": 39,
+              "url": "https://t.co/3ueNCoNWD8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124008190627246536",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123833710487445504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 302
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123833718989361335",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_CONFEX: 术曲加美少女还是太顶了\n#deltaruneㅤㅤㅤ https://t.co/3ueNCoNWD8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123833710487445504"
+          ]
+        },
+        "author_id": "1873038811653115904",
+        "conversation_id": "2123833718989361335",
+        "created_at": "2026-11-20T17:39:52.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T18:39:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123833718989361335"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 12,
+              "tag": "deltaruneㅤㅤㅤ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3ueNCoNWD8",
+              "end": 49,
+              "expanded_url": "https://x.com/_CONFEX/status/2123833718989361335/photo/1",
+              "media_key": "3_2123833710487445504",
+              "start": 26,
+              "url": "https://t.co/3ueNCoNWD8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123833718989361335",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123833710487445504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 226,
+          "impression_count": 7021,
+          "like_count": 1856,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 302
+        },
+        "reply_settings": "everyone",
+        "text": "术曲加美少女还是太顶了\n#deltaruneㅤㅤㅤ https://t.co/3ueNCoNWD8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2124008190627246536",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 1123,
+          "like_count": 6252,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2803
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-28T16:10:41.000Z",
+        "description": "放下手机电脑佛在法你。\navatar＆banner by @ddayning\n后厨 有垃圾和约的稿和拟人→@C0NFEX",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 29,
+                "username": "ddayning"
+              },
+              {
+                "end": 60,
+                "start": 53,
+                "username": "C0NFEX"
+              }
+            ]
+          }
+        },
+        "id": "1873038811653115904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123972446848196662",
+        "name": "一般通过大运",
+        "pinned_tweet_id": "2092656366595043542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1873038811653115904/1793619631",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121513068584951808/D0r9FXkQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1332,
+          "following_count": 52,
+          "like_count": 4235,
+          "listed_count": 5,
+          "media_count": 61,
+          "tweet_count": 396
+        },
+        "url": "",
+        "username": "_CONFEX",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

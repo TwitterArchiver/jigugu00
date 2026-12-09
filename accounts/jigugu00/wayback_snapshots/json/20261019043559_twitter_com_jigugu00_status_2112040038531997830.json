@@ -1,0 +1,437 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109079547891351552",
+        "3_2109079553784287232",
+        "3_2109079565742350336",
+        "3_2109079574126714880"
+      ],
+      "media_source_tweet_id": [
+        "2109079583907815901",
+        "2109079583907815901",
+        "2109079583907815901",
+        "2109079583907815901"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2112040038531997830",
+    "created_at": "2026-10-19T04:35:59.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T05:35:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112040038531997830"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1974005039782842368",
+          "start": 3,
+          "username": "PattiMcdan48726"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/60BszaxxDe",
+          "end": 94,
+          "expanded_url": "https://x.com/PattiMcdan48726/status/2109079583907815901/photo/1",
+          "media_key": "3_2109079547891351552",
+          "start": 71,
+          "url": "https://t.co/60BszaxxDe"
+        },
+        {
+          "display_url": "pic.x.com/60BszaxxDe",
+          "end": 94,
+          "expanded_url": "https://x.com/PattiMcdan48726/status/2109079583907815901/photo/1",
+          "media_key": "3_2109079553784287232",
+          "start": 71,
+          "url": "https://t.co/60BszaxxDe"
+        },
+        {
+          "display_url": "pic.x.com/60BszaxxDe",
+          "end": 94,
+          "expanded_url": "https://x.com/PattiMcdan48726/status/2109079583907815901/photo/1",
+          "media_key": "3_2109079565742350336",
+          "start": 71,
+          "url": "https://t.co/60BszaxxDe"
+        },
+        {
+          "display_url": "pic.x.com/60BszaxxDe",
+          "end": 94,
+          "expanded_url": "https://x.com/PattiMcdan48726/status/2109079583907815901/photo/1",
+          "media_key": "3_2109079574126714880",
+          "start": 71,
+          "url": "https://t.co/60BszaxxDe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112040038531997830",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109079547891351552"
+      },
+      {
+        "media_key": "3_2109079553784287232"
+      },
+      {
+        "media_key": "3_2109079565742350336"
+      },
+      {
+        "media_key": "3_2109079574126714880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109079583907815901",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @PattiMcdan48726: 这里是小泪，上一个号只活了三天🥺希望别再封我了\n自我介绍看p1，求求你们过门🥺\n欢迎女宝互fo互转 https://t.co/60BszaxxDe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 794,
+        "media_key": "3_2109079547891351552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUT0rKcbAAAxe2c.jpg",
+        "width": 1058
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2109079553784287232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUT0rgZaEAACeD5.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109079565742350336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUT0sM8boAAThCk.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2109079574126714880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUT0ssLa4AAmHX9.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109079547891351552",
+            "3_2109079553784287232",
+            "3_2109079565742350336",
+            "3_2109079574126714880"
+          ],
+          "media_source_tweet_id": [
+            "2109079583907815901",
+            "2109079583907815901",
+            "2109079583907815901",
+            "2109079583907815901"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2112040038531997830",
+        "created_at": "2026-10-19T04:35:59.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T05:35:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112040038531997830"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1974005039782842368",
+              "start": 3,
+              "username": "PattiMcdan48726"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/60BszaxxDe",
+              "end": 94,
+              "expanded_url": "https://x.com/PattiMcdan48726/status/2109079583907815901/photo/1",
+              "media_key": "3_2109079547891351552",
+              "start": 71,
+              "url": "https://t.co/60BszaxxDe"
+            },
+            {
+              "display_url": "pic.x.com/60BszaxxDe",
+              "end": 94,
+              "expanded_url": "https://x.com/PattiMcdan48726/status/2109079583907815901/photo/1",
+              "media_key": "3_2109079553784287232",
+              "start": 71,
+              "url": "https://t.co/60BszaxxDe"
+            },
+            {
+              "display_url": "pic.x.com/60BszaxxDe",
+              "end": 94,
+              "expanded_url": "https://x.com/PattiMcdan48726/status/2109079583907815901/photo/1",
+              "media_key": "3_2109079565742350336",
+              "start": 71,
+              "url": "https://t.co/60BszaxxDe"
+            },
+            {
+              "display_url": "pic.x.com/60BszaxxDe",
+              "end": 94,
+              "expanded_url": "https://x.com/PattiMcdan48726/status/2109079583907815901/photo/1",
+              "media_key": "3_2109079574126714880",
+              "start": 71,
+              "url": "https://t.co/60BszaxxDe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112040038531997830",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109079547891351552"
+          },
+          {
+            "media_key": "3_2109079553784287232"
+          },
+          {
+            "media_key": "3_2109079565742350336"
+          },
+          {
+            "media_key": "3_2109079574126714880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109079583907815901",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @PattiMcdan48726: 这里是小泪，上一个号只活了三天🥺希望别再封我了\n自我介绍看p1，求求你们过门🥺\n欢迎女宝互fo互转 https://t.co/60BszaxxDe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109079547891351552",
+            "3_2109079553784287232",
+            "3_2109079565742350336",
+            "3_2109079574126714880"
+          ]
+        },
+        "author_id": "1974005039782842368",
+        "conversation_id": "2109079583907815901",
+        "created_at": "2026-10-11T00:32:12.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T01:32:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109079583907815901"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/60BszaxxDe",
+              "end": 73,
+              "expanded_url": "https://x.com/PattiMcdan48726/status/2109079583907815901/photo/1",
+              "media_key": "3_2109079547891351552",
+              "start": 50,
+              "url": "https://t.co/60BszaxxDe"
+            },
+            {
+              "display_url": "pic.x.com/60BszaxxDe",
+              "end": 73,
+              "expanded_url": "https://x.com/PattiMcdan48726/status/2109079583907815901/photo/1",
+              "media_key": "3_2109079553784287232",
+              "start": 50,
+              "url": "https://t.co/60BszaxxDe"
+            },
+            {
+              "display_url": "pic.x.com/60BszaxxDe",
+              "end": 73,
+              "expanded_url": "https://x.com/PattiMcdan48726/status/2109079583907815901/photo/1",
+              "media_key": "3_2109079565742350336",
+              "start": 50,
+              "url": "https://t.co/60BszaxxDe"
+            },
+            {
+              "display_url": "pic.x.com/60BszaxxDe",
+              "end": 73,
+              "expanded_url": "https://x.com/PattiMcdan48726/status/2109079583907815901/photo/1",
+              "media_key": "3_2109079574126714880",
+              "start": 50,
+              "url": "https://t.co/60BszaxxDe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109079583907815901",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109079547891351552"
+          },
+          {
+            "media_key": "3_2109079553784287232"
+          },
+          {
+            "media_key": "3_2109079565742350336"
+          },
+          {
+            "media_key": "3_2109079574126714880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 2297,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "reply_settings": "following",
+        "text": "这里是小泪，上一个号只活了三天🥺希望别再封我了\n自我介绍看p1，求求你们过门🥺\n欢迎女宝互fo互转 https://t.co/60BszaxxDe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2112040038531997830",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 794,
+          "following_count": 1004,
+          "like_count": 5414,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2456
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-03T06:54:40.000Z",
+        "description": "🚪52/88/188/288/520，问坐标10r视频验证20r，过🚪不退，详细看简介p1，洲瓦陪玩请来找我！",
+        "id": "1974005039782842368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111907892060451233",
+        "name": "泪色海",
+        "pinned_tweet_id": "2109079583907815901",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1974005039782842368/1790595326",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104535448886579200/qrQqAHwE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 21,
+          "like_count": 79,
+          "listed_count": 1,
+          "media_count": 32,
+          "tweet_count": 148
+        },
+        "url": "",
+        "username": "PattiMcdan48726",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

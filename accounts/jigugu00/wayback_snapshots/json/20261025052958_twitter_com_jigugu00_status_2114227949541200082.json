@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2114119962990419968"
+      ],
+      "media_source_tweet_id": [
+        "2114119994770661388"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2114227949541200082",
+    "created_at": "2026-10-25T05:29:58.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T06:29:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114227949541200082"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1255459713984139264",
+          "start": 3,
+          "username": "RicoSpriteArt"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/aa5sz9xBe1",
+          "end": 42,
+          "expanded_url": "https://x.com/RicoSpriteArt/status/2114119994770661388/photo/1",
+          "media_key": "16_2114119962990419968",
+          "start": 19,
+          "url": "https://t.co/aa5sz9xBe1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114227949541200082",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "16_2114119962990419968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1474
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114119994770661388",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RicoSpriteArt: https://t.co/aa5sz9xBe1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 530,
+        "media_key": "16_2114119962990419968",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HVbc576bIAA0dnB.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HVbc576bIAA0dnB.mp4"
+          }
+        ],
+        "width": 514
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2114119962990419968"
+          ],
+          "media_source_tweet_id": [
+            "2114119994770661388"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2114227949541200082",
+        "created_at": "2026-10-25T05:29:58.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T06:29:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114227949541200082"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1255459713984139264",
+              "start": 3,
+              "username": "RicoSpriteArt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/aa5sz9xBe1",
+              "end": 42,
+              "expanded_url": "https://x.com/RicoSpriteArt/status/2114119994770661388/photo/1",
+              "media_key": "16_2114119962990419968",
+              "start": 19,
+              "url": "https://t.co/aa5sz9xBe1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114227949541200082",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2114119962990419968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1474
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114119994770661388",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RicoSpriteArt: https://t.co/aa5sz9xBe1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2114119962990419968"
+          ]
+        },
+        "author_id": "1255459713984139264",
+        "conversation_id": "2114119994770661388",
+        "created_at": "2026-10-24T22:20:59.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T23:20:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114119994770661388"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aa5sz9xBe1",
+              "end": 23,
+              "expanded_url": "https://x.com/RicoSpriteArt/status/2114119994770661388/photo/1",
+              "media_key": "16_2114119962990419968",
+              "start": 0,
+              "url": "https://t.co/aa5sz9xBe1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114119994770661388",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2114119962990419968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1322,
+          "impression_count": 74115,
+          "like_count": 13847,
+          "quote_count": 17,
+          "reply_count": 51,
+          "retweet_count": 1474
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/aa5sz9xBe1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2114227949541200082",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 800,
+          "following_count": 1007,
+          "like_count": 5573,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 2501
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-29T11:32:30.000Z",
+        "description": "• Pixel Artist & Animator\n• I use @Aseprite\n• bluesky: https://t.co/lL3f8l3KRI",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 34,
+                "username": "Aseprite"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/ricosp…",
+                "end": 78,
+                "expanded_url": "https://bsky.app/profile/ricospriteart.bsky.social",
+                "start": 55,
+                "url": "https://t.co/lL3f8l3KRI"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/RicoSpriteArt",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/RicoSpriteArt",
+                "start": 0,
+                "url": "https://t.co/HTipJwIml5"
+              }
+            ]
+          }
+        },
+        "id": "1255459713984139264",
+        "is_identity_verified": false,
+        "location": "Indonesia",
+        "most_recent_tweet_id": "2114119994770661388",
+        "name": "Rico",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1255459713984139264/1782289535",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069698549831569408/LnaON-Rx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149376,
+          "following_count": 65,
+          "like_count": 80462,
+          "listed_count": 263,
+          "media_count": 1999,
+          "tweet_count": 3774
+        },
+        "url": "https://t.co/HTipJwIml5",
+        "username": "RicoSpriteArt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

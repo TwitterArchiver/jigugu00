@@ -1,0 +1,412 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107560674939580416"
+      ],
+      "media_source_tweet_id": [
+        "2107560690827645033"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2107577418093564291",
+    "created_at": "2026-10-06T21:03:08.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T22:03:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107577418093564291"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1610510405981597696",
+          "start": 3,
+          "username": "GHYYAYA"
+        },
+        {
+          "end": 57,
+          "id": "1561588899499196417",
+          "start": 43,
+          "username": "Tiandaidaidai"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/28tatA97et",
+          "end": 123,
+          "expanded_url": "https://x.com/GHYYAYA/status/2107560690827645033/photo/1",
+          "media_key": "3_2107560674939580416",
+          "start": 100,
+          "url": "https://t.co/28tatA97et"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107577418093564291",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107560674939580416"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107560690827645033",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GHYYAYA: -2026.10.7\n距离诞生日已经17年↖(^ω^)↗\n是@Tiandaidaidai 给我画的生日贺图哦！\n\nPS：这个傻子直到现在才记起来还没在Twitter发生贺。 https://t.co/28tatA97et"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2107560674939580416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT-PRHxbMAAdAo8.jpg",
+        "width": 2263
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107560674939580416"
+          ],
+          "media_source_tweet_id": [
+            "2107560690827645033"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2107577418093564291",
+        "created_at": "2026-10-06T21:03:08.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T22:03:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107577418093564291"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1610510405981597696",
+              "start": 3,
+              "username": "GHYYAYA"
+            },
+            {
+              "end": 57,
+              "id": "1561588899499196417",
+              "start": 43,
+              "username": "Tiandaidaidai"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/28tatA97et",
+              "end": 123,
+              "expanded_url": "https://x.com/GHYYAYA/status/2107560690827645033/photo/1",
+              "media_key": "3_2107560674939580416",
+              "start": 100,
+              "url": "https://t.co/28tatA97et"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107577418093564291",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107560674939580416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107560690827645033",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GHYYAYA: -2026.10.7\n距离诞生日已经17年↖(^ω^)↗\n是@Tiandaidaidai 给我画的生日贺图哦！\n\nPS：这个傻子直到现在才记起来还没在Twitter发生贺。 https://t.co/28tatA97et"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107560674939580416"
+          ]
+        },
+        "author_id": "1610510405981597696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2107560690827645033",
+        "created_at": "2026-10-06T19:56:39.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T20:56:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107560690827645033"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 44,
+              "id": "1561588899499196417",
+              "start": 30,
+              "username": "Tiandaidaidai"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/28tatA97et",
+              "end": 110,
+              "expanded_url": "https://x.com/GHYYAYA/status/2107560690827645033/photo/1",
+              "media_key": "3_2107560674939580416",
+              "start": 87,
+              "url": "https://t.co/28tatA97et"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107560690827645033",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107560674939580416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "-2026.10.7\n距离诞生日已经17年↖(^ω^)↗\n是@Tiandaidaidai 给我画的生日贺图哦！\n\nPS：这个傻子直到现在才记起来还没在Twitter发生贺。 https://t.co/28tatA97et"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2107577418093564291",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 749,
+          "following_count": 954,
+          "like_count": 4895,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 2310
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-04T05:36:42.000Z",
+        "description": "mtx🌈 性别认同可能为一条蛆｜♥@Tiandaidaidai",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 17,
+                "username": "Tiandaidaidai"
+              }
+            ]
+          }
+        },
+        "id": "1610510405981597696",
+        "is_identity_verified": false,
+        "location": "maimai",
+        "most_recent_tweet_id": "2107560690827645033",
+        "name": "今天也在被思诺思噎死",
+        "pinned_tweet_id": "2093373385158045899",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1610510405981597696/1786914310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100633788917428224/3l_AowAj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 464,
+          "like_count": 1938,
+          "listed_count": 0,
+          "media_count": 266,
+          "tweet_count": 3844
+        },
+        "url": "",
+        "username": "GHYYAYA",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T05:39:42.000Z",
+        "description": "🔪丨💊丨🎨丨🏳️‍🌈丨❤️@GHYYAYA\n\n存画的地方@TiandaiTian",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 13,
+                "username": "GHYYAYA"
+              },
+              {
+                "end": 40,
+                "start": 28,
+                "username": "TiandaiTian"
+              }
+            ]
+          }
+        },
+        "id": "1561588899499196417",
+        "is_identity_verified": false,
+        "location": "スカイストリート",
+        "most_recent_tweet_id": "2101222813986443375",
+        "name": "⊹天填甜田添恬黛⊹",
+        "pinned_tweet_id": "2096518740158578960",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561588899499196417/1784488766",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107516552866385920/eiFykaO0_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 1890,
+          "following_count": 2214,
+          "like_count": 95172,
+          "listed_count": 7,
+          "media_count": 938,
+          "tweet_count": 14633
+        },
+        "url": "",
+        "username": "Tiandaidaidai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

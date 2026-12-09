@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2119332993731076492",
+    "created_at": "2026-11-08T07:35:35.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T08:35:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119332993731076492"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Ryolovertheroc…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/Ryolovertherock/status/2119059793226953116",
+          "start": 11,
+          "url": "https://t.co/DCWoZxRMpO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119332993731076492",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119059793226953116",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你猜我为什么要转发。 https://t.co/DCWoZxRMpO"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 35085,
+        "height": 720,
+        "media_key": "13_2119059737992204288",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119059737992204288/img/QKreGxz17qRyoPu1.jpg",
+        "public_metrics": {
+          "view_count": 116167
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119059737992204288/vid/avc1/320x320/4TLcLCM3WwMtdOkp.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119059737992204288/vid/avc1/540x540/0_F1GYU6t1OQVoT6.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119059737992204288/vid/avc1/720x720/c_tcge2YpTAqBZ1o.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119059737992204288/pl/iW7ABGIKeC4VXbgg.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2119332993731076492",
+        "created_at": "2026-11-08T07:35:35.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T08:35:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119332993731076492"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Ryolovertheroc…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/Ryolovertherock/status/2119059793226953116",
+              "start": 11,
+              "url": "https://t.co/DCWoZxRMpO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119332993731076492",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119059793226953116",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你猜我为什么要转发。 https://t.co/DCWoZxRMpO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119059737992204288"
+          ]
+        },
+        "author_id": "1989706887412232192",
+        "conversation_id": "2119059793226953116",
+        "created_at": "2026-11-07T13:29:59.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:29:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119059793226953116"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3Pq3yKmDwg",
+              "end": 23,
+              "expanded_url": "https://x.com/Ryolovertherock/status/2119059793226953116/video/1",
+              "media_key": "13_2119059737992204288",
+              "start": 0,
+              "url": "https://t.co/3Pq3yKmDwg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119059793226953116",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2119059737992204288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 746,
+          "impression_count": 237312,
+          "like_count": 4962,
+          "quote_count": 14,
+          "reply_count": 14,
+          "retweet_count": 413
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/3Pq3yKmDwg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2119332993731076492",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1120,
+          "like_count": 6053,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 2700
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-15T14:48:00.000Z",
+        "description": "making anything that keeps me alive\non x",
+        "id": "1989706887412232192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119059793226953116",
+        "name": "YT2A",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1989706887412232192/1783156487",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096208971329916928/rNG2nHgV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 536,
+          "following_count": 4,
+          "like_count": 205,
+          "listed_count": 1,
+          "media_count": 42,
+          "tweet_count": 55
+        },
+        "url": "",
+        "username": "Ryolovertherock",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

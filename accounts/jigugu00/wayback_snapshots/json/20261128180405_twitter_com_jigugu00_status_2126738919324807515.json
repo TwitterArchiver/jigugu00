@@ -1,0 +1,400 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126621024372625408"
+      ],
+      "media_source_tweet_id": [
+        "2126621030424936939"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126738919324807515",
+    "created_at": "2026-11-28T18:04:05.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T19:04:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126738919324807515"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2031216746502533120",
+          "start": 3,
+          "username": "Oyama_Journal"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Doses, durations and what not to mix, for 3,041 psychoactive substances. Log what you take, on your device only. No sign-up.",
+          "display_url": "journal.mahiro.uk",
+          "end": 42,
+          "expanded_url": "https://journal.mahiro.uk",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2125683473130430464/syoaf_ik?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2125683473130430464/syoaf_ik?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 19,
+          "status": 200,
+          "title": "Oyama Journal",
+          "unwound_url": "https://journal.mahiro.uk",
+          "url": "https://t.co/a8vgKCudyT"
+        },
+        {
+          "display_url": "pic.x.com/2jORb2S9hQ",
+          "end": 95,
+          "expanded_url": "https://x.com/Oyama_Journal/status/2126621030424936939/photo/1",
+          "media_key": "3_2126621024372625408",
+          "start": 72,
+          "url": "https://t.co/2jORb2S9hQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126738919324807515",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126621024372625408"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126621030424936939",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Oyama_Journal: https://t.co/a8vgKCudyT 现在可以记录水(water)了 🎉\n\n记得每天多喝水哦～ https://t.co/2jORb2S9hQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1174,
+        "media_key": "3_2126621024372625408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNGjembkAAje1s.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126621024372625408"
+          ],
+          "media_source_tweet_id": [
+            "2126621030424936939"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126738919324807515",
+        "created_at": "2026-11-28T18:04:05.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T19:04:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126738919324807515"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2031216746502533120",
+              "start": 3,
+              "username": "Oyama_Journal"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Doses, durations and what not to mix, for 3,041 psychoactive substances. Log what you take, on your device only. No sign-up.",
+              "display_url": "journal.mahiro.uk",
+              "end": 42,
+              "expanded_url": "https://journal.mahiro.uk",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2125683473130430464/syoaf_ik?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2125683473130430464/syoaf_ik?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 19,
+              "status": 200,
+              "title": "Oyama Journal",
+              "unwound_url": "https://journal.mahiro.uk",
+              "url": "https://t.co/a8vgKCudyT"
+            },
+            {
+              "display_url": "pic.x.com/2jORb2S9hQ",
+              "end": 95,
+              "expanded_url": "https://x.com/Oyama_Journal/status/2126621030424936939/photo/1",
+              "media_key": "3_2126621024372625408",
+              "start": 72,
+              "url": "https://t.co/2jORb2S9hQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126738919324807515",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126621024372625408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126621030424936939",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Oyama_Journal: https://t.co/a8vgKCudyT 现在可以记录水(water)了 🎉\n\n记得每天多喝水哦～ https://t.co/2jORb2S9hQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126621024372625408"
+          ]
+        },
+        "author_id": "2031216746502533120",
+        "conversation_id": "2126621030424936939",
+        "created_at": "2026-11-28T10:15:39.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:15:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126621030424936939"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Doses, durations and what not to mix, for 3,041 psychoactive substances. Log what you take, on your device only. No sign-up.",
+              "display_url": "journal.mahiro.uk",
+              "end": 23,
+              "expanded_url": "https://journal.mahiro.uk",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2125683473130430464/syoaf_ik?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2125683473130430464/syoaf_ik?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Oyama Journal",
+              "unwound_url": "https://journal.mahiro.uk",
+              "url": "https://t.co/a8vgKCudyT"
+            },
+            {
+              "display_url": "pic.x.com/2jORb2S9hQ",
+              "end": 76,
+              "expanded_url": "https://x.com/Oyama_Journal/status/2126621030424936939/photo/1",
+              "media_key": "3_2126621024372625408",
+              "start": 53,
+              "url": "https://t.co/2jORb2S9hQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126621030424936939",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126621024372625408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 2699,
+          "like_count": 65,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/a8vgKCudyT 现在可以记录水(water)了 🎉\n\n记得每天多喝水哦～ https://t.co/2jORb2S9hQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126738919324807515",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 949,
+          "following_count": 1150,
+          "like_count": 6454,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 2904
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "📚 以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。\nTelegram交流群\nhttps://t.co/TqCYNUO62Q\nDiscord交流群\nhttps://t.co/EDqcpGOHZK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/Oyama_Journal",
+                "end": 95,
+                "expanded_url": "https://t.me/Oyama_Journal",
+                "start": 72,
+                "url": "https://t.co/TqCYNUO62Q"
+              },
+              {
+                "display_url": "discord.gg/XmNt8AXCEb",
+                "end": 130,
+                "expanded_url": "https://discord.gg/XmNt8AXCEb",
+                "start": 107,
+                "url": "https://t.co/EDqcpGOHZK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "journal.mahiro.uk",
+                "end": 23,
+                "expanded_url": "https://journal.mahiro.uk",
+                "start": 0,
+                "url": "https://t.co/dCeYt5qh4w"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "location": "在你心中",
+        "most_recent_tweet_id": "2126719683487555670",
+        "name": "+.Oyama Journal.+",
+        "pinned_tweet_id": "2126488290450972784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1795835309",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126249330084573184/aD1rgt9z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4885,
+          "following_count": 7212,
+          "like_count": 1364,
+          "listed_count": 7,
+          "media_count": 51,
+          "tweet_count": 1406
+        },
+        "url": "https://t.co/dCeYt5qh4w",
+        "username": "Oyama_Journal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

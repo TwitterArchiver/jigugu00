@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116223349982429184"
+      ],
+      "media_source_tweet_id": [
+        "2116223367346872549"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2116499474583523420",
+    "created_at": "2026-10-31T11:56:12.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T12:56:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116499474583523420"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2095572352503304194",
+          "start": 3,
+          "username": "Orrmazdd2564"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/x2qHCgK8kZ",
+          "end": 98,
+          "expanded_url": "https://x.com/Orrmazdd2564/status/2116223367346872549/video/1",
+          "media_key": "13_2116223349982429184",
+          "start": 75,
+          "url": "https://t.co/x2qHCgK8kZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116499474583523420",
+    "lang": "fa",
+    "media_metadata": [
+      {
+        "media_key": "13_2116223349982429184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 286
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116223367346872549",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Orrmazdd2564: من وقتی برای اولین بار دارم تو اکانت توییترم پست میذارم: https://t.co/x2qHCgK8kZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7616,
+        "height": 270,
+        "media_key": "13_2116223349982429184",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116223349982429184/img/ckuFt_fjV_SJ5nTT.jpg",
+        "public_metrics": {
+          "view_count": 18635
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116223349982429184/vid/avc1/392x270/n7122N5eaV-UxP4t.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116223349982429184/pl/9cRadT6fOyZtGlNE.m3u8"
+          }
+        ],
+        "width": 392
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116223349982429184"
+          ],
+          "media_source_tweet_id": [
+            "2116223367346872549"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2116499474583523420",
+        "created_at": "2026-10-31T11:56:12.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:56:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116499474583523420"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2095572352503304194",
+              "start": 3,
+              "username": "Orrmazdd2564"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x2qHCgK8kZ",
+              "end": 98,
+              "expanded_url": "https://x.com/Orrmazdd2564/status/2116223367346872549/video/1",
+              "media_key": "13_2116223349982429184",
+              "start": 75,
+              "url": "https://t.co/x2qHCgK8kZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116499474583523420",
+        "lang": "fa",
+        "media_metadata": [
+          {
+            "media_key": "13_2116223349982429184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 286
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116223367346872549",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Orrmazdd2564: من وقتی برای اولین بار دارم تو اکانت توییترم پست میذارم: https://t.co/x2qHCgK8kZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116223349982429184"
+          ]
+        },
+        "author_id": "2095572352503304194",
+        "conversation_id": "2116223367346872549",
+        "created_at": "2026-10-30T17:39:02.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T18:39:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116223367346872549"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/x2qHCgK8kZ",
+              "end": 80,
+              "expanded_url": "https://x.com/Orrmazdd2564/status/2116223367346872549/video/1",
+              "media_key": "13_2116223349982429184",
+              "start": 57,
+              "url": "https://t.co/x2qHCgK8kZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116223367346872549",
+        "lang": "fa",
+        "media_metadata": [
+          {
+            "media_key": "13_2116223349982429184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 101,
+          "impression_count": 36028,
+          "like_count": 2518,
+          "quote_count": 28,
+          "reply_count": 60,
+          "retweet_count": 286
+        },
+        "reply_settings": "everyone",
+        "text": "من وقتی برای اولین بار دارم تو اکانت توییترم پست میذارم: https://t.co/x2qHCgK8kZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2116499474583523420",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 918,
+          "following_count": 1097,
+          "like_count": 5712,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 2573
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-03T18:00:08.000Z",
+        "description": "تا اطلاع ثانوی فالو= بک",
+        "id": "2095572352503304194",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116492851034960113",
+        "name": "Ormazd",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116221595605716992/a-64dq89_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 61,
+          "following_count": 61,
+          "like_count": 514,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 59
+        },
+        "url": "",
+        "username": "Orrmazdd2564",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2123110784108572672"
+      ],
+      "media_source_tweet_id": [
+        "2123110923741135268"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126781416545616178",
+    "created_at": "2026-11-28T20:52:58.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T21:52:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126781416545616178"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1405301480316444672",
+          "start": 3,
+          "username": "twaniimals"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cxnRa4ZKq1",
+          "end": 59,
+          "expanded_url": "https://x.com/averypawss/status/2123110923741135268/photo/1",
+          "media_key": "16_2123110784108572672",
+          "start": 36,
+          "url": "https://t.co/cxnRa4ZKq1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126781416545616178",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "16_2123110784108572672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1008
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126524076281782500",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @twaniimals: I love this gif sm  https://t.co/cxnRa4ZKq1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 192,
+        "media_key": "16_2123110784108572672",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXbOAmmXsAAGbWv.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXbOAmmXsAAGbWv.mp4"
+          }
+        ],
+        "width": 240
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2123110784108572672"
+          ],
+          "media_source_tweet_id": [
+            "2123110923741135268"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126781416545616178",
+        "created_at": "2026-11-28T20:52:58.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T21:52:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126781416545616178"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1405301480316444672",
+              "start": 3,
+              "username": "twaniimals"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cxnRa4ZKq1",
+              "end": 59,
+              "expanded_url": "https://x.com/averypawss/status/2123110923741135268/photo/1",
+              "media_key": "16_2123110784108572672",
+              "start": 36,
+              "url": "https://t.co/cxnRa4ZKq1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126781416545616178",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2123110784108572672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1008
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126524076281782500",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @twaniimals: I love this gif sm  https://t.co/cxnRa4ZKq1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2123110784108572672"
+          ],
+          "media_source_tweet_id": [
+            "2123110923741135268"
+          ]
+        },
+        "author_id": "1405301480316444672",
+        "conversation_id": "2126524076281782500",
+        "created_at": "2026-11-28T03:50:23.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T04:50:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126524076281782500"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cxnRa4ZKq1",
+              "end": 43,
+              "expanded_url": "https://x.com/averypawss/status/2123110923741135268/photo/1",
+              "media_key": "16_2123110784108572672",
+              "start": 20,
+              "url": "https://t.co/cxnRa4ZKq1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126524076281782500",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2123110784108572672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1465,
+          "impression_count": 216314,
+          "like_count": 15214,
+          "quote_count": 20,
+          "reply_count": 21,
+          "retweet_count": 1008
+        },
+        "reply_settings": "everyone",
+        "text": "I love this gif sm  https://t.co/cxnRa4ZKq1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2123110784108572672"
+          ]
+        },
+        "author_id": "2038426642553380864",
+        "conversation_id": "2123110923741135268",
+        "created_at": "2026-11-18T17:47:44.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:47:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123110923741135268"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HYqLTu57d8",
+              "end": 47,
+              "expanded_url": "https://x.com/averypawss/status/2123110923741135268/photo/1",
+              "media_key": "16_2123110784108572672",
+              "start": 24,
+              "url": "https://t.co/HYqLTu57d8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123110923741135268",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2123110784108572672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15778,
+          "impression_count": 2568549,
+          "like_count": 189073,
+          "quote_count": 244,
+          "reply_count": 142,
+          "retweet_count": 13070
+        },
+        "reply_settings": "everyone",
+        "text": "este es mi gif favorito https://t.co/HYqLTu57d8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126781416545616178",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1150,
+          "like_count": 6499,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 2921
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-16T23:09:29.000Z",
+        "description": "contenido diario 🐶",
+        "id": "1405301480316444672",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126770369902321788",
+        "name": "🌸",
+        "pinned_tweet_id": "2126389098529337607",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1405301480316444672/1715474557",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126270515195113472/4nGNdWa__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1354369,
+          "following_count": 191,
+          "like_count": 16627,
+          "listed_count": 1702,
+          "media_count": 41885,
+          "tweet_count": 45144
+        },
+        "url": "",
+        "username": "twaniimals",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

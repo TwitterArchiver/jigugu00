@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2121788642628902917",
+    "created_at": "2026-11-15T02:13:27.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T03:13:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121788642628902917"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2063129397541146624",
+          "start": 3,
+          "username": "SeleneHobbs01"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121788642628902917",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 993
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121518290057183267",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SeleneHobbs01: 提高性同意年龄为什么这么多男的气的骂街。\n不操未成年人对于男人来说很难吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2121788642628902917",
+        "created_at": "2026-11-15T02:13:27.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T03:13:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121788642628902917"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2063129397541146624",
+              "start": 3,
+              "username": "SeleneHobbs01"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121788642628902917",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 993
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121518290057183267",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SeleneHobbs01: 提高性同意年龄为什么这么多男的气的骂街。\n不操未成年人对于男人来说很难吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063129397541146624",
+        "conversation_id": "2121518290057183267",
+        "created_at": "2026-11-14T08:19:10.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:19:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121518290057183267"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/status/21210…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/i/status/2121012147539136542",
+              "start": 37,
+              "url": "https://t.co/qhua7YQbNu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121518290057183267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 258,
+          "impression_count": 279392,
+          "like_count": 13733,
+          "quote_count": 13,
+          "reply_count": 94,
+          "retweet_count": 993
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121012147539136542",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "提高性同意年龄为什么这么多男的气的骂街。\n不操未成年人对于男人来说很难吗 https://t.co/qhua7YQbNu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121788642628902917",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 945,
+          "following_count": 1121,
+          "like_count": 6121,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2736
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-06T05:26:12.000Z",
+        "description": "🟥CN\n🤍girl\n🍋N🦊M🐻Y🐘B",
+        "id": "2063129397541146624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121685907229360198",
+        "name": "SeleneHobbs",
+        "pinned_tweet_id": "2114687577274150969",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063129397541146624/1780728550",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119277460303020032/IkfS-wfy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 299,
+          "following_count": 1199,
+          "like_count": 29591,
+          "listed_count": 8,
+          "media_count": 218,
+          "tweet_count": 808
+        },
+        "url": "",
+        "username": "SeleneHobbs01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126850597475541049",
+    "created_at": "2026-11-29T01:27:52.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T02:27:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126850597475541049"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/TweetsOfHamste…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/TweetsOfHamster/status/2126715641424232688",
+          "start": 5,
+          "url": "https://t.co/9MesFWZ5GC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126850597475541049",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126715641424232688",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这事鼠啊 https://t.co/9MesFWZ5GC"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2736,
+        "height": 854,
+        "media_key": "13_2126715621585178624",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126715621585178624/img/4kgzY9IOUrIJ49za.jpg",
+        "public_metrics": {
+          "view_count": 5751
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126715621585178624/vid/avc1/320x522/aBxZyDuapkQnqoha.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126715621585178624/vid/avc1/522x854/tG18WMroK1iUFEFd.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126715621585178624/pl/N0GWR2P6Oqzcj3zY.m3u8"
+          }
+        ],
+        "width": 522
+      },
+      {
+        "height": 1209,
+        "media_key": "3_2126715635006844928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOcmiraMAAOGfs.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126850597475541049",
+        "created_at": "2026-11-29T01:27:52.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T02:27:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126850597475541049"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/TweetsOfHamste…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/TweetsOfHamster/status/2126715641424232688",
+              "start": 5,
+              "url": "https://t.co/9MesFWZ5GC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126850597475541049",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126715641424232688",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这事鼠啊 https://t.co/9MesFWZ5GC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126715621585178624",
+            "3_2126715635006844928"
+          ]
+        },
+        "author_id": "1756337790760124416",
+        "conversation_id": "2126715641424232688",
+        "created_at": "2026-11-28T16:31:36.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T17:31:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126715641424232688"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tDCXXke62R",
+              "end": 23,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2126715641424232688/video/1",
+              "media_key": "13_2126715621585178624",
+              "start": 0,
+              "url": "https://t.co/tDCXXke62R"
+            },
+            {
+              "display_url": "pic.x.com/tDCXXke62R",
+              "end": 23,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2126715641424232688/photo/2",
+              "media_key": "3_2126715635006844928",
+              "start": 0,
+              "url": "https://t.co/tDCXXke62R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126715641424232688",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2126715621585178624"
+          },
+          {
+            "media_key": "3_2126715635006844928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 115,
+          "impression_count": 17779,
+          "like_count": 1099,
+          "quote_count": 68,
+          "reply_count": 1,
+          "retweet_count": 197
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/tDCXXke62R"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126850597475541049",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1152,
+          "like_count": 6531,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 2927
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-10T15:22:51.000Z",
+        "description": "Tweets all things mouse hamster!",
+        "id": "1756337790760124416",
+        "is_identity_verified": false,
+        "location": "🐹",
+        "most_recent_tweet_id": "2126715641424232688",
+        "name": "Tweets Of Hamster",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1756337790760124416/1766669685",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1913121909853868032/Az1xvA7Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 117951,
+          "following_count": 56,
+          "like_count": 32415,
+          "listed_count": 349,
+          "media_count": 23420,
+          "tweet_count": 25735
+        },
+        "url": "",
+        "username": "TweetsOfHamster",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

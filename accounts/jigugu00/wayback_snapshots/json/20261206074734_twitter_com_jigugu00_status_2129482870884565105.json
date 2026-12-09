@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2129465480629121024"
+      ],
+      "media_source_tweet_id": [
+        "2129465499335774211"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2129482870884565105",
+    "created_at": "2026-12-06T07:47:34.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T08:47:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129482870884565105"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1756337790760124416",
+          "start": 3,
+          "username": "TweetsOfHamster"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WvDyoVRITI",
+          "end": 44,
+          "expanded_url": "https://x.com/TweetsOfHamster/status/2129465499335774211/video/1",
+          "media_key": "13_2129465480629121024",
+          "start": 21,
+          "url": "https://t.co/WvDyoVRITI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129482870884565105",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2129465480629121024"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 42
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129465499335774211",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TweetsOfHamster: https://t.co/WvDyoVRITI"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10913,
+        "height": 1280,
+        "media_key": "13_2129465480629121024",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129465480629121024/img/FZZ00G8aCoMSb1YB.jpg",
+        "public_metrics": {
+          "view_count": 1406
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129465480629121024/vid/avc1/320x568/Wfz7PPypXUte1lr3.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129465480629121024/vid/avc1/480x852/8aruP-PVZN1NIpKk.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129465480629121024/vid/avc1/720x1280/qqy9H9KVjvevHIqf.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129465480629121024/pl/5H2d5G_Ywez6HGWJ.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129465480629121024"
+          ],
+          "media_source_tweet_id": [
+            "2129465499335774211"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2129482870884565105",
+        "created_at": "2026-12-06T07:47:34.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T08:47:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129482870884565105"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1756337790760124416",
+              "start": 3,
+              "username": "TweetsOfHamster"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WvDyoVRITI",
+              "end": 44,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2129465499335774211/video/1",
+              "media_key": "13_2129465480629121024",
+              "start": 21,
+              "url": "https://t.co/WvDyoVRITI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129482870884565105",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2129465480629121024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 42
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129465499335774211",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TweetsOfHamster: https://t.co/WvDyoVRITI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129465480629121024"
+          ]
+        },
+        "author_id": "1756337790760124416",
+        "conversation_id": "2129465499335774211",
+        "created_at": "2026-12-06T06:38:33.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:38:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129465499335774211"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WvDyoVRITI",
+              "end": 23,
+              "expanded_url": "https://x.com/TweetsOfHamster/status/2129465499335774211/video/1",
+              "media_key": "13_2129465480629121024",
+              "start": 0,
+              "url": "https://t.co/WvDyoVRITI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129465499335774211",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2129465480629121024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 4903,
+          "like_count": 116,
+          "quote_count": 7,
+          "reply_count": 1,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/WvDyoVRITI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2129482870884565105",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 964,
+          "following_count": 1170,
+          "like_count": 6858,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 3044
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-10T15:22:51.000Z",
+        "description": "Tweets all things mouse hamster!",
+        "id": "1756337790760124416",
+        "is_identity_verified": false,
+        "location": "🐹",
+        "most_recent_tweet_id": "2129477904061149476",
+        "name": "Tweets Of Hamster",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1756337790760124416/1766669685",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1913121909853868032/Az1xvA7Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118161,
+          "following_count": 56,
+          "like_count": 32638,
+          "listed_count": 349,
+          "media_count": 23587,
+          "tweet_count": 25917
+        },
+        "url": "",
+        "username": "TweetsOfHamster",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

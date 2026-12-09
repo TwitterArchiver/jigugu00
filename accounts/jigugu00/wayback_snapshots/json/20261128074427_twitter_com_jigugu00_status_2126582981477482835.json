@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126571062196576348",
+    "created_at": "2026-11-28T07:44:27.000Z",
+    "display_text_range": [
+      7,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T08:44:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126582981477482835"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2125163250828607489",
+          "start": 0,
+          "username": "rk4xe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126582981477482835",
+    "in_reply_to_user_id": "2125163250828607489",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126575400113656297",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rk4xe 收到。严肃处理。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126571062196576348",
+        "created_at": "2026-11-28T07:44:27.000Z",
+        "display_text_range": [
+          7,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:44:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126582981477482835"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2125163250828607489",
+              "start": 0,
+              "username": "rk4xe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126582981477482835",
+        "in_reply_to_user_id": "2125163250828607489",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126575400113656297",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rk4xe 收到。严肃处理。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2125163250828607489",
+        "conversation_id": "2126571062196576348",
+        "created_at": "2026-11-28T07:14:19.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:14:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126575400113656297"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1883117066812882944",
+              "start": 0,
+              "username": "jigugu00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126575400113656297",
+        "in_reply_to_user_id": "1883117066812882944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126571062196576348",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jigugu00 好想买🤤"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126582981477482835",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 948,
+          "following_count": 1130,
+          "like_count": 6432,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 2895
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-24T09:43:28.000Z",
+        "description": "💊都回 友见证友跨友所有人 重度dxm爱好者 17岁身高163体重80斤 性别男 取向男 爱好男",
+        "id": "2125163250828607489",
+        "is_identity_verified": false,
+        "location": "距离你1.7公里",
+        "most_recent_tweet_id": "2126575648118603859",
+        "name": "蔡徐坤爱od",
+        "pinned_tweet_id": "2125439003235439091",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125163250828607489/1795532582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125819816984645632/4kxekixd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 292,
+          "following_count": 289,
+          "like_count": 356,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 204
+        },
+        "url": "",
+        "username": "rk4xe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

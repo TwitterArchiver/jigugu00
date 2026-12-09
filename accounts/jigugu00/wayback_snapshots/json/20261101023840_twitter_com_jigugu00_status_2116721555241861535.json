@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2116721555241861535",
+    "created_at": "2026-11-01T02:38:40.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T03:38:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116721555241861535"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1743906890378313728",
+          "start": 3,
+          "username": "LeiShuiTvT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116721555241861535",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116296369015275703",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LeiShuiTvT: 上帝从不看片 人在做天在看"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2116721555241861535",
+        "created_at": "2026-11-01T02:38:40.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T03:38:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116721555241861535"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1743906890378313728",
+              "start": 3,
+              "username": "LeiShuiTvT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116721555241861535",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116296369015275703",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LeiShuiTvT: 上帝从不看片 人在做天在看"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1743906890378313728",
+        "conversation_id": "2116296369015275703",
+        "created_at": "2026-10-30T22:29:07.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T23:29:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116296369015275703"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116296369015275703",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 19835,
+          "like_count": 776,
+          "quote_count": 2,
+          "reply_count": 71,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "上帝从不看片 人在做天在看"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2116721555241861535",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 931,
+          "following_count": 1113,
+          "like_count": 5805,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 2607
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-07T08:06:39.000Z",
+        "description": "🫧想卖萌发现根本没人买՞╥⩊╥՞",
+        "id": "1743906890378313728",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2116657477001601100",
+        "name": "泪泪",
+        "pinned_tweet_id": "2105607283157905562",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1743906890378313728/1790330858",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105259672580300800/aVhqXd6J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 695,
+          "following_count": 0,
+          "like_count": 313,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 207
+        },
+        "url": "",
+        "username": "LeiShuiTvT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

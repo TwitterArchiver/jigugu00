@@ -1,0 +1,378 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2121867228245103064",
+    "created_at": "2026-11-15T08:28:40.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T09:28:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121883066738290923"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2047454675230769152",
+          "start": 0,
+          "username": "rurika2006"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121883066738290923",
+    "in_reply_to_user_id": "2047454675230769152",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121867228245103064",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rurika2006 抱抱……"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1589,
+        "media_key": "3_2121867221378957312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJi_ubWgAAJvF7.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1452,
+        "media_key": "3_2121867221395791872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJi_ufXYAAcerV.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1657,
+        "media_key": "3_2121867221412532225",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJi_ujW0AEIZoK.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1461,
+        "media_key": "3_2121867221408387072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJi_uiXkAAz_zJ.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1397,
+        "media_key": "3_2121867221429354496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJi_unXgAAUl00.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1468,
+        "media_key": "3_2121867221479649280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJi_uzW8AAQpXt.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1904,
+        "media_key": "3_2121867221416734720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJi_ukW8AAhrg9.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2121867228245103064",
+        "created_at": "2026-11-15T08:28:40.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T09:28:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121883066738290923"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2047454675230769152",
+              "start": 0,
+              "username": "rurika2006"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121883066738290923",
+        "in_reply_to_user_id": "2047454675230769152",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121867228245103064",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rurika2006 抱抱……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121867221378957312",
+            "3_2121867221395791872",
+            "3_2121867221412532225",
+            "3_2121867221408387072",
+            "3_2121867221429354496",
+            "3_2121867221479649280",
+            "3_2121867221416734720"
+          ]
+        },
+        "author_id": "2047454675230769152",
+        "conversation_id": "2121867228245103064",
+        "created_at": "2026-11-15T07:25:44.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T08:25:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121867228245103064"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Rz7r13DAoV",
+              "end": 82,
+              "expanded_url": "https://x.com/rurika2006/status/2121867228245103064/photo/1",
+              "media_key": "3_2121867221378957312",
+              "start": 59,
+              "url": "https://t.co/Rz7r13DAoV"
+            },
+            {
+              "display_url": "pic.x.com/Rz7r13DAoV",
+              "end": 82,
+              "expanded_url": "https://x.com/rurika2006/status/2121867228245103064/photo/2",
+              "media_key": "3_2121867221395791872",
+              "start": 59,
+              "url": "https://t.co/Rz7r13DAoV"
+            },
+            {
+              "display_url": "pic.x.com/Rz7r13DAoV",
+              "end": 82,
+              "expanded_url": "https://x.com/rurika2006/status/2121867228245103064/photo/3",
+              "media_key": "3_2121867221412532225",
+              "start": 59,
+              "url": "https://t.co/Rz7r13DAoV"
+            },
+            {
+              "display_url": "pic.x.com/Rz7r13DAoV",
+              "end": 82,
+              "expanded_url": "https://x.com/rurika2006/status/2121867228245103064/photo/4",
+              "media_key": "3_2121867221408387072",
+              "start": 59,
+              "url": "https://t.co/Rz7r13DAoV"
+            },
+            {
+              "display_url": "pic.x.com/Rz7r13DAoV",
+              "end": 82,
+              "expanded_url": "https://x.com/rurika2006/status/2121867228245103064/photo/5",
+              "media_key": "3_2121867221429354496",
+              "start": 59,
+              "url": "https://t.co/Rz7r13DAoV"
+            },
+            {
+              "display_url": "pic.x.com/Rz7r13DAoV",
+              "end": 82,
+              "expanded_url": "https://x.com/rurika2006/status/2121867228245103064/photo/6",
+              "media_key": "3_2121867221479649280",
+              "start": 59,
+              "url": "https://t.co/Rz7r13DAoV"
+            },
+            {
+              "display_url": "pic.x.com/Rz7r13DAoV",
+              "end": 82,
+              "expanded_url": "https://x.com/rurika2006/status/2121867228245103064/photo/7",
+              "media_key": "3_2121867221416734720",
+              "start": 59,
+              "url": "https://t.co/Rz7r13DAoV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121867228245103064",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121867221378957312"
+          },
+          {
+            "media_key": "3_2121867221395791872"
+          },
+          {
+            "media_key": "3_2121867221412532225"
+          },
+          {
+            "media_key": "3_2121867221408387072"
+          },
+          {
+            "media_key": "3_2121867221429354496"
+          },
+          {
+            "media_key": "3_2121867221479649280"
+          },
+          {
+            "media_key": "3_2121867221416734720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 347,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "写完了…比起想卖惨更像是 \n希望大家对精神病性症状更加了解一点\n希望发病早的患者没那么孤单\n希望所有的疾病都能好起来 https://t.co/Rz7r13DAoV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121883066738290923",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 946,
+          "following_count": 1124,
+          "like_count": 6167,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2758
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-23T23:16:59.000Z",
+        "description": "流されながら 揺れながら\n06｜双相｜demigirl\n在这里只是发疯 碎碎念\n精神状态美丽，同类互fo~",
+        "id": "2047454675230769152",
+        "is_identity_verified": false,
+        "location": "天津 + 西五区某地",
+        "most_recent_tweet_id": "2121882810440978882",
+        "name": "琉璃花",
+        "pinned_tweet_id": "2114143316627632263",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047454675230769152/1791389812",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101841146292944896/1vpXJXT-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 457,
+          "following_count": 482,
+          "like_count": 13446,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 3300
+        },
+        "url": "",
+        "username": "rurika2006",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

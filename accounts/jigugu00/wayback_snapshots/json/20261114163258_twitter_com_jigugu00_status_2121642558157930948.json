@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2121178611768020992"
+      ],
+      "media_source_tweet_id": [
+        "2121178622883188886"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2121642558157930948",
+    "created_at": "2026-11-14T16:32:58.000Z",
+    "display_text_range": [
+      0,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T17:32:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121642558157930948"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1388468561274974209",
+          "start": 3,
+          "username": "NovoRomantic"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XR2oQW4J4D",
+          "end": 126,
+          "expanded_url": "https://x.com/NovoRomantic/status/2121178622883188886/photo/1",
+          "media_key": "16_2121178611768020992",
+          "start": 103,
+          "url": "https://t.co/XR2oQW4J4D"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121642558157930948",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "16_2121178611768020992"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13147
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121178622883188886",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NovoRomantic: If you showed this to someone from 1918 they would laugh themselves to literal death https://t.co/XR2oQW4J4D"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 224,
+        "media_key": "16_2121178611768020992",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HW_wtXuW0AACLwU.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HW_wtXuW0AACLwU.mp4"
+          }
+        ],
+        "width": 200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2121178611768020992"
+          ],
+          "media_source_tweet_id": [
+            "2121178622883188886"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2121642558157930948",
+        "created_at": "2026-11-14T16:32:58.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:32:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121642558157930948"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1388468561274974209",
+              "start": 3,
+              "username": "NovoRomantic"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XR2oQW4J4D",
+              "end": 126,
+              "expanded_url": "https://x.com/NovoRomantic/status/2121178622883188886/photo/1",
+              "media_key": "16_2121178611768020992",
+              "start": 103,
+              "url": "https://t.co/XR2oQW4J4D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121642558157930948",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2121178611768020992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13147
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121178622883188886",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NovoRomantic: If you showed this to someone from 1918 they would laugh themselves to literal death https://t.co/XR2oQW4J4D"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2121178611768020992"
+          ]
+        },
+        "author_id": "1388468561274974209",
+        "conversation_id": "2121178622883188886",
+        "created_at": "2026-11-13T09:49:27.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T10:49:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121178622883188886"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XR2oQW4J4D",
+              "end": 108,
+              "expanded_url": "https://x.com/NovoRomantic/status/2121178622883188886/photo/1",
+              "media_key": "16_2121178611768020992",
+              "start": 85,
+              "url": "https://t.co/XR2oQW4J4D"
+            },
+            {
+              "display_url": "x.com/novoromantic/s…",
+              "end": 132,
+              "expanded_url": "https://twitter.com/novoromantic/status/2121177831849767115",
+              "start": 109,
+              "url": "https://t.co/2LciGGtgcv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121178622883188886",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2121178611768020992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21696,
+          "impression_count": 2607555,
+          "like_count": 143400,
+          "quote_count": 260,
+          "reply_count": 155,
+          "retweet_count": 13147
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121177831849767115",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "If you showed this to someone from 1918 they would laugh themselves to literal death https://t.co/XR2oQW4J4D https://t.co/2LciGGtgcv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121642558157930948",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 945,
+          "following_count": 1121,
+          "like_count": 6105,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2730
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-01T12:21:29.000Z",
+        "description": "Son of Venus",
+        "id": "1388468561274974209",
+        "is_identity_verified": false,
+        "location": "The Nightosphere ",
+        "most_recent_tweet_id": "2121640853546643946",
+        "name": "Esquire 🌺",
+        "pinned_tweet_id": "2064610283725660318",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1388468561274974209/1782060408",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115241414418145280/RgiUAMKN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 676,
+          "following_count": 882,
+          "like_count": 384205,
+          "listed_count": 2,
+          "media_count": 3877,
+          "tweet_count": 34124
+        },
+        "url": "",
+        "username": "NovoRomantic",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

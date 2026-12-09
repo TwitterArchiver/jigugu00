@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121622008828219392"
+      ],
+      "media_source_tweet_id": [
+        "2121622013769113662"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121789317009830249",
+    "created_at": "2026-11-15T02:16:08.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T03:16:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121789317009830249"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1569961578023505922",
+          "start": 3,
+          "username": "TokihoJunko"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/S9gFogHGld",
+          "end": 84,
+          "expanded_url": "https://x.com/TokihoJunko/status/2121622013769113662/photo/1",
+          "media_key": "3_2121622008828219392",
+          "start": 61,
+          "url": "https://t.co/S9gFogHGld"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121789317009830249",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121622008828219392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121622013769113662",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TokihoJunko: 一群笔电男大闹麻了，AI套个皮就能让你们对着大模型发情，开盒真人的时候倒是半点人性没有 https://t.co/S9gFogHGld"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 749,
+        "media_key": "3_2121622008828219392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGD-efbUAA_E0K.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121622008828219392"
+          ],
+          "media_source_tweet_id": [
+            "2121622013769113662"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121789317009830249",
+        "created_at": "2026-11-15T02:16:08.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T03:16:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121789317009830249"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1569961578023505922",
+              "start": 3,
+              "username": "TokihoJunko"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/S9gFogHGld",
+              "end": 84,
+              "expanded_url": "https://x.com/TokihoJunko/status/2121622013769113662/photo/1",
+              "media_key": "3_2121622008828219392",
+              "start": 61,
+              "url": "https://t.co/S9gFogHGld"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121789317009830249",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121622008828219392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121622013769113662",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TokihoJunko: 一群笔电男大闹麻了，AI套个皮就能让你们对着大模型发情，开盒真人的时候倒是半点人性没有 https://t.co/S9gFogHGld"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121622008828219392"
+          ]
+        },
+        "author_id": "1569961578023505922",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121622013769113662",
+        "created_at": "2026-11-14T15:11:20.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T16:11:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121622013769113662"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/S9gFogHGld",
+              "end": 67,
+              "expanded_url": "https://x.com/TokihoJunko/status/2121622013769113662/photo/1",
+              "media_key": "3_2121622008828219392",
+              "start": 44,
+              "url": "https://t.co/S9gFogHGld"
+            },
+            {
+              "display_url": "x.com/suleqian165840…",
+              "end": 91,
+              "expanded_url": "https://twitter.com/suleqian165840/status/2121464125318733982",
+              "start": 68,
+              "url": "https://t.co/TLnYTnOcnd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121622013769113662",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121622008828219392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 11697,
+          "like_count": 258,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121464125318733982",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "一群笔电男大闹麻了，AI套个皮就能让你们对着大模型发情，开盒真人的时候倒是半点人性没有 https://t.co/S9gFogHGld https://t.co/TLnYTnOcnd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121789317009830249",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 945,
+          "following_count": 1121,
+          "like_count": 6122,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2737
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-14T08:09:56.000Z",
+        "description": "如星空般深蓝\nINIAD 9th",
+        "id": "1569961578023505922",
+        "is_identity_verified": false,
+        "location": "画面越し",
+        "most_recent_tweet_id": "2121784243823284427",
+        "name": "純子",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1569961578023505922/1697323623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091717039073402880/g03WnKPq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7756,
+          "following_count": 1117,
+          "like_count": 17015,
+          "listed_count": 27,
+          "media_count": 791,
+          "tweet_count": 9337
+        },
+        "url": "",
+        "username": "TokihoJunko",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

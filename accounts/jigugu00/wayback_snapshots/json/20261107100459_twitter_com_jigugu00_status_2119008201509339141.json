@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118787023247196160",
+        "3_2118787028674588672"
+      ],
+      "media_source_tweet_id": [
+        "2118787033825251366",
+        "2118787033825251366"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2119008201509339141",
+    "created_at": "2026-11-07T10:04:59.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T11:04:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119008201509339141"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "766064343788167169",
+          "start": 3,
+          "username": "cichuweijia"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tKiU13Dh3W",
+          "end": 66,
+          "expanded_url": "https://x.com/cichuweijia/status/2118787033825251366/photo/1",
+          "media_key": "3_2118787023247196160",
+          "start": 43,
+          "url": "https://t.co/tKiU13Dh3W"
+        },
+        {
+          "display_url": "pic.x.com/tKiU13Dh3W",
+          "end": 66,
+          "expanded_url": "https://x.com/cichuweijia/status/2118787033825251366/photo/1",
+          "media_key": "3_2118787028674588672",
+          "start": 43,
+          "url": "https://t.co/tKiU13Dh3W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119008201509339141",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118787023247196160"
+      },
+      {
+        "media_key": "3_2118787028674588672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 320
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118787033825251366",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cichuweijia: 其实我还有很多潦草条漫没发 但是懒得翻译 质量很低 https://t.co/tKiU13Dh3W"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 776,
+        "media_key": "3_2118787023247196160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWdxkmNbQAA6iaM.jpg",
+        "width": 702
+      },
+      {
+        "height": 973,
+        "media_key": "3_2118787028674588672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWdxk6basAAm5aD.jpg",
+        "width": 930
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118787023247196160",
+            "3_2118787028674588672"
+          ],
+          "media_source_tweet_id": [
+            "2118787033825251366",
+            "2118787033825251366"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2119008201509339141",
+        "created_at": "2026-11-07T10:04:59.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T11:04:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119008201509339141"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "766064343788167169",
+              "start": 3,
+              "username": "cichuweijia"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tKiU13Dh3W",
+              "end": 66,
+              "expanded_url": "https://x.com/cichuweijia/status/2118787033825251366/photo/1",
+              "media_key": "3_2118787023247196160",
+              "start": 43,
+              "url": "https://t.co/tKiU13Dh3W"
+            },
+            {
+              "display_url": "pic.x.com/tKiU13Dh3W",
+              "end": 66,
+              "expanded_url": "https://x.com/cichuweijia/status/2118787033825251366/photo/1",
+              "media_key": "3_2118787028674588672",
+              "start": 43,
+              "url": "https://t.co/tKiU13Dh3W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119008201509339141",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118787023247196160"
+          },
+          {
+            "media_key": "3_2118787028674588672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 320
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118787033825251366",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cichuweijia: 其实我还有很多潦草条漫没发 但是懒得翻译 质量很低 https://t.co/tKiU13Dh3W"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118787023247196160",
+            "3_2118787028674588672"
+          ]
+        },
+        "author_id": "766064343788167169",
+        "conversation_id": "2118787033825251366",
+        "created_at": "2026-11-06T19:26:08.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T20:26:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118787033825251366"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tKiU13Dh3W",
+              "end": 49,
+              "expanded_url": "https://x.com/cichuweijia/status/2118787033825251366/photo/1",
+              "media_key": "3_2118787023247196160",
+              "start": 26,
+              "url": "https://t.co/tKiU13Dh3W"
+            },
+            {
+              "display_url": "pic.x.com/tKiU13Dh3W",
+              "end": 49,
+              "expanded_url": "https://x.com/cichuweijia/status/2118787033825251366/photo/1",
+              "media_key": "3_2118787028674588672",
+              "start": 26,
+              "url": "https://t.co/tKiU13Dh3W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118787033825251366",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118787023247196160"
+          },
+          {
+            "media_key": "3_2118787028674588672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 350,
+          "impression_count": 18239,
+          "like_count": 2662,
+          "quote_count": 5,
+          "reply_count": 2,
+          "retweet_count": 320
+        },
+        "reply_settings": "everyone",
+        "text": "其实我还有很多潦草条漫没发 但是懒得翻译 质量很低 https://t.co/tKiU13Dh3W"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2119008201509339141",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 946,
+          "following_count": 1120,
+          "like_count": 5969,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 2672
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-08-18T00:09:07.000Z",
+        "description": "我是盼/pan 20+  \n你好呀 现在可能会看点FNF相关的 创作随缘 不怎么搞了 作品没有删 看nsfw请不要找我\n现在主要在splatoon 可能搞点コロイカ 杂食 什么都可以吃 喜欢各种无差互攻\n清理了一下另一个私号（@cichuweijia2）\n背景是虾虾画的！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 113,
+                "username": "cichuweijia2"
+              }
+            ]
+          }
+        },
+        "id": "766064343788167169",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118993259397890288",
+        "name": "帰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/766064343788167169/1744117273",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103170387215593472/Dc2bLULQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9438,
+          "following_count": 214,
+          "like_count": 9958,
+          "listed_count": 27,
+          "media_count": 742,
+          "tweet_count": 7222
+        },
+        "url": "",
+        "username": "cichuweijia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

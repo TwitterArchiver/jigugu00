@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2108932676216299520"
+      ],
+      "media_source_tweet_id": [
+        "2108932693190738299"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2109093805802897901",
+    "created_at": "2026-10-11T01:28:43.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T02:28:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109093805802897901"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1335261868223590401",
+          "start": 3,
+          "username": "yerayherr"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/odJd9p85QG",
+          "end": 138,
+          "expanded_url": "https://x.com/yerayherr/status/2108932693190738299/video/1",
+          "media_key": "13_2108932676216299520",
+          "start": 115,
+          "url": "https://t.co/odJd9p85QG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109093805802897901",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2108932676216299520"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17706
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108932693190738299",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yerayherr: yo queriendo deprimirme en el bus pero la calle llena de pozos me quita aura al golpearme la cabeza https://t.co/odJd9p85QG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4760,
+        "height": 618,
+        "media_key": "13_2108932676216299520",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2108932676216299520/img/wGmmpycyeR-LnYcC.jpg",
+        "public_metrics": {
+          "view_count": 568712
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108932676216299520/vid/avc1/314x270/5dhzw7ly0wtfReZw.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108932676216299520/vid/avc1/418x360/g2DzNvFDrsoDHxO9.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108932676216299520/vid/avc1/720x618/vLwlObSBNG0i0dHR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108932676216299520/pl/yDxPE6j4OA3KuYWl.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108932676216299520"
+          ],
+          "media_source_tweet_id": [
+            "2108932693190738299"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2109093805802897901",
+        "created_at": "2026-10-11T01:28:43.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T02:28:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109093805802897901"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1335261868223590401",
+              "start": 3,
+              "username": "yerayherr"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/odJd9p85QG",
+              "end": 138,
+              "expanded_url": "https://x.com/yerayherr/status/2108932693190738299/video/1",
+              "media_key": "13_2108932676216299520",
+              "start": 115,
+              "url": "https://t.co/odJd9p85QG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109093805802897901",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2108932676216299520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17706
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108932693190738299",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yerayherr: yo queriendo deprimirme en el bus pero la calle llena de pozos me quita aura al golpearme la cabeza https://t.co/odJd9p85QG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2108932676216299520"
+          ]
+        },
+        "author_id": "1335261868223590401",
+        "conversation_id": "2108932693190738299",
+        "created_at": "2026-10-10T14:48:30.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T15:48:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108932693190738299"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/odJd9p85QG",
+              "end": 123,
+              "expanded_url": "https://x.com/yerayherr/status/2108932693190738299/video/1",
+              "media_key": "13_2108932676216299520",
+              "start": 100,
+              "url": "https://t.co/odJd9p85QG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108932693190738299",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2108932676216299520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4154,
+          "impression_count": 993393,
+          "like_count": 139864,
+          "quote_count": 368,
+          "reply_count": 75,
+          "retweet_count": 17706
+        },
+        "reply_settings": "everyone",
+        "text": "yo queriendo deprimirme en el bus pero la calle llena de pozos me quita aura al golpearme la cabeza https://t.co/odJd9p85QG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2109093805802897901",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 751,
+          "following_count": 954,
+          "like_count": 5062,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2351
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-05T16:37:01.000Z",
+        "description": "tuiteó todo | promo y colab dm",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/yeray.vpe",
+                "end": 23,
+                "expanded_url": "http://instagram.com/yeray.vpe",
+                "start": 0,
+                "url": "https://t.co/v0K5hxumnE"
+              }
+            ]
+          }
+        },
+        "id": "1335261868223590401",
+        "is_identity_verified": false,
+        "location": "🇮🇨",
+        "most_recent_tweet_id": "2109008704339165204",
+        "name": "ًyeray•♡",
+        "pinned_tweet_id": "1574028456584790020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1335261868223590401/1707514076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1756067110114009088/t6G_H_hk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11357,
+          "following_count": 111,
+          "like_count": 115781,
+          "listed_count": 47,
+          "media_count": 1318,
+          "tweet_count": 38845
+        },
+        "url": "https://t.co/v0K5hxumnE",
+        "username": "yerayherr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

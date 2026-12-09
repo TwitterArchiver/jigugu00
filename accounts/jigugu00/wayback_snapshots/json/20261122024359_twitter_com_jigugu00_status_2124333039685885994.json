@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2124333039685885994",
+    "created_at": "2026-11-22T02:43:59.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T03:43:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124333039685885994"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "3299790554",
+          "start": 3,
+          "username": "wormpuller"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124333039685885994",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2596
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123940957783461919",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wormpuller: Convincing the suicide hotline guy to commit suicide"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2124333039685885994",
+        "created_at": "2026-11-22T02:43:59.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T03:43:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124333039685885994"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "3299790554",
+              "start": 3,
+              "username": "wormpuller"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124333039685885994",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2596
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123940957783461919",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wormpuller: Convincing the suicide hotline guy to commit suicide"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3299790554",
+        "conversation_id": "2123940957783461919",
+        "created_at": "2026-11-21T00:45:59.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T01:45:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123940957783461919"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123940957783461919",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 805,
+          "impression_count": 344257,
+          "like_count": 33346,
+          "quote_count": 68,
+          "reply_count": 67,
+          "retweet_count": 2596
+        },
+        "reply_settings": "everyone",
+        "text": "Convincing the suicide hotline guy to commit suicide"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2124333039685885994",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 1131,
+          "like_count": 6341,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 2850
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-07-28T18:40:03.000Z",
+        "description": "You make me feel like a bug who’s lived a full life",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/watch?v=6YE8R6…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/watch?v=6YE8R6VNRdQ",
+                "start": 0,
+                "url": "https://t.co/kHTU7lJh74"
+              }
+            ]
+          }
+        },
+        "id": "3299790554",
+        "is_identity_verified": false,
+        "location": "Michigan, USA",
+        "most_recent_tweet_id": "2124219295337160935",
+        "name": "jake",
+        "pinned_tweet_id": "2123209394813120631",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3299790554/1767773629",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035059106608762880/sviiGUC4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4060,
+          "following_count": 1183,
+          "like_count": 254230,
+          "listed_count": 17,
+          "media_count": 7183,
+          "tweet_count": 48839
+        },
+        "url": "https://t.co/kHTU7lJh74",
+        "username": "wormpuller",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

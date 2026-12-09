@@ -1,0 +1,420 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2108933032707321856",
+        "16_2108933083076665344"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2108897915553140842",
+    "created_at": "2026-10-10T14:50:40.000Z",
+    "display_text_range": [
+      15,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T15:50:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108933238693781653"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2012444650737422336",
+          "start": 0,
+          "username": "TJA4_RUSTinfo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qfCSGqQxrg",
+          "end": 47,
+          "expanded_url": "https://x.com/jigugu00/status/2108933238693781653/photo/1",
+          "media_key": "16_2108933032707321856",
+          "start": 24,
+          "url": "https://t.co/qfCSGqQxrg"
+        },
+        {
+          "display_url": "pic.x.com/qfCSGqQxrg",
+          "end": 47,
+          "expanded_url": "https://x.com/jigugu00/status/2108933238693781653/photo/1",
+          "media_key": "16_2108933083076665344",
+          "start": 24,
+          "url": "https://t.co/qfCSGqQxrg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108933238693781653",
+    "in_reply_to_user_id": "2012444650737422336",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "16_2108933032707321856"
+      },
+      {
+        "media_key": "16_2108933083076665344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108897915553140842",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TJA4_RUSTinfo 那么哦6 62. https://t.co/qfCSGqQxrg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 264,
+        "media_key": "16_2108933032707321856",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HURva22bcAALxkN.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HURva22bcAALxkN.mp4"
+          }
+        ],
+        "width": 460
+      },
+      {
+        "height": 362,
+        "media_key": "16_2108933083076665344",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HURvdyfaoAAUAnY.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HURvdyfaoAAUAnY.mp4"
+          }
+        ],
+        "width": 480
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2108897698409787392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURPSIVasAAy8lY.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2108933032707321856",
+            "16_2108933083076665344"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2108897915553140842",
+        "created_at": "2026-10-10T14:50:40.000Z",
+        "display_text_range": [
+          15,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T15:50:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108933238693781653"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2012444650737422336",
+              "start": 0,
+              "username": "TJA4_RUSTinfo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qfCSGqQxrg",
+              "end": 47,
+              "expanded_url": "https://x.com/jigugu00/status/2108933238693781653/photo/1",
+              "media_key": "16_2108933032707321856",
+              "start": 24,
+              "url": "https://t.co/qfCSGqQxrg"
+            },
+            {
+              "display_url": "pic.x.com/qfCSGqQxrg",
+              "end": 47,
+              "expanded_url": "https://x.com/jigugu00/status/2108933238693781653/photo/1",
+              "media_key": "16_2108933083076665344",
+              "start": 24,
+              "url": "https://t.co/qfCSGqQxrg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108933238693781653",
+        "in_reply_to_user_id": "2012444650737422336",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2108933032707321856"
+          },
+          {
+            "media_key": "16_2108933083076665344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108897915553140842",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TJA4_RUSTinfo 那么哦6 62. https://t.co/qfCSGqQxrg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108897698409787392"
+          ]
+        },
+        "author_id": "2012444650737422336",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247288073542463488",
+              "name": "Virtual YouTubers"
+            }
+          }
+        ],
+        "conversation_id": "2108897915553140842",
+        "created_at": "2026-10-10T12:30:19.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T13:30:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108897915553140842"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RX8IbEFpe7",
+              "end": 176,
+              "expanded_url": "https://x.com/TJA4_RUSTinfo/status/2108897915553140842/photo/1",
+              "media_key": "3_2108897698409787392",
+              "start": 153,
+              "url": "https://t.co/RX8IbEFpe7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108897915553140842",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2108897698409787392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 255,
+                "start": 250,
+                "tag": "TJA4"
+              },
+              {
+                "end": 265,
+                "start": 256,
+                "tag": "TJA4RUST"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "forms.gle/nXp7eadwe6yAid…",
+                "end": 248,
+                "expanded_url": "https://forms.gle/nXp7eadwe6yAidJo9",
+                "start": 225,
+                "url": "https://t.co/RlCkTrCfbo"
+              }
+            ]
+          },
+          "text": "【重大告知】\n大型配信者イベント『TJA4』開催決定！\n参加者の募集を開始いたします🎉\n\n完全独自MODを導入した【PvEサーバー】にて、協力・冒険・交流を楽しむ特別な1週間！\nVTuber・配信者の皆様のご応募をお待ちしております！\n\n📅 開催日程：2026年11月14日(土)〜11月21日(土)\n👥 形式：PvE（戦闘・略奪なしの協力型）\n📋 応募資格：YouTubeまたはTwitchで活動中の配信者様\n\n▼ 詳細確認＆ご応募はこちらから！\nhttps://t.co/RlCkTrCfbo\n\n#TJA4 #TJA4RUST"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 3478,
+          "like_count": 29,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "【重大告知】\n大型配信者イベント『TJA4』開催決定！\n参加者の募集を開始いたします🎉\n\n完全独自MODを導入した【PvEサーバー】にて、協力・冒険・交流を楽しむ特別な1週間！\nVTuber・配信者の皆様のご応募をお待ちしております！\n\n📅 開催日程：2026年11月14日(土)〜11月21日(土)\n👥 https://t.co/RX8IbEFpe7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2108933238693781653",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 749,
+          "following_count": 952,
+          "like_count": 4976,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 2335
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-17T08:39:47.000Z",
+        "description": "#TJA4RUST \n2026年1月17日21:00～開幕‼️\n\n交流メインに楽しくRUST LIFE！\nオリジナルMOD導入で、ここでしかないRUST をお楽しみください！\n主催:てらじぃ（ @teraji711 ）\nSE:アカハヤ（ @akahaya719 ）",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 9,
+                "start": 0,
+                "tag": "TJA4RUST"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 107,
+                "start": 97,
+                "username": "teraji711"
+              },
+              {
+                "end": 130,
+                "start": 119,
+                "username": "akahaya719"
+              }
+            ]
+          }
+        },
+        "id": "2012444650737422336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108897915553140842",
+        "name": "TJA4 RUST",
+        "pinned_tweet_id": "2093585849162289318",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012444650737422336/1768639647",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012445183129055233/UOtbZiTy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 382,
+          "following_count": 233,
+          "like_count": 2684,
+          "listed_count": 2,
+          "media_count": 64,
+          "tweet_count": 443
+        },
+        "url": "",
+        "username": "TJA4_RUSTinfo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

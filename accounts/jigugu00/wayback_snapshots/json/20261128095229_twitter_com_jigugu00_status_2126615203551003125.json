@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126365683701383168"
+      ],
+      "media_source_tweet_id": [
+        "2126365699132256435"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126615203551003125",
+    "created_at": "2026-11-28T09:52:29.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T10:52:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126615203551003125"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1513932902089703426",
+          "start": 3,
+          "username": "lllazkiss7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dqBRXYQe7W",
+          "end": 39,
+          "expanded_url": "https://x.com/lllazkiss7/status/2126365699132256435/photo/1",
+          "media_key": "3_2126365683701383168",
+          "start": 16,
+          "url": "https://t.co/dqBRXYQe7W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126615203551003125",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2126365683701383168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 168
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126365699132256435",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lllazkiss7: https://t.co/dqBRXYQe7W"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 967,
+        "media_key": "3_2126365683701383168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJeUseaAAA7AAR.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126365683701383168"
+          ],
+          "media_source_tweet_id": [
+            "2126365699132256435"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126615203551003125",
+        "created_at": "2026-11-28T09:52:29.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T10:52:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126615203551003125"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1513932902089703426",
+              "start": 3,
+              "username": "lllazkiss7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dqBRXYQe7W",
+              "end": 39,
+              "expanded_url": "https://x.com/lllazkiss7/status/2126365699132256435/photo/1",
+              "media_key": "3_2126365683701383168",
+              "start": 16,
+              "url": "https://t.co/dqBRXYQe7W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126615203551003125",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126365683701383168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 168
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126365699132256435",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lllazkiss7: https://t.co/dqBRXYQe7W"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126365683701383168"
+          ]
+        },
+        "author_id": "1513932902089703426",
+        "conversation_id": "2126365699132256435",
+        "created_at": "2026-11-27T17:21:03.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T18:21:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126365699132256435"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dqBRXYQe7W",
+              "end": 23,
+              "expanded_url": "https://x.com/lllazkiss7/status/2126365699132256435/photo/1",
+              "media_key": "3_2126365683701383168",
+              "start": 0,
+              "url": "https://t.co/dqBRXYQe7W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126365699132256435",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126365683701383168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 34551,
+          "like_count": 1569,
+          "quote_count": 10,
+          "reply_count": 23,
+          "retweet_count": 168
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/dqBRXYQe7W"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126615203551003125",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 948,
+          "following_count": 1149,
+          "like_count": 6444,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 2900
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-12T17:31:54.000Z",
+        "description": "梦想的工作是有收入的无业游民\n/💐/你点进我的主页找我的痕迹的那一刻你的能量已经被我窃取偷走了",
+        "id": "1513932902089703426",
+        "is_identity_verified": false,
+        "location": "离你0.1km",
+        "most_recent_tweet_id": "2126535380992479378",
+        "name": "县儿永不言败",
+        "pinned_tweet_id": "2064317031705661564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1513932902089703426/1768427139",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056938531801698304/lF79byOI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1604,
+          "following_count": 607,
+          "like_count": 6870,
+          "listed_count": 3,
+          "media_count": 129,
+          "tweet_count": 8289
+        },
+        "url": "",
+        "username": "lllazkiss7",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

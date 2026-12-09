@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2123788315883364703",
+    "created_at": "2026-11-20T14:39:27.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T15:39:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123788315883364703"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2105262597947682816",
+          "start": 3,
+          "username": "KittenLcl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123788315883364703",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 42
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123208295485944156",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KittenLcl: 即使女生干燥如撒哈拉，也请不要在床上一边拍b一边说“水来”好吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2123788315883364703",
+        "created_at": "2026-11-20T14:39:27.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T15:39:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123788315883364703"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2105262597947682816",
+              "start": 3,
+              "username": "KittenLcl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123788315883364703",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 42
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123208295485944156",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KittenLcl: 即使女生干燥如撒哈拉，也请不要在床上一边拍b一边说“水来”好吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105262597947682816",
+        "conversation_id": "2123208295485944156",
+        "created_at": "2026-11-19T00:14:39.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T01:14:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123208295485944156"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123208295485944156",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 69,
+          "impression_count": 128522,
+          "like_count": 2373,
+          "quote_count": 13,
+          "reply_count": 94,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "即使女生干燥如撒哈拉，也请不要在床上一边拍b一边说“水来”好吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2123788315883364703",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 943,
+          "following_count": 1122,
+          "like_count": 6223,
+          "listed_count": 0,
+          "media_count": 89,
+          "tweet_count": 2783
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T11:46:33.000Z",
+        "description": "请乱翻我的赛博垃圾桶/软软的猫，但是咬人/M，喜欢您来/坐标美东\n⚠️自拍和身材照欢迎，发🐓直接拉黑",
+        "id": "2105262597947682816",
+        "is_identity_verified": false,
+        "location": "Washington, DC",
+        "most_recent_tweet_id": "2123335601269428532",
+        "name": "咬人猫",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105269576179077120/2R7_pq9g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1503,
+          "following_count": 102,
+          "like_count": 1041,
+          "listed_count": 2,
+          "media_count": 21,
+          "tweet_count": 523
+        },
+        "url": "",
+        "username": "KittenLcl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

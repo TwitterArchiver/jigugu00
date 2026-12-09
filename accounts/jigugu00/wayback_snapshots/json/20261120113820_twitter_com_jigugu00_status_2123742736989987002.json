@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2123742736989987002",
+    "created_at": "2026-11-20T11:38:20.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T12:38:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123742736989987002"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2011620183866294272",
+          "start": 3,
+          "username": "chickenincrisis"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123742736989987002",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4590
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123291413832229246",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chickenincrisis: bye bitch"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2123742736989987002",
+        "created_at": "2026-11-20T11:38:20.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T12:38:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123742736989987002"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2011620183866294272",
+              "start": 3,
+              "username": "chickenincrisis"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123742736989987002",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4590
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123291413832229246",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chickenincrisis: bye bitch"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2011620183866294272",
+        "conversation_id": "2123291413832229246",
+        "created_at": "2026-11-19T05:44:56.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:44:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123291413832229246"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kfc/status/212…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/kfc/status/2123281363193454815",
+              "start": 10,
+              "url": "https://t.co/wSwGq2NM5p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123291413832229246",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1997,
+          "impression_count": 2629501,
+          "like_count": 58226,
+          "quote_count": 232,
+          "reply_count": 396,
+          "retweet_count": 4590
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123281363193454815",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "bye bitch https://t.co/wSwGq2NM5p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2123742736989987002",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 942,
+          "following_count": 1123,
+          "like_count": 6216,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2779
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-15T02:03:34.000Z",
+        "description": "to get to the other side.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kfc.com.au",
+                "end": 23,
+                "expanded_url": "https://www.kfc.com.au/",
+                "start": 0,
+                "url": "https://t.co/XKdhIlXm7p"
+              }
+            ]
+          }
+        },
+        "id": "2011620183866294272",
+        "is_identity_verified": false,
+        "location": "kfc",
+        "most_recent_tweet_id": "2123726428697186793",
+        "name": "chicken",
+        "pinned_tweet_id": "2121480353126977974",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011620183866294272/1769039410",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083347612338716672/cRuSc01A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33604,
+          "following_count": 426,
+          "like_count": 23950,
+          "listed_count": 123,
+          "media_count": 209,
+          "tweet_count": 6857
+        },
+        "url": "https://t.co/XKdhIlXm7p",
+        "username": "chickenincrisis",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

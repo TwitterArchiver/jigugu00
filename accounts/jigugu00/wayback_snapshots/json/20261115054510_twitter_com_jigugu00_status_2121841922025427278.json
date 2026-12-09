@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2121841922025427278",
+    "created_at": "2026-11-15T05:45:10.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T06:45:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121841922025427278"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1683608032121434112",
+          "start": 3,
+          "username": "AlcalinoO_o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121841922025427278",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3525
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121647718762234333",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AlcalinoO_o: How it feels when you're having a mental crisis but you don't have any substances to abuse"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2121841922025427278",
+        "created_at": "2026-11-15T05:45:10.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T06:45:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121841922025427278"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1683608032121434112",
+              "start": 3,
+              "username": "AlcalinoO_o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121841922025427278",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3525
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121647718762234333",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AlcalinoO_o: How it feels when you're having a mental crisis but you don't have any substances to abuse"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1683608032121434112",
+        "conversation_id": "2121647718762234333",
+        "created_at": "2026-11-14T16:53:29.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:53:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121647718762234333"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dbqpiiu/status…",
+              "end": 114,
+              "expanded_url": "https://twitter.com/dbqpiiu/status/2121298708163883470",
+              "start": 91,
+              "url": "https://t.co/bKMtkHseuq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121647718762234333",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 698,
+          "impression_count": 333494,
+          "like_count": 40698,
+          "quote_count": 83,
+          "reply_count": 17,
+          "retweet_count": 3525
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121298708163883470",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "How it feels when you're having a mental crisis but you don't have any substances to abuse https://t.co/bKMtkHseuq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121841922025427278",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 946,
+          "following_count": 1123,
+          "like_count": 6147,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2753
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-24T22:40:16.000Z",
+        "description": "STEM student | She/Her (finally) | Idk Viva Mexico or something \nhttps://t.co/nulcsvr8jL",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/charlotteO_o",
+                "end": 88,
+                "expanded_url": "https://linktr.ee/charlotteO_o",
+                "start": 65,
+                "url": "https://t.co/nulcsvr8jL"
+              }
+            ]
+          }
+        },
+        "id": "1683608032121434112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121838268018802922",
+        "name": "Charlotte 0_o",
+        "pinned_tweet_id": "2114923828354621509",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1683608032121434112/1793828839",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118080901263372288/MSaHBhMW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2335,
+          "following_count": 661,
+          "like_count": 2059,
+          "listed_count": 9,
+          "media_count": 451,
+          "tweet_count": 4711
+        },
+        "url": "",
+        "username": "AlcalinoO_o",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

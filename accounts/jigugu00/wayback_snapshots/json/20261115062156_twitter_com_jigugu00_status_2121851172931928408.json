@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2121851172931928408",
+    "created_at": "2026-11-15T06:21:56.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T07:21:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121851172931928408"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1745939837914673152",
+          "start": 3,
+          "username": "alien_gaming13"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121851172931928408",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1391
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121525892107341863",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @alien_gaming13: fingering my butthole"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2121851172931928408",
+        "created_at": "2026-11-15T06:21:56.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T07:21:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121851172931928408"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1745939837914673152",
+              "start": 3,
+              "username": "alien_gaming13"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121851172931928408",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1391
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121525892107341863",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @alien_gaming13: fingering my butthole"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1745939837914673152",
+        "conversation_id": "2121525892107341863",
+        "created_at": "2026-11-14T08:49:23.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:49:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121525892107341863"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121525892107341863",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": true,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 558,
+          "impression_count": 243592,
+          "like_count": 15030,
+          "quote_count": 33,
+          "reply_count": 68,
+          "retweet_count": 1391
+        },
+        "reply_settings": "everyone",
+        "text": "fingering my butthole"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121851172931928408",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 946,
+          "following_count": 1124,
+          "like_count": 6156,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2755
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-12T22:45:09.000Z",
+        "description": "MDNI\ngreen alien-pilled\npriv: @alien_parts\ndiscord: phooeyjr\nalien ranking: 1000/10",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 30,
+                "username": "alien_parts"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "aliengaming.straw.page",
+                "end": 23,
+                "expanded_url": "https://aliengaming.straw.page",
+                "start": 0,
+                "url": "https://t.co/VZUPgVmLA4"
+              }
+            ]
+          }
+        },
+        "id": "1745939837914673152",
+        "is_identity_verified": false,
+        "location": "he/they 19",
+        "most_recent_tweet_id": "2121821952629440862",
+        "name": "alien gaming",
+        "pinned_tweet_id": "2115332409319370903",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1745939837914673152/1793347729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118320261309296640/vDwzuIcM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 392,
+          "following_count": 200,
+          "like_count": 2782,
+          "listed_count": 1,
+          "media_count": 331,
+          "tweet_count": 4415
+        },
+        "url": "https://t.co/VZUPgVmLA4",
+        "username": "alien_gaming13",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

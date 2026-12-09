@@ -1,0 +1,578 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121605672756457472",
+        "3_2121605684106346496"
+      ],
+      "media_source_tweet_id": [
+        "2121605698400489553",
+        "2121605698400489553"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "Undertale",
+          "id": "1057622481396068352",
+          "name": "Undertale"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Undertale",
+          "id": "1057622481396068352",
+          "name": "Undertale"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      }
+    ],
+    "conversation_id": "2121624963778318589",
+    "created_at": "2026-11-14T15:23:03.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T16:23:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121624963778318589"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 38,
+          "start": 28,
+          "tag": "DELTARUNE"
+        },
+        {
+          "end": 44,
+          "start": 39,
+          "tag": "kris"
+        },
+        {
+          "end": 51,
+          "start": 45,
+          "tag": "susie"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1558987225395826688",
+          "start": 3,
+          "username": "waikazero"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/V0Ed81nU8f",
+          "end": 75,
+          "expanded_url": "https://x.com/waikazero/status/2121605698400489553/photo/1",
+          "media_key": "3_2121605672756457472",
+          "start": 52,
+          "url": "https://t.co/V0Ed81nU8f"
+        },
+        {
+          "display_url": "pic.x.com/V0Ed81nU8f",
+          "end": 75,
+          "expanded_url": "https://x.com/waikazero/status/2121605698400489553/photo/2",
+          "media_key": "3_2121605684106346496",
+          "start": 52,
+          "url": "https://t.co/V0Ed81nU8f"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121624963778318589",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121605672756457472"
+      },
+      {
+        "media_key": "3_2121605684106346496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121605698400489553",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @waikazero: 我只想到处传播这两张图片\n#DELTARUNE #kris #susie https://t.co/V0Ed81nU8f"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1174,
+        "media_key": "3_2121605672756457472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXF1Hl4aMAA_irR.jpg",
+        "width": 1097
+      },
+      {
+        "height": 1640,
+        "media_key": "3_2121605684106346496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXF1IQKbwAAYLjP.jpg",
+        "width": 1644
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121605672756457472",
+            "3_2121605684106346496"
+          ],
+          "media_source_tweet_id": [
+            "2121605698400489553",
+            "2121605698400489553"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2121624963778318589",
+        "created_at": "2026-11-14T15:23:03.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T16:23:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121624963778318589"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 28,
+              "tag": "DELTARUNE"
+            },
+            {
+              "end": 44,
+              "start": 39,
+              "tag": "kris"
+            },
+            {
+              "end": 51,
+              "start": 45,
+              "tag": "susie"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1558987225395826688",
+              "start": 3,
+              "username": "waikazero"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/V0Ed81nU8f",
+              "end": 75,
+              "expanded_url": "https://x.com/waikazero/status/2121605698400489553/photo/1",
+              "media_key": "3_2121605672756457472",
+              "start": 52,
+              "url": "https://t.co/V0Ed81nU8f"
+            },
+            {
+              "display_url": "pic.x.com/V0Ed81nU8f",
+              "end": 75,
+              "expanded_url": "https://x.com/waikazero/status/2121605698400489553/photo/2",
+              "media_key": "3_2121605684106346496",
+              "start": 52,
+              "url": "https://t.co/V0Ed81nU8f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121624963778318589",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121605672756457472"
+          },
+          {
+            "media_key": "3_2121605684106346496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121605698400489553",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @waikazero: 我只想到处传播这两张图片\n#DELTARUNE #kris #susie https://t.co/V0Ed81nU8f"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121605672756457472",
+            "3_2121605684106346496"
+          ]
+        },
+        "author_id": "1558987225395826688",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Undertale",
+              "id": "1057622481396068352",
+              "name": "Undertale"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2121605698400489553",
+        "created_at": "2026-11-14T14:06:30.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T15:06:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121605698400489553"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 13,
+              "tag": "DELTARUNE"
+            },
+            {
+              "end": 29,
+              "start": 24,
+              "tag": "kris"
+            },
+            {
+              "end": 36,
+              "start": 30,
+              "tag": "susie"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/V0Ed81nU8f",
+              "end": 60,
+              "expanded_url": "https://x.com/waikazero/status/2121605698400489553/photo/1",
+              "media_key": "3_2121605672756457472",
+              "start": 37,
+              "url": "https://t.co/V0Ed81nU8f"
+            },
+            {
+              "display_url": "pic.x.com/V0Ed81nU8f",
+              "end": 60,
+              "expanded_url": "https://x.com/waikazero/status/2121605698400489553/photo/2",
+              "media_key": "3_2121605684106346496",
+              "start": 37,
+              "url": "https://t.co/V0Ed81nU8f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121605698400489553",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121605672756457472"
+          },
+          {
+            "media_key": "3_2121605684106346496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 427,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "我只想到处传播这两张图片\n#DELTARUNE #kris #susie https://t.co/V0Ed81nU8f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121624963778318589",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1123,
+          "like_count": 6103,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2729
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-15T01:21:41.000Z",
+        "description": "18↑ 🇨🇳 不常用\nthank you for your support",
+        "id": "1558987225395826688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121622772204122202",
+        "name": "waikazero",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1558987225395826688/1790694045",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1692818768123072512/iW_JGWNA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 267,
+          "following_count": 175,
+          "like_count": 1940,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "waikazero",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

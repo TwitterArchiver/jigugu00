@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2111030322892517803",
+    "created_at": "2026-10-16T10:11:06.000Z",
+    "display_text_range": [
+      8,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T11:11:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111037209025642853"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1989783807122354176",
+          "start": 0,
+          "username": "q8ofin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111037209025642853",
+    "in_reply_to_user_id": "1989783807122354176",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111030322892517803",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@q8ofin 给我美哭了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111030299815460864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUvi33qWQAAhH-r.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2111030322892517803",
+        "created_at": "2026-10-16T10:11:06.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T11:11:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111037209025642853"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1989783807122354176",
+              "start": 0,
+              "username": "q8ofin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111037209025642853",
+        "in_reply_to_user_id": "1989783807122354176",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111030322892517803",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@q8ofin 给我美哭了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111030299815460864"
+          ]
+        },
+        "author_id": "1989783807122354176",
+        "conversation_id": "2111030322892517803",
+        "created_at": "2026-10-16T09:43:44.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T10:43:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111030322892517803"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fzLnYAnt1c",
+              "end": 27,
+              "expanded_url": "https://x.com/q8ofin/status/2111030322892517803/photo/1",
+              "media_key": "3_2111030299815460864",
+              "start": 4,
+              "url": "https://t.co/fzLnYAnt1c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111030322892517803",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111030299815460864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 166,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "叫姐姐 https://t.co/fzLnYAnt1c"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2111037209025642853",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 755,
+          "following_count": 963,
+          "like_count": 5107,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2364
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-15T19:53:33.000Z",
+        "description": "无聊都来找我聊天好不好 私信都会回\n欢迎同好互fo 谢谢大家的喜欢！\n🚪28.8纯绿 开放朋友圈 \n🚪52小窗随时骚扰(≧∇≦)\n碎碎念/18/ 打瓦/舞萌/餐劵/藥/不月抛不聊骚",
+        "id": "1989783807122354176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111036379421606156",
+        "name": "sliik",
+        "pinned_tweet_id": "2092152012771385571",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1989783807122354176/1784878990",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081067376716726272/2CsvpxYb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 71,
+          "like_count": 186,
+          "listed_count": 1,
+          "media_count": 30,
+          "tweet_count": 453
+        },
+        "url": "",
+        "username": "q8ofin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

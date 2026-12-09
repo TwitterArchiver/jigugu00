@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2111460911148081538",
+    "created_at": "2026-10-18T12:35:04.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T13:35:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111798216098451528"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "4017600255",
+          "start": 0,
+          "username": "Anarchyunity"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111798216098451528",
+    "in_reply_to_user_id": "4017600255",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111684912306885087",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Anarchyunity 我当时是微感吧。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2111460911148081538",
+        "created_at": "2026-10-18T12:35:04.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T13:35:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111798216098451528"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "4017600255",
+              "start": 0,
+              "username": "Anarchyunity"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111798216098451528",
+        "in_reply_to_user_id": "4017600255",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111684912306885087",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Anarchyunity 我当时是微感吧。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4017600255",
+        "conversation_id": "2111460911148081538",
+        "created_at": "2026-10-18T05:04:50.000Z",
+        "display_text_range": [
+          10,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T06:04:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111684912306885087"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1883117066812882944",
+              "start": 0,
+              "username": "jigugu00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111684912306885087",
+        "in_reply_to_user_id": "1883117066812882944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 58,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111460911148081538",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jigugu00 甘草片这东西真有感觉吗，，，"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2111798216098451528",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 788,
+          "following_count": 994,
+          "like_count": 5372,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 2436
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-10-22T15:09:05.000Z",
+        "description": "想称呼我就叫我安那其，双性恋🌈，一位普通的罪木厨，超高校级的oder💊，孤独症谱系人，11年，传奇药师攒学费中☠️助理@purity1415742/正在期盼大麻与致幻剂合法化\ndis群组：https://t.co/qo02O9G4mC\n提问箱：https://t.co/tUMEz5telw",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 59,
+                "username": "purity1415742"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/V9hxkR3B",
+                "end": 117,
+                "expanded_url": "https://discord.gg/V9hxkR3B",
+                "start": 94,
+                "url": "https://t.co/qo02O9G4mC"
+              },
+              {
+                "display_url": "ngl.link/anarchy18939",
+                "end": 145,
+                "expanded_url": "https://ngl.link/anarchy18939",
+                "start": 122,
+                "url": "https://t.co/tUMEz5telw"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+yni2P3MRcnw3Y…",
+                "end": 23,
+                "expanded_url": "https://t.me/+yni2P3MRcnw3YWM0",
+                "start": 0,
+                "url": "https://t.co/pSEtU4UuXq"
+              }
+            ]
+          }
+        },
+        "id": "4017600255",
+        "is_identity_verified": false,
+        "location": "只是一个单纯喜欢药物的人",
+        "most_recent_tweet_id": "2111755802159825303",
+        "name": "无政府主义联盟²（无职转生版）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4017600255/1792316903",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111768356462424064/rDjeDbOZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 152,
+          "following_count": 144,
+          "like_count": 56,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 56
+        },
+        "url": "https://t.co/pSEtU4UuXq",
+        "username": "Anarchyunity",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

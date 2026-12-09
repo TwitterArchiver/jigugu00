@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123654056468267008"
+      ],
+      "media_source_tweet_id": [
+        "2123654061799190843"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2124311037944156287",
+    "created_at": "2026-11-22T01:16:33.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T02:16:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124311037944156287"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1775743632513077248",
+          "start": 3,
+          "username": "karakara_l"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AbAoWEWg89",
+          "end": 44,
+          "expanded_url": "https://x.com/karakara_l/status/2123654061799190843/photo/1",
+          "media_key": "3_2123654056468267008",
+          "start": 21,
+          "url": "https://t.co/AbAoWEWg89"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124311037944156287",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2123654056468267008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2974
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123654061799190843",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @karakara_l: 犬化ーズ https://t.co/AbAoWEWg89"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2500,
+        "media_key": "3_2123654056468267008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXi8HN2bwAAndYg.jpg",
+        "width": 2500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123654056468267008"
+          ],
+          "media_source_tweet_id": [
+            "2123654061799190843"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2124311037944156287",
+        "created_at": "2026-11-22T01:16:33.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T02:16:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124311037944156287"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1775743632513077248",
+              "start": 3,
+              "username": "karakara_l"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AbAoWEWg89",
+              "end": 44,
+              "expanded_url": "https://x.com/karakara_l/status/2123654061799190843/photo/1",
+              "media_key": "3_2123654056468267008",
+              "start": 21,
+              "url": "https://t.co/AbAoWEWg89"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124311037944156287",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123654056468267008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2974
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123654061799190843",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @karakara_l: 犬化ーズ https://t.co/AbAoWEWg89"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123654056468267008"
+          ]
+        },
+        "author_id": "1775743632513077248",
+        "conversation_id": "2123654061799190843",
+        "created_at": "2026-11-20T05:45:58.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T06:45:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123654061799190843"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AbAoWEWg89",
+              "end": 28,
+              "expanded_url": "https://x.com/karakara_l/status/2123654061799190843/photo/1",
+              "media_key": "3_2123654056468267008",
+              "start": 5,
+              "url": "https://t.co/AbAoWEWg89"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123654061799190843",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2123654056468267008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2188,
+          "impression_count": 131352,
+          "like_count": 22269,
+          "quote_count": 21,
+          "reply_count": 33,
+          "retweet_count": 2974
+        },
+        "reply_settings": "everyone",
+        "text": "犬化ーズ https://t.co/AbAoWEWg89"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2124311037944156287",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 945,
+          "following_count": 1128,
+          "like_count": 6322,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 2840
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-04T04:35:27.000Z",
+        "description": "20↑ 雑多オタクアカウント 左右固定 🚫無断転載・使用禁止🚫 https://t.co/DQ2pPvQZaG",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "wavebox.me/wave/dslps2oca…",
+                "end": 55,
+                "expanded_url": "https://wavebox.me/wave/dslps2ocaq805g1i/",
+                "start": 32,
+                "url": "https://t.co/DQ2pPvQZaG"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "profcard.info/u/YbXSihu9ghW1…",
+                "end": 23,
+                "expanded_url": "https://profcard.info/u/YbXSihu9ghW1yTMP89tZbOsQfGI3",
+                "start": 0,
+                "url": "https://t.co/r0PJYj5dLk"
+              }
+            ]
+          }
+        },
+        "id": "1775743632513077248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123732843172110439",
+        "name": "殻々",
+        "pinned_tweet_id": "2057690238500339854",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1775743632513077248/1743227901",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103107357857480704/CHUiQKxr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2599,
+          "following_count": 13,
+          "like_count": 1267,
+          "listed_count": 5,
+          "media_count": 266,
+          "tweet_count": 862
+        },
+        "url": "https://t.co/r0PJYj5dLk",
+        "username": "karakara_l",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

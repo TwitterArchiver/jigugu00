@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Family and parenting",
+          "id": "847547282010497024",
+          "name": "Parenting"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1278066760814456832",
+          "name": "Family"
+        }
+      }
+    ],
+    "conversation_id": "2118685416215949643",
+    "created_at": "2026-11-06T12:42:21.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T13:42:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118685416215949643"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "189143047",
+          "start": 3,
+          "username": "The_RainmakerC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118685416215949643",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3222
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118486036686754260",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @The_RainmakerC: ¿Y si mejor hacen una ley que obligue a los hombres a escuchar todos los días el corazón de sus hijos ya nacidos de los…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Family and parenting",
+              "id": "847547282010497024",
+              "name": "Parenting"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278066760814456832",
+              "name": "Family"
+            }
+          }
+        ],
+        "conversation_id": "2118685416215949643",
+        "created_at": "2026-11-06T12:42:21.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T13:42:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118685416215949643"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "189143047",
+              "start": 3,
+              "username": "The_RainmakerC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118685416215949643",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3222
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118486036686754260",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @The_RainmakerC: ¿Y si mejor hacen una ley que obligue a los hombres a escuchar todos los días el corazón de sus hijos ya nacidos de los…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "189143047",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Family and parenting",
+              "id": "847547282010497024",
+              "name": "Parenting"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278066760814456832",
+              "name": "Family"
+            }
+          }
+        ],
+        "conversation_id": "2118486036686754260",
+        "created_at": "2026-11-05T23:30:05.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T00:30:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118486036686754260"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/MarchaXLaVidaA…",
+              "end": 166,
+              "expanded_url": "https://twitter.com/MarchaXLaVidaAr/status/2118177416220643501",
+              "start": 143,
+              "url": "https://t.co/Zw2NrA1tbQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118486036686754260",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 154,
+          "impression_count": 160006,
+          "like_count": 22317,
+          "quote_count": 27,
+          "reply_count": 48,
+          "retweet_count": 3222
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118177416220643501",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "¿Y si mejor hacen una ley que obligue a los hombres a escuchar todos los días el corazón de sus hijos ya nacidos de los que no se hacen cargo? https://t.co/Zw2NrA1tbQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2118685416215949643",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 938,
+          "following_count": 1113,
+          "like_count": 5880,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 2636
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-09-10T14:02:50.000Z",
+        "description": "Esto no es un foro.\nNo debato con nazis.",
+        "id": "189143047",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118664606516154624",
+        "name": "🦄 The Rainmaker 💚",
+        "pinned_tweet_id": "2018114731496657191",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/189143047/1391447074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1884764743216336896/3DzUHXrM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1888,
+          "following_count": 1152,
+          "like_count": 144599,
+          "listed_count": 9,
+          "media_count": 2787,
+          "tweet_count": 68328
+        },
+        "url": "",
+        "username": "The_RainmakerC",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

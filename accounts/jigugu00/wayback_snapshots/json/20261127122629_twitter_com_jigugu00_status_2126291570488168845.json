@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126291570488168845",
+    "created_at": "2026-11-27T12:26:29.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T13:26:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126291570488168845"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1819294674794041344",
+          "start": 3,
+          "username": "shuxiasuxia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126291570488168845",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 74
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125881534616064371",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shuxiasuxia: 我发现饮料和酒比例在1  ：0的时候最好喝"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126291570488168845",
+        "created_at": "2026-11-27T12:26:29.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:26:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126291570488168845"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1819294674794041344",
+              "start": 3,
+              "username": "shuxiasuxia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126291570488168845",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 74
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125881534616064371",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shuxiasuxia: 我发现饮料和酒比例在1  ：0的时候最好喝"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1819294674794041344",
+        "conversation_id": "2125881534616064371",
+        "created_at": "2026-11-26T09:17:09.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T10:17:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125881534616064371"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125881534616064371",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 70569,
+          "like_count": 2405,
+          "quote_count": 12,
+          "reply_count": 99,
+          "retweet_count": 74
+        },
+        "reply_settings": "everyone",
+        "text": "我发现饮料和酒比例在1  ：0的时候最好喝"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126291570488168845",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 944,
+          "following_count": 1126,
+          "like_count": 6384,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 2872
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-02T08:50:46.000Z",
+        "description": "抽象\n徒步\n摄影\n旅行",
+        "id": "1819294674794041344",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126289570958618635",
+        "name": "樹下",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1819294674794041344/1791373162",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1821376900805373952/3R_tSyEp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7067,
+          "following_count": 6784,
+          "like_count": 20876,
+          "listed_count": 1,
+          "media_count": 302,
+          "tweet_count": 22899
+        },
+        "url": "",
+        "username": "shuxiasuxia",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

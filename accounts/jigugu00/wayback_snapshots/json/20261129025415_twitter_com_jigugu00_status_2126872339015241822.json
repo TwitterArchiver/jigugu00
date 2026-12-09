@@ -1,0 +1,457 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126872339015241822",
+    "created_at": "2026-11-29T02:54:15.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T03:54:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126872339015241822"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2082842023049216000",
+          "start": 3,
+          "username": "2_haru_ovo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/4d",
+          "end": 139,
+          "start": 124,
+          "url": "https://t.co/4d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126872339015241822",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 14
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125861002181071060",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @2_haru_ovo: 泥萌好请来和我互fo\n我是未成椿 我喜欢画画打舞萌摄影\n我全家都喜欢这个葱毛女 葱梦女滚\n目前已戒🔪🩸 不o 我喜欢和餐券妹玩\n顺直 健全b 萌萌 品客来了就拉黑\n全性别友好 双相不定时发作 其他没了来和我互fo吧 https://t.co/4d…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2125860904734752768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCTOsSbAAA3XEv.jpg",
+        "width": 3068
+      },
+      {
+        "height": 1273,
+        "media_key": "3_2125860917783212032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCTPc5asAAGJGf.jpg",
+        "width": 1076
+      },
+      {
+        "height": 1620,
+        "media_key": "3_2125860926138281984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCTP8Ba8AA40_O.jpg",
+        "width": 2160
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2125860936078831616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCTQhDbsAAehKy.jpg",
+        "width": 1080
+      },
+      {
+        "duration_ms": 19433,
+        "height": 720,
+        "media_key": "13_2125860960569380864",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125860960569380864/img/lynhGJEpbI42-7Jh.jpg",
+        "public_metrics": {
+          "view_count": 74
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125860960569380864/vid/avc1/320x320/eDNZWca-XwtjnX6m.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125860960569380864/vid/avc1/540x540/vhf_kT_ecSuRUIOS.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125860960569380864/vid/avc1/720x720/JyQlJA5CYrwr18rf.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125860960569380864/pl/5DrHmd3NC4lDDkJu.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2125860981788262400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCTTLVaQAALQYV.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2125860990839652353",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCTTtDbgAE1YWH.jpg",
+        "width": 1500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126872339015241822",
+        "created_at": "2026-11-29T02:54:15.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T03:54:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126872339015241822"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2082842023049216000",
+              "start": 3,
+              "username": "2_haru_ovo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/4d",
+              "end": 139,
+              "start": 124,
+              "url": "https://t.co/4d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126872339015241822",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125861002181071060",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @2_haru_ovo: 泥萌好请来和我互fo\n我是未成椿 我喜欢画画打舞萌摄影\n我全家都喜欢这个葱毛女 葱梦女滚\n目前已戒🔪🩸 不o 我喜欢和餐券妹玩\n顺直 健全b 萌萌 品客来了就拉黑\n全性别友好 双相不定时发作 其他没了来和我互fo吧 https://t.co/4d…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125860904734752768",
+            "3_2125860917783212032",
+            "3_2125860926138281984",
+            "3_2125860936078831616",
+            "13_2125860960569380864",
+            "3_2125860981788262400",
+            "3_2125860990839652353"
+          ]
+        },
+        "author_id": "2082842023049216000",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125861002181071060",
+        "created_at": "2026-11-26T07:55:34.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T08:55:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125861002181071060"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4de6njPWKC",
+              "end": 131,
+              "expanded_url": "https://x.com/haruisharu_02/status/2125861002181071060/video/1",
+              "media_key": "3_2125860904734752768",
+              "start": 108,
+              "url": "https://t.co/4de6njPWKC"
+            },
+            {
+              "display_url": "pic.x.com/4de6njPWKC",
+              "end": 131,
+              "expanded_url": "https://x.com/haruisharu_02/status/2125861002181071060/photo/2",
+              "media_key": "3_2125860917783212032",
+              "start": 108,
+              "url": "https://t.co/4de6njPWKC"
+            },
+            {
+              "display_url": "pic.x.com/4de6njPWKC",
+              "end": 131,
+              "expanded_url": "https://x.com/haruisharu_02/status/2125861002181071060/photo/3",
+              "media_key": "3_2125860926138281984",
+              "start": 108,
+              "url": "https://t.co/4de6njPWKC"
+            },
+            {
+              "display_url": "pic.x.com/4de6njPWKC",
+              "end": 131,
+              "expanded_url": "https://x.com/haruisharu_02/status/2125861002181071060/photo/4",
+              "media_key": "3_2125860936078831616",
+              "start": 108,
+              "url": "https://t.co/4de6njPWKC"
+            },
+            {
+              "display_url": "pic.x.com/4de6njPWKC",
+              "end": 131,
+              "expanded_url": "https://x.com/haruisharu_02/status/2125861002181071060/video/5",
+              "media_key": "13_2125860960569380864",
+              "start": 108,
+              "url": "https://t.co/4de6njPWKC"
+            },
+            {
+              "display_url": "pic.x.com/4de6njPWKC",
+              "end": 131,
+              "expanded_url": "https://x.com/haruisharu_02/status/2125861002181071060/photo/6",
+              "media_key": "3_2125860981788262400",
+              "start": 108,
+              "url": "https://t.co/4de6njPWKC"
+            },
+            {
+              "display_url": "pic.x.com/4de6njPWKC",
+              "end": 131,
+              "expanded_url": "https://x.com/haruisharu_02/status/2125861002181071060/photo/7",
+              "media_key": "3_2125860990839652353",
+              "start": 108,
+              "url": "https://t.co/4de6njPWKC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125861002181071060",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125860904734752768"
+          },
+          {
+            "media_key": "3_2125860917783212032"
+          },
+          {
+            "media_key": "3_2125860926138281984"
+          },
+          {
+            "media_key": "3_2125860936078831616"
+          },
+          {
+            "media_key": "13_2125860960569380864"
+          },
+          {
+            "media_key": "3_2125860981788262400"
+          },
+          {
+            "media_key": "3_2125860990839652353"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2546,
+          "like_count": 53,
+          "quote_count": 1,
+          "reply_count": 12,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "泥萌好请来和我互fo\n我是未成椿 我喜欢画画打舞萌摄影\n我全家都喜欢这个葱毛女 葱梦女滚\n目前已戒🔪🩸 不o 我喜欢和餐券妹玩\n顺直 健全b 萌萌 品客来了就拉黑\n全性别友好 双相不定时发作 其他没了来和我互fo吧 https://t.co/4de6njPWKC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126872339015241822",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1152,
+          "like_count": 6557,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 2938
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T14:54:13.000Z",
+        "description": "我是未成椿 互fo查属性\n互转/占卜咨询/请dm 其他不回 只收赞赏码和口令\nメンへラ｜全性别友好｜🔪🩸\n 备用@3_haru_ovo 闺蜜@tuantuan_oxo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 56,
+                "username": "3_haru_ovo"
+              },
+              {
+                "end": 83,
+                "start": 70,
+                "username": "tuantuan_oxo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/haruru66875",
+                "end": 23,
+                "expanded_url": "https://ngl.link/haruru66875",
+                "start": 0,
+                "url": "https://t.co/bqC9cQ2lgD"
+              }
+            ]
+          }
+        },
+        "id": "2082842023049216000",
+        "is_identity_verified": false,
+        "location": "长期接塔罗 20一问200包月",
+        "most_recent_tweet_id": "2126853354395766947",
+        "name": "はる",
+        "pinned_tweet_id": "2126365102014353784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082842023049216000/1793080659",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126366227853656064/6AsvTP5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 440,
+          "following_count": 142,
+          "like_count": 1035,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 1322
+        },
+        "url": "https://t.co/bqC9cQ2lgD",
+        "username": "2_haru_ovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

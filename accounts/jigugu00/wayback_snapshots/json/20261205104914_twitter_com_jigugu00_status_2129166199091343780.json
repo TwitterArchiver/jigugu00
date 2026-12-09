@@ -1,0 +1,485 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2129052461176434690"
+      ],
+      "media_source_tweet_id": [
+        "2129052487160123403"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Pizza",
+          "id": "825048935626469376",
+          "name": "Pizza"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10029382357",
+          "name": "YouTube"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10029382357",
+          "name": "YouTube"
+        }
+      }
+    ],
+    "conversation_id": "2129166199091343780",
+    "created_at": "2026-12-05T10:49:14.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T11:49:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129166199091343780"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1275215850447015936",
+          "start": 3,
+          "username": "muzystar15"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1OeicJsxQN",
+          "end": 123,
+          "expanded_url": "https://x.com/muzystar15/status/2129052487160123403/photo/1",
+          "media_key": "16_2129052461176434690",
+          "start": 100,
+          "url": "https://t.co/1OeicJsxQN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129166199091343780",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "16_2129052461176434690"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 815
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129052487160123403",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @muzystar15: Que publicación más desagradable, el tipo que subió esto segu.....\n\n¿YOUTUBE JAPÓN? https://t.co/1OeicJsxQN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 206,
+        "media_key": "16_2129052461176434690",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYvp7uiXsAIrq_B.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYvp7uiXsAIrq_B.mp4"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2129052461176434690"
+          ],
+          "media_source_tweet_id": [
+            "2129052487160123403"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pizza",
+              "id": "825048935626469376",
+              "name": "Pizza"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          }
+        ],
+        "conversation_id": "2129166199091343780",
+        "created_at": "2026-12-05T10:49:14.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T11:49:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129166199091343780"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1275215850447015936",
+              "start": 3,
+              "username": "muzystar15"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1OeicJsxQN",
+              "end": 123,
+              "expanded_url": "https://x.com/muzystar15/status/2129052487160123403/photo/1",
+              "media_key": "16_2129052461176434690",
+              "start": 100,
+              "url": "https://t.co/1OeicJsxQN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129166199091343780",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2129052461176434690"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 815
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129052487160123403",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @muzystar15: Que publicación más desagradable, el tipo que subió esto segu.....\n\n¿YOUTUBE JAPÓN? https://t.co/1OeicJsxQN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2129052461176434690"
+          ]
+        },
+        "author_id": "1275215850447015936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pizza",
+              "id": "825048935626469376",
+              "name": "Pizza"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          }
+        ],
+        "conversation_id": "2129052487160123403",
+        "created_at": "2026-12-05T03:17:23.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T04:17:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129052487160123403"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1OeicJsxQN",
+              "end": 107,
+              "expanded_url": "https://x.com/muzystar15/status/2129052487160123403/photo/1",
+              "media_key": "16_2129052461176434690",
+              "start": 84,
+              "url": "https://t.co/1OeicJsxQN"
+            },
+            {
+              "display_url": "x.com/YTMGS/status/1…",
+              "end": 131,
+              "expanded_url": "https://twitter.com/YTMGS/status/1741081703429398964",
+              "start": 108,
+              "url": "https://t.co/gJARLzG2aD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129052487160123403",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2129052461176434690"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2191,
+          "impression_count": 352638,
+          "like_count": 14847,
+          "quote_count": 5,
+          "reply_count": 55,
+          "retweet_count": 815
+        },
+        "referenced_tweets": [
+          {
+            "id": "1741081703429398964",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Que publicación más desagradable, el tipo que subió esto segu.....\n\n¿YOUTUBE JAPÓN? https://t.co/1OeicJsxQN https://t.co/gJARLzG2aD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2129166199091343780",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 957,
+          "following_count": 1163,
+          "like_count": 6787,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 3026
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-22T23:55:35.000Z",
+        "description": "la marea esta alta",
+        "id": "1275215850447015936",
+        "is_identity_verified": false,
+        "location": "Huaraz, Peru🇵🇪",
+        "most_recent_tweet_id": "2129097096644988995",
+        "name": "Satsuki Andina🇵🇪",
+        "pinned_tweet_id": "2119480464096530648",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1275215850447015936/1710464711",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112887713342853120/ZsCii5Nr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3118,
+          "following_count": 967,
+          "like_count": 79997,
+          "listed_count": 18,
+          "media_count": 790,
+          "tweet_count": 14607
+        },
+        "url": "",
+        "username": "muzystar15",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

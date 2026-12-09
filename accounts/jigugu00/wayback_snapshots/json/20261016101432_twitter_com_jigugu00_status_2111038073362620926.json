@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2111038073362620926",
+    "created_at": "2026-10-16T10:14:32.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T11:14:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111038073362620926"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/SHIIII_1201/st…",
+          "end": 50,
+          "expanded_url": "https://twitter.com/SHIIII_1201/status/2110761361261433123",
+          "start": 27,
+          "url": "https://t.co/NXV0zDiwVF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111038073362620926",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110761361261433123",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这咋比。标准都不一样。我不信有人每次性高潮都一样爽。 https://t.co/NXV0zDiwVF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 389,
+        "media_key": "3_2110761354995060736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUruROIaUAAeARG.jpg",
+        "width": 810
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2111038073362620926",
+        "created_at": "2026-10-16T10:14:32.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T11:14:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111038073362620926"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/SHIIII_1201/st…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/SHIIII_1201/status/2110761361261433123",
+              "start": 27,
+              "url": "https://t.co/NXV0zDiwVF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111038073362620926",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110761361261433123",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这咋比。标准都不一样。我不信有人每次性高潮都一样爽。 https://t.co/NXV0zDiwVF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110761354995060736"
+          ]
+        },
+        "author_id": "1910709382603825154",
+        "conversation_id": "2110761361261433123",
+        "created_at": "2026-10-15T15:54:59.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T16:54:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110761361261433123"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KZiw1je2NG",
+              "end": 48,
+              "expanded_url": "https://x.com/SHIIII_1201/status/2110761361261433123/photo/1",
+              "media_key": "3_2110761354995060736",
+              "start": 25,
+              "url": "https://t.co/KZiw1je2NG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110761361261433123",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110761354995060736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1985,
+          "like_count": 31,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "为什么总要有人问出来这么傻逼的问题\nod爽不爽🤣 https://t.co/KZiw1je2NG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2111038073362620926",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 755,
+          "following_count": 963,
+          "like_count": 5108,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2365
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T15:00:11.000Z",
+        "description": "叫我诗就好:D\n粉红滚一边\n顺女｜不键政｜OD｜上学中｜🏳️‍🌈🏳️‍⚧️友好｜互fo\n ಎ ⊹——˚⊹———— ᮫﹆",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/SHIi_i1",
+                "end": 23,
+                "expanded_url": "https://t.me/SHIi_i1",
+                "start": 0,
+                "url": "https://t.co/NR0vPNrpdV"
+              }
+            ]
+          }
+        },
+        "id": "1910709382603825154",
+        "is_identity_verified": false,
+        "location": "💕",
+        "most_recent_tweet_id": "2111019168573296812",
+        "name": "诗烬如霜",
+        "pinned_tweet_id": "2083086837334360287",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910709382603825154/1786761338",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048641020255252480/xAcGG8tJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 597,
+          "following_count": 654,
+          "like_count": 16693,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 919
+        },
+        "url": "https://t.co/NR0vPNrpdV",
+        "username": "SHIIII_1201",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

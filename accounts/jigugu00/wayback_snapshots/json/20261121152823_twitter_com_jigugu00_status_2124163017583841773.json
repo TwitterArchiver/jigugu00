@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2124094244373819522",
+    "created_at": "2026-11-21T15:28:23.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T16:28:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124163017583841773"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1420182321907609600",
+          "start": 0,
+          "username": "3aniiin_ovo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124163017583841773",
+    "in_reply_to_user_id": "1420182321907609600",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124094244373819522",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@3aniiin_ovo 怼脸拍…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 810,
+        "media_key": "3_2124094236836667392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpMdFgaoAAUX_Y.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2124094244373819522",
+        "created_at": "2026-11-21T15:28:23.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:28:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124163017583841773"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1420182321907609600",
+              "start": 0,
+              "username": "3aniiin_ovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124163017583841773",
+        "in_reply_to_user_id": "1420182321907609600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124094244373819522",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@3aniiin_ovo 怼脸拍…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124094236836667392"
+          ]
+        },
+        "author_id": "1420182321907609600",
+        "conversation_id": "2124094244373819522",
+        "created_at": "2026-11-21T10:55:06.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:55:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124094244373819522"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MCxVDXt0rn",
+              "end": 38,
+              "expanded_url": "https://x.com/3aniiin_ovo/status/2124094244373819522/photo/1",
+              "media_key": "3_2124094236836667392",
+              "start": 15,
+              "url": "https://t.co/MCxVDXt0rn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124094244373819522",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124094236836667392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 212,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "银角大王真的很喜欢怼我的镜头 https://t.co/MCxVDXt0rn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2124163017583841773",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 945,
+          "following_count": 1128,
+          "like_count": 6314,
+          "listed_count": 0,
+          "media_count": 89,
+          "tweet_count": 2834
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-28T00:40:42.000Z",
+        "description": "🇨🇳/2003’（23）日本語勉強\nJK制服、ネズミ愛好家🍀（🔟🐭大家族，8女2男\nworld peace\n主页尤其喜欢发老鼠和我的日常碎碎念",
+        "id": "1420182321907609600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124137927156629583",
+        "name": "チョウ",
+        "pinned_tweet_id": "2124061730812895536",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1420182321907609600/1794922734",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124062148636954624/62V4dUHH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 159,
+          "following_count": 74,
+          "like_count": 9128,
+          "listed_count": 3,
+          "media_count": 546,
+          "tweet_count": 4076
+        },
+        "url": "",
+        "username": "3aniiin_ovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

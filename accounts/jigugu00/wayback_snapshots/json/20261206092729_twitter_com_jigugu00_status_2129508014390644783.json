@@ -1,0 +1,410 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2125630965007724545"
+      ],
+      "media_source_tweet_id": [
+        "2125630978727231833"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2129508014390644783",
+    "created_at": "2026-12-06T09:27:29.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T10:27:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129508014390644783"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1345202892253372421",
+          "start": 3,
+          "username": "sylusverso"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/94RdRq8aWf",
+          "end": 132,
+          "expanded_url": "https://x.com/bourglor/status/2125630978727231833/video/1",
+          "media_key": "13_2125630965007724545",
+          "start": 109,
+          "url": "https://t.co/94RdRq8aWf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129508014390644783",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2125630965007724545"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7918
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129358942786429168",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sylusverso: aí você coloca um absorvente que vai do umbigo até o rego só pra menstruação vazar pelo lado https://t.co/94RdRq8aWf"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10031,
+        "height": 706,
+        "media_key": "13_2125630965007724545",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125630965007724545/img/F0BU_vUBhMDf3lft.jpg",
+        "public_metrics": {
+          "view_count": 3268938
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125630965007724545/vid/avc1/274x270/yKDYrNziUKjXl578.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125630965007724545/vid/avc1/366x360/3mIH1b7yUbAjKXBF.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125630965007724545/vid/avc1/720x706/2SLJLxpeQayL4Rd1.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125630965007724545/pl/y9XatVY6kJ2XPjkP.m3u8?v=484"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125630965007724545"
+          ],
+          "media_source_tweet_id": [
+            "2125630978727231833"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2129508014390644783",
+        "created_at": "2026-12-06T09:27:29.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T10:27:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129508014390644783"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1345202892253372421",
+              "start": 3,
+              "username": "sylusverso"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/94RdRq8aWf",
+              "end": 132,
+              "expanded_url": "https://x.com/bourglor/status/2125630978727231833/video/1",
+              "media_key": "13_2125630965007724545",
+              "start": 109,
+              "url": "https://t.co/94RdRq8aWf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129508014390644783",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2125630965007724545"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7918
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129358942786429168",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sylusverso: aí você coloca um absorvente que vai do umbigo até o rego só pra menstruação vazar pelo lado https://t.co/94RdRq8aWf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125630965007724545"
+          ],
+          "media_source_tweet_id": [
+            "2125630978727231833"
+          ]
+        },
+        "author_id": "1345202892253372421",
+        "conversation_id": "2129358942786429168",
+        "created_at": "2026-12-05T23:35:08.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T00:35:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129358942786429168"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/94RdRq8aWf",
+              "end": 116,
+              "expanded_url": "https://x.com/bourglor/status/2125630978727231833/video/1",
+              "media_key": "13_2125630965007724545",
+              "start": 93,
+              "url": "https://t.co/94RdRq8aWf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129358942786429168",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2125630965007724545"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 540,
+          "impression_count": 224189,
+          "like_count": 42449,
+          "quote_count": 98,
+          "reply_count": 79,
+          "retweet_count": 7918
+        },
+        "reply_settings": "everyone",
+        "text": "aí você coloca um absorvente que vai do umbigo até o rego só pra menstruação vazar pelo lado https://t.co/94RdRq8aWf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125630965007724545"
+          ]
+        },
+        "author_id": "2015768122595184640",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2125630978727231833",
+        "created_at": "2026-11-25T16:41:32.000Z",
+        "display_text_range": [
+          0,
+          209
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T17:41:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125630978727231833"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rhxJHjZvNU",
+              "end": 233,
+              "expanded_url": "https://x.com/bourglor/status/2125630978727231833/video/1",
+              "media_key": "13_2125630965007724545",
+              "start": 210,
+              "url": "https://t.co/rhxJHjZvNU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125630978727231833",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2125630965007724545"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7155,
+          "impression_count": 6117901,
+          "like_count": 20978,
+          "quote_count": 146,
+          "reply_count": 37,
+          "retweet_count": 2232
+        },
+        "reply_settings": "everyone",
+        "text": "Woman with black and white filter starving, hollowed cheeks / we will feed you when, food starve ed fandom artist singer character slander end endings stantwt stan twitter impossible task / reaction video meme https://t.co/rhxJHjZvNU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2129508014390644783",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 964,
+          "following_count": 1171,
+          "like_count": 6868,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 3050
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-02T02:59:11.000Z",
+        "description": "esposa brasileira OFICIAL de sylus qin",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ela-dela.ᅠ",
+                "end": 23,
+                "expanded_url": "http://ela-dela.xn--psd",
+                "start": 0,
+                "url": "https://t.co/m4lo1WGYH7"
+              }
+            ]
+          }
+        },
+        "id": "1345202892253372421",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129434982011789531",
+        "name": "lena",
+        "pinned_tweet_id": "1954320454518264269",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1345202892253372421/1796525184",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129395069283131392/2v7UstyQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3598,
+          "following_count": 3285,
+          "like_count": 171780,
+          "listed_count": 23,
+          "media_count": 1772,
+          "tweet_count": 16619
+        },
+        "url": "https://t.co/m4lo1WGYH7",
+        "username": "sylusverso",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110928235316064256"
+      ],
+      "media_source_tweet_id": [
+        "2110928283449844186"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2111067062273790144",
+    "created_at": "2026-10-16T12:09:44.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T13:09:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111067062273790144"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1929719706510147584",
+          "start": 3,
+          "username": "YURUKINTV"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wkSo2bowL5",
+          "end": 74,
+          "expanded_url": "https://x.com/YURUKINTV/status/2110928283449844186/video/1",
+          "media_key": "13_2110928235316064256",
+          "start": 51,
+          "url": "https://t.co/wkSo2bowL5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111067062273790144",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2110928235316064256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2564
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110928283449844186",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YURUKINTV: めっちゃ惜しいところまで行ったのに、本州と九州がセックスし始めて詰んだ https://t.co/wkSo2bowL5"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 22248,
+        "height": 1280,
+        "media_key": "13_2110928235316064256",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110928235316064256/img/pm-f7znF_3bBj95a.jpg",
+        "public_metrics": {
+          "view_count": 575378
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110928235316064256/vid/avc1/320x696/GxPmViF9vESX5Beh.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110928235316064256/vid/avc1/480x1044/IZSrGKbjTnN7vcbQ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110928235316064256/vid/avc1/588x1280/tqnn-rPapK9FXiS_.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110928235316064256/pl/gDC6YA5jlocJIQns.m3u8?v=cfc"
+          }
+        ],
+        "width": 588
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110928235316064256"
+          ],
+          "media_source_tweet_id": [
+            "2110928283449844186"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2111067062273790144",
+        "created_at": "2026-10-16T12:09:44.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T13:09:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111067062273790144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1929719706510147584",
+              "start": 3,
+              "username": "YURUKINTV"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wkSo2bowL5",
+              "end": 74,
+              "expanded_url": "https://x.com/YURUKINTV/status/2110928283449844186/video/1",
+              "media_key": "13_2110928235316064256",
+              "start": 51,
+              "url": "https://t.co/wkSo2bowL5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111067062273790144",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2110928235316064256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2564
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110928283449844186",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YURUKINTV: めっちゃ惜しいところまで行ったのに、本州と九州がセックスし始めて詰んだ https://t.co/wkSo2bowL5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110928235316064256"
+          ]
+        },
+        "author_id": "1929719706510147584",
+        "conversation_id": "2110928283449844186",
+        "created_at": "2026-10-16T02:58:16.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T03:58:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110928283449844186"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wkSo2bowL5",
+              "end": 59,
+              "expanded_url": "https://x.com/YURUKINTV/status/2110928283449844186/video/1",
+              "media_key": "13_2110928235316064256",
+              "start": 36,
+              "url": "https://t.co/wkSo2bowL5"
+            },
+            {
+              "display_url": "x.com/masato_24kw/st…",
+              "end": 83,
+              "expanded_url": "https://twitter.com/masato_24kw/status/2110295123804426283",
+              "start": 60,
+              "url": "https://t.co/zWD2wmjeAi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110928283449844186",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2110928235316064256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2869,
+          "impression_count": 1549764,
+          "like_count": 30989,
+          "quote_count": 312,
+          "reply_count": 33,
+          "retweet_count": 2564
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110295123804426283",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "めっちゃ惜しいところまで行ったのに、本州と九州がセックスし始めて詰んだ https://t.co/wkSo2bowL5 https://t.co/zWD2wmjeAi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2111067062273790144",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 757,
+          "following_count": 965,
+          "like_count": 5127,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2370
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T02:00:27.000Z",
+        "description": "新人VTuberの @_yurumu_ がツイ廃ムーブするところ‼️\nおおむね公衆便所のラクガキ。\n\n本垢のフォロワーさん全員フォロバしてます︎👍🏻 ̖́-",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 10,
+                "username": "_yurumu_"
+              }
+            ]
+          }
+        },
+        "id": "1929719706510147584",
+        "is_identity_verified": false,
+        "location": "全員フォロバ🫶🏻ほしいも☞（休止中）",
+        "most_recent_tweet_id": "2111020283536802258",
+        "name": "ゆるキンTV",
+        "pinned_tweet_id": "1957216879690563858",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929719706510147584/1751601856",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028746576471228416/SxCMrIdg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 299,
+          "following_count": 228,
+          "like_count": 1880,
+          "listed_count": 1,
+          "media_count": 538,
+          "tweet_count": 2837
+        },
+        "url": "",
+        "username": "YURUKINTV",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

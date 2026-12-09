@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2129659869104124384",
+    "created_at": "2026-12-06T19:30:54.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T20:30:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129659869104124384"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "142663957",
+          "start": 3,
+          "username": "XTZrich666"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129659869104124384",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 137
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129546413025419459",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @XTZrich666: 短短几年，他狂睡超过两千五百名男伴。\n\n浑身长满紫色溃烂肿瘤，他也绝不戴套。\n\n他专门挑黑暗澡堂关灯乱交。\n\n事后，他甚至冷笑着告诉床伴：“我有绝症，现在你也染上了！”\n\n这个被称为人类史上最恐怖的“艾滋病0号病人”，究竟干了多少丧心病狂的勾当？…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 384,
+        "media_key": "3_2129536406032887809",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2iFBnaMAEIxpl.png",
+        "width": 250
+      },
+      {
+        "height": 539,
+        "media_key": "3_2129537152447107072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2iweObUAAUMCB.png",
+        "width": 352
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2129659869104124384",
+        "created_at": "2026-12-06T19:30:54.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T20:30:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129659869104124384"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "142663957",
+              "start": 3,
+              "username": "XTZrich666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129659869104124384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 137
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129546413025419459",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @XTZrich666: 短短几年，他狂睡超过两千五百名男伴。\n\n浑身长满紫色溃烂肿瘤，他也绝不戴套。\n\n他专门挑黑暗澡堂关灯乱交。\n\n事后，他甚至冷笑着告诉床伴：“我有绝症，现在你也染上了！”\n\n这个被称为人类史上最恐怖的“艾滋病0号病人”，究竟干了多少丧心病狂的勾当？…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129536406032887809",
+            "3_2129537152447107072"
+          ]
+        },
+        "author_id": "142663957",
+        "conversation_id": "2129546413025419459",
+        "created_at": "2026-12-06T12:00:04.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T13:00:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129546413025419459"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CjHxU7P3xc",
+              "end": 147,
+              "expanded_url": "https://x.com/XTZrich666/status/2129546413025419459/photo/1",
+              "media_key": "3_2129536406032887809",
+              "start": 124,
+              "url": "https://t.co/CjHxU7P3xc"
+            },
+            {
+              "display_url": "pic.x.com/CjHxU7P3xc",
+              "end": 147,
+              "expanded_url": "https://x.com/XTZrich666/status/2129546413025419459/photo/2",
+              "media_key": "3_2129537152447107072",
+              "start": 124,
+              "url": "https://t.co/CjHxU7P3xc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129546413025419459",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129536406032887809"
+          },
+          {
+            "media_key": "3_2129537152447107072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "短短几年，他狂睡超过两千五百名男伴。\n\n浑身长满紫色溃烂肿瘤，他也绝不戴套。\n\n他专门挑黑暗澡堂关灯乱交。\n\n事后，他甚至冷笑着告诉床伴：“我有绝症，现在你也染上了！”\n\n这个被称为人类史上最恐怖的“艾滋病0号病人”，究竟干了多少丧心病狂的勾当？\n\n上世纪八十年代初，一场被称为“世纪绝症”的神秘瘟疫席卷欧美。\n\n无数年轻男性在短短几个月内浑身溃烂、暴瘦脱相，在极度恐惧中凄惨死去。\n\n美国疾控中心顺着性伴侣关系网拼命追踪源头，所有线索竟然死死指向了同一个男人——加拿大空少盖坦·杜加斯！\n\n在流行病学档案里，他被标记为“O号病人”（意为加州以外病例），后来被媒体直接称为引爆全球疫情的“0号病人”。\n\n当调查人员揭开他私生活的冰山一角时，所有人瞬间倒吸了一口冷气！\n\n盖坦长得英俊迷人，凭借空乘身份免费飞往纽约、旧金山、巴黎等各大繁华都市。\n\n每落地一座城市，他就像一头永远饥渴的野兽，一头扎进当地最混乱肮脏的地下同性恋澡堂！\n\n在那个不流行安全套的狂热年代，他平均每年要和超过250名陌生男子发生无保护性行为。\n\n短短十年间，他的性伴侣总数高达惊人的2500人以上！\n\n哪怕后来他脸上和身上爆发出密密麻麻的紫色卡波西肉瘤——这是艾滋病晚期的溃烂标志，医生严厉警告他立刻停止乱交，盖坦却彻底撕下了优雅伪装。\n\n他非但没有收敛，反而把传播绝症当成了一场报复社会的狂欢。\n\n他专门挑深夜溜进灯光昏暗的澡堂，刻意遮住身上的紫色烂斑，疯狂与陌生人发生无保护关系。\n\n最令人毛骨悚然的一幕发生在每次激情过后。\n\n盖坦会慢条斯理地打开灯，指着自己身上的紫色肿瘤，对着惊恐万分的床伴露出诡异冷笑：“我得了同性恋癌症，现在我把它传给你了！”\n\n疾控中心调查早期248名患者时震惊地发现，其中竟有至少40人与盖坦发生过直接或间接性接触。\n\n全美爆发的神秘疫情，几乎被他一个人用肉体串联成了一张死亡蛛网！\n\n1984年3月30日，31岁的盖坦在加拿大因肾衰竭彻底烂死在病床上。\n\n直到多年后，基因测序技术才还了一部分真相：HIV病毒早在二十世纪初就从非洲猩猩传给了人类，并非盖坦“制造”了病毒，他只是那个加速病毒爆发的超级引爆器。\n\n外人翻开这段令人窒息的瘟疫史，总习惯把所有罪责全扣在“0号病人”头上，痛骂他是毁灭无数生命的恶魔。\n\n可剥开“世纪绝症”的恐怖滤镜，病毒或许只是自然界偶然的跨物种跳跃，但真正让它演变成全球灾难的，却是人类欲望彻底失控时的毫无底线，以及明知身怀剧毒却拉无数人陪葬的极致恶毒！\n\n当纵欲变成狂欢，当绝望化作报复，这世上最致命的瘟疫从来不是血液里的HIV病毒，而是人性深处彻底烂透的肮脏灵魂！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 848,
+          "impression_count": 919633,
+          "like_count": 1437,
+          "quote_count": 22,
+          "reply_count": 157,
+          "retweet_count": 137
+        },
+        "reply_settings": "everyone",
+        "text": "短短几年，他狂睡超过两千五百名男伴。\n\n浑身长满紫色溃烂肿瘤，他也绝不戴套。\n\n他专门挑黑暗澡堂关灯乱交。\n\n事后，他甚至冷笑着告诉床伴：“我有绝症，现在你也染上了！”\n\n这个被称为人类史上最恐怖的“艾滋病0号病人”，究竟干了多少丧心病狂的勾当？ https://t.co/CjHxU7P3xc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2129659869104124384",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 967,
+          "following_count": 1173,
+          "like_count": 6904,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 3061
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-05-11T12:35:37.000Z",
+        "description": "闲时漫步山野\n记录沿途遇见的人和事\n把看到的风景和听到的故事慢慢写下来",
+        "id": "142663957",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129602425384489119",
+        "name": "山野逸事",
+        "pinned_tweet_id": "2120824910608036130",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/142663957/1796571294",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129600460852273152/KuK8IRkN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6206,
+          "following_count": 3869,
+          "like_count": 25005,
+          "listed_count": 5,
+          "media_count": 3016,
+          "tweet_count": 18760
+        },
+        "url": "",
+        "username": "XTZrich666",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

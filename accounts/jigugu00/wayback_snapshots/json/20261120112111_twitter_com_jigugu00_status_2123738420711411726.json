@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123450958449721353"
+      ],
+      "media_source_tweet_id": [
+        "2123451026141594015"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2123738420711411726",
+    "created_at": "2026-11-20T11:21:11.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T12:21:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123738420711411726"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1964335711521558531",
+          "start": 3,
+          "username": "bbkk23333"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/uIgYyET3in",
+          "end": 46,
+          "expanded_url": "https://x.com/bbkk23333/status/2123451026141594015/photo/1",
+          "media_key": "3_2123450958449721353",
+          "start": 23,
+          "url": "https://t.co/uIgYyET3in"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123738420711411726",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123450958449721353"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 93
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123451026141594015",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bbkk23333: 完全一致喵（） https://t.co/uIgYyET3in"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1220,
+        "media_key": "3_2123450958449721353",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXgDZWxbwAkhbXI.jpg",
+        "width": 1220
+      },
+      {
+        "height": 1220,
+        "media_key": "3_2123450983045120000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXgDayZbwAArMIw.jpg",
+        "width": 1220
+      },
+      {
+        "height": 1220,
+        "media_key": "3_2123451007405637632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXgDcNJbwAACBqQ.jpg",
+        "width": 1220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123450958449721353"
+          ],
+          "media_source_tweet_id": [
+            "2123451026141594015"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2123738420711411726",
+        "created_at": "2026-11-20T11:21:11.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T12:21:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123738420711411726"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1964335711521558531",
+              "start": 3,
+              "username": "bbkk23333"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uIgYyET3in",
+              "end": 46,
+              "expanded_url": "https://x.com/bbkk23333/status/2123451026141594015/photo/1",
+              "media_key": "3_2123450958449721353",
+              "start": 23,
+              "url": "https://t.co/uIgYyET3in"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123738420711411726",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123450958449721353"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 93
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123451026141594015",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bbkk23333: 完全一致喵（） https://t.co/uIgYyET3in"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123450958449721353",
+            "3_2123450983045120000",
+            "3_2123451007405637632"
+          ]
+        },
+        "author_id": "1964335711521558531",
+        "conversation_id": "2123451026141594015",
+        "created_at": "2026-11-19T16:19:11.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T17:19:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123451026141594015"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uIgYyET3in",
+              "end": 31,
+              "expanded_url": "https://x.com/bbkk23333/status/2123451026141594015/photo/1",
+              "media_key": "3_2123450958449721353",
+              "start": 8,
+              "url": "https://t.co/uIgYyET3in"
+            },
+            {
+              "display_url": "pic.x.com/uIgYyET3in",
+              "end": 31,
+              "expanded_url": "https://x.com/bbkk23333/status/2123451026141594015/photo/2",
+              "media_key": "3_2123450983045120000",
+              "start": 8,
+              "url": "https://t.co/uIgYyET3in"
+            },
+            {
+              "display_url": "pic.x.com/uIgYyET3in",
+              "end": 31,
+              "expanded_url": "https://x.com/bbkk23333/status/2123451026141594015/photo/3",
+              "media_key": "3_2123451007405637632",
+              "start": 8,
+              "url": "https://t.co/uIgYyET3in"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123451026141594015",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123450958449721353"
+          },
+          {
+            "media_key": "3_2123450983045120000"
+          },
+          {
+            "media_key": "3_2123451007405637632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 171,
+          "impression_count": 29356,
+          "like_count": 996,
+          "quote_count": 10,
+          "reply_count": 12,
+          "retweet_count": 93
+        },
+        "reply_settings": "everyone",
+        "text": "完全一致喵（） https://t.co/uIgYyET3in"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2123738420711411726",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 942,
+          "following_count": 1121,
+          "like_count": 6206,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2777
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-06T14:32:23.000Z",
+        "description": "我喜欢你喵\n网络小宠物喵，上学24小时低强度刷推\n广告：卖糖/药物咨询/扩列/危机干预/头像定制\nTG消息秒回：https://t.co/OgRvpRMQUn\n微信：mikumi22334\nqq:2198850363",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/mikumi_huihui",
+                "end": 79,
+                "expanded_url": "http://t.me/mikumi_huihui",
+                "start": 56,
+                "url": "https://t.co/OgRvpRMQUn"
+              }
+            ]
+          }
+        },
+        "id": "1964335711521558531",
+        "is_identity_verified": false,
+        "location": "垃圾桶旁边的纸箱",
+        "most_recent_tweet_id": "2123451860715815143",
+        "name": "沐雨喵~",
+        "pinned_tweet_id": "2108955431616045506",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1964335711521558531/1782619746",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065840419745972224/rCDljDbS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5602,
+          "following_count": 796,
+          "like_count": 13026,
+          "listed_count": 5,
+          "media_count": 913,
+          "tweet_count": 6201
+        },
+        "url": "",
+        "username": "bbkk23333",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

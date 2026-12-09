@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2124154198808011117",
+    "created_at": "2026-11-21T14:53:20.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T15:53:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124154198808011117"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2001555645095645185",
+          "start": 3,
+          "username": "orikittynemu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124154198808011117",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 436
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124083478660632620",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @orikittynemu: スペインだと好きな服着れないからはよ日本、日本、日本行きたい"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2124154198808011117",
+        "created_at": "2026-11-21T14:53:20.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T15:53:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124154198808011117"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2001555645095645185",
+              "start": 3,
+              "username": "orikittynemu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124154198808011117",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 436
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124083478660632620",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @orikittynemu: スペインだと好きな服着れないからはよ日本、日本、日本行きたい"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2001555645095645185",
+        "conversation_id": "2124083478660632620",
+        "created_at": "2026-11-21T10:12:19.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:12:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124083478660632620"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/orikittynemu/s…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/orikittynemu/status/2124081593539318223",
+              "start": 31,
+              "url": "https://t.co/7GRSeAashT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124083478660632620",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1345,
+          "impression_count": 755995,
+          "like_count": 19403,
+          "quote_count": 142,
+          "reply_count": 150,
+          "retweet_count": 436
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124081593539318223",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "スペインだと好きな服着れないからはよ日本、日本、日本行きたい https://t.co/7GRSeAashT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2124154198808011117",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 945,
+          "following_count": 1127,
+          "like_count": 6310,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2832
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-18T07:30:38.000Z",
+        "description": "オリンピアです。オリ ♱ リン\n服、猫、百合が好き\nアイコン @awaawa_suisoh",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 31,
+                "username": "awaawa_suisoh"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "throne.com/orikitty_",
+                "end": 23,
+                "expanded_url": "https://throne.com/orikitty_",
+                "start": 0,
+                "url": "https://t.co/HZekGBBbvw"
+              }
+            ]
+          }
+        },
+        "id": "2001555645095645185",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124144656833216528",
+        "name": "おり",
+        "pinned_tweet_id": "2122637564003958867",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2001555645095645185/1794911554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101750206924484608/U1s9cwHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3220,
+          "following_count": 65,
+          "like_count": 2414,
+          "listed_count": 22,
+          "media_count": 75,
+          "tweet_count": 924
+        },
+        "url": "https://t.co/HZekGBBbvw",
+        "username": "orikittynemu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

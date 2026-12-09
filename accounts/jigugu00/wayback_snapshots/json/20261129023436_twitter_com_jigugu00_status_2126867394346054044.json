@@ -1,0 +1,493 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126650053083475968"
+      ],
+      "media_source_tweet_id": [
+        "2126650067214029155"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126867394346054044",
+    "created_at": "2026-11-29T02:34:36.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T03:34:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126867394346054044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1557234524479967232",
+          "start": 3,
+          "username": "__jari___s2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pdPtEG82UY",
+          "end": 65,
+          "expanded_url": "https://x.com/__jari___s2/status/2126650067214029155/photo/1",
+          "media_key": "3_2126650053083475968",
+          "start": 42,
+          "url": "https://t.co/pdPtEG82UY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126867394346054044",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2126650053083475968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3022
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126650067214029155",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @__jari___s2: こういう生温い空気が本当に好き　救いがなさそうで https://t.co/pdPtEG82UY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2126650053083475968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNg9K-bMAABiwZ.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1537,
+        "media_key": "3_2126650052529750016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNg9I6aAAARSya.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126650052525592576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNg9I5akAAjjLR.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126650052517265408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNg9I3bgAA6KDS.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126650052546535424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNg9I-aIAAe4I8.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126650052567568384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNg9JDbEAAOPjG.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126650052538216448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNg9I8bMAAxX0V.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126650052538142720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNg9I8aEAAWrs1.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126650052563341312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNg9JCakAAY6Ep.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126650052592754688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNg9JJbYAAgzNE.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126650053083475968"
+          ],
+          "media_source_tweet_id": [
+            "2126650067214029155"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126867394346054044",
+        "created_at": "2026-11-29T02:34:36.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T03:34:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126867394346054044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1557234524479967232",
+              "start": 3,
+              "username": "__jari___s2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pdPtEG82UY",
+              "end": 65,
+              "expanded_url": "https://x.com/__jari___s2/status/2126650067214029155/photo/1",
+              "media_key": "3_2126650053083475968",
+              "start": 42,
+              "url": "https://t.co/pdPtEG82UY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126867394346054044",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126650053083475968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3022
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126650067214029155",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @__jari___s2: こういう生温い空気が本当に好き　救いがなさそうで https://t.co/pdPtEG82UY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126650053083475968",
+            "3_2126650052529750016",
+            "3_2126650052525592576",
+            "3_2126650052517265408",
+            "3_2126650052546535424",
+            "3_2126650052567568384",
+            "3_2126650052538216448",
+            "3_2126650052538142720",
+            "3_2126650052563341312",
+            "3_2126650052592754688"
+          ]
+        },
+        "author_id": "1557234524479967232",
+        "conversation_id": "2126650067214029155",
+        "created_at": "2026-11-28T12:11:01.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T13:11:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126650067214029155"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pdPtEG82UY",
+              "end": 48,
+              "expanded_url": "https://x.com/__jari___s2/status/2126650067214029155/photo/1",
+              "media_key": "3_2126650053083475968",
+              "start": 25,
+              "url": "https://t.co/pdPtEG82UY"
+            },
+            {
+              "display_url": "pic.x.com/pdPtEG82UY",
+              "end": 48,
+              "expanded_url": "https://x.com/__jari___s2/status/2126650067214029155/photo/2",
+              "media_key": "3_2126650052529750016",
+              "start": 25,
+              "url": "https://t.co/pdPtEG82UY"
+            },
+            {
+              "display_url": "pic.x.com/pdPtEG82UY",
+              "end": 48,
+              "expanded_url": "https://x.com/__jari___s2/status/2126650067214029155/photo/3",
+              "media_key": "3_2126650052525592576",
+              "start": 25,
+              "url": "https://t.co/pdPtEG82UY"
+            },
+            {
+              "display_url": "pic.x.com/pdPtEG82UY",
+              "end": 48,
+              "expanded_url": "https://x.com/__jari___s2/status/2126650067214029155/photo/4",
+              "media_key": "3_2126650052517265408",
+              "start": 25,
+              "url": "https://t.co/pdPtEG82UY"
+            },
+            {
+              "display_url": "pic.x.com/pdPtEG82UY",
+              "end": 48,
+              "expanded_url": "https://x.com/__jari___s2/status/2126650067214029155/photo/5",
+              "media_key": "3_2126650052546535424",
+              "start": 25,
+              "url": "https://t.co/pdPtEG82UY"
+            },
+            {
+              "display_url": "pic.x.com/pdPtEG82UY",
+              "end": 48,
+              "expanded_url": "https://x.com/__jari___s2/status/2126650067214029155/photo/6",
+              "media_key": "3_2126650052567568384",
+              "start": 25,
+              "url": "https://t.co/pdPtEG82UY"
+            },
+            {
+              "display_url": "pic.x.com/pdPtEG82UY",
+              "end": 48,
+              "expanded_url": "https://x.com/__jari___s2/status/2126650067214029155/photo/7",
+              "media_key": "3_2126650052538216448",
+              "start": 25,
+              "url": "https://t.co/pdPtEG82UY"
+            },
+            {
+              "display_url": "pic.x.com/pdPtEG82UY",
+              "end": 48,
+              "expanded_url": "https://x.com/__jari___s2/status/2126650067214029155/photo/8",
+              "media_key": "3_2126650052538142720",
+              "start": 25,
+              "url": "https://t.co/pdPtEG82UY"
+            },
+            {
+              "display_url": "pic.x.com/pdPtEG82UY",
+              "end": 48,
+              "expanded_url": "https://x.com/__jari___s2/status/2126650067214029155/photo/9",
+              "media_key": "3_2126650052563341312",
+              "start": 25,
+              "url": "https://t.co/pdPtEG82UY"
+            },
+            {
+              "display_url": "pic.x.com/pdPtEG82UY",
+              "end": 48,
+              "expanded_url": "https://x.com/__jari___s2/status/2126650067214029155/photo/10",
+              "media_key": "3_2126650052592754688",
+              "start": 25,
+              "url": "https://t.co/pdPtEG82UY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126650067214029155",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126650053083475968"
+          },
+          {
+            "media_key": "3_2126650052529750016"
+          },
+          {
+            "media_key": "3_2126650052525592576"
+          },
+          {
+            "media_key": "3_2126650052517265408"
+          },
+          {
+            "media_key": "3_2126650052546535424"
+          },
+          {
+            "media_key": "3_2126650052567568384"
+          },
+          {
+            "media_key": "3_2126650052538216448"
+          },
+          {
+            "media_key": "3_2126650052538142720"
+          },
+          {
+            "media_key": "3_2126650052563341312"
+          },
+          {
+            "media_key": "3_2126650052592754688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5306,
+          "impression_count": 419664,
+          "like_count": 25158,
+          "quote_count": 386,
+          "reply_count": 0,
+          "retweet_count": 3022
+        },
+        "reply_settings": "following",
+        "text": "こういう生温い空気が本当に好き　救いがなさそうで https://t.co/pdPtEG82UY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126867394346054044",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1152,
+          "like_count": 6554,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 2937
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-10T05:17:13.000Z",
+        "description": "花樣年華",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/__jari___s2",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/__jari___s2",
+                "start": 0,
+                "url": "https://t.co/JY99rLGe1P"
+              }
+            ]
+          }
+        },
+        "id": "1557234524479967232",
+        "is_identity_verified": false,
+        "location": "無断転載等×",
+        "most_recent_tweet_id": "2126839578934104157",
+        "name": "砂利",
+        "pinned_tweet_id": "1959186426974662760",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1557234524479967232/1758287419",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1906743627155746816/7Ur1p5Os_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19510,
+          "following_count": 81,
+          "like_count": 54153,
+          "listed_count": 43,
+          "media_count": 465,
+          "tweet_count": 1718
+        },
+        "url": "https://t.co/JY99rLGe1P",
+        "username": "__jari___s2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2118685652074070394",
+    "created_at": "2026-11-06T12:43:17.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T13:43:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118685652074070394"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2085534255313199104",
+          "start": 3,
+          "username": "fixv376"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118685652074070394",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1400
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118318808507310204",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @fixv376: やばい\nお父さんが女性向けASMRしてる\n助けて"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2118685652074070394",
+        "created_at": "2026-11-06T12:43:17.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T13:43:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118685652074070394"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2085534255313199104",
+              "start": 3,
+              "username": "fixv376"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118685652074070394",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1400
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118318808507310204",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @fixv376: やばい\nお父さんが女性向けASMRしてる\n助けて"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085534255313199104",
+        "conversation_id": "2118318808507310204",
+        "created_at": "2026-11-05T12:25:35.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:25:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118318808507310204"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118318808507310204",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 899,
+          "impression_count": 464230,
+          "like_count": 20813,
+          "quote_count": 521,
+          "reply_count": 17,
+          "retweet_count": 1400
+        },
+        "reply_settings": "following",
+        "text": "やばい\nお父さんが女性向けASMRしてる\n助けて"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2118685652074070394",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 938,
+          "following_count": 1113,
+          "like_count": 5881,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 2637
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-07T01:12:42.000Z",
+        "description": "顔面大コンプ🌳　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　不登校→通信fjk│レズ│父親不倫│躁鬱､不安障害",
+        "id": "2085534255313199104",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118655666831147516",
+        "name": "あーるにあ",
+        "pinned_tweet_id": "2085571722292678900",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085534255313199104/1786065347",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085535339054284801/gg2fkgAh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 252,
+          "following_count": 95,
+          "like_count": 11657,
+          "listed_count": 6,
+          "media_count": 23,
+          "tweet_count": 428
+        },
+        "url": "",
+        "username": "fixv376",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

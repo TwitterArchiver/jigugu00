@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2121239096639332677",
+    "created_at": "2026-11-13T13:49:46.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T14:49:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121239096639332677"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1753588875509809152",
+          "start": 3,
+          "username": "Torvic1225"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/VIV",
+          "end": 139,
+          "start": 123,
+          "url": "https://t.co/VIV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121239096639332677",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 41
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121004377548771458",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Torvic1225: ¿Qué tan fuerte será el capítulo 7B como para que cambie drásticamente la clasificación de edad del juego? https://t.co/VIV…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121004372922454016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9SPVcX0AA6sS2.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2121239096639332677",
+        "created_at": "2026-11-13T13:49:46.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:49:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121239096639332677"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1753588875509809152",
+              "start": 3,
+              "username": "Torvic1225"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/VIV",
+              "end": 139,
+              "start": 123,
+              "url": "https://t.co/VIV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121239096639332677",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 41
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121004377548771458",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Torvic1225: ¿Qué tan fuerte será el capítulo 7B como para que cambie drásticamente la clasificación de edad del juego? https://t.co/VIV…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121004372922454016"
+          ]
+        },
+        "author_id": "1753588875509809152",
+        "conversation_id": "2121004377548771458",
+        "created_at": "2026-11-12T22:17:04.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T23:17:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121004377548771458"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VIVzzB7YPk",
+              "end": 130,
+              "expanded_url": "https://x.com/Torvic1225/status/2121004377548771458/photo/1",
+              "media_key": "3_2121004372922454016",
+              "start": 107,
+              "url": "https://t.co/VIVzzB7YPk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121004377548771458",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2121004372922454016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 103,
+          "impression_count": 18508,
+          "like_count": 403,
+          "quote_count": 6,
+          "reply_count": 19,
+          "retweet_count": 41
+        },
+        "reply_settings": "everyone",
+        "text": "¿Qué tan fuerte será el capítulo 7B como para que cambie drásticamente la clasificación de edad del juego? https://t.co/VIVzzB7YPk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2121239096639332677",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 948,
+          "following_count": 1126,
+          "like_count": 6074,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2711
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-03T01:20:15.000Z",
+        "description": "Solamente soy un chico normal con opiniones cuestionables a veces.",
+        "id": "1753588875509809152",
+        "is_identity_verified": false,
+        "location": "Mi casa, obviamente.",
+        "most_recent_tweet_id": "2121103131136184650",
+        "name": "Torvic",
+        "pinned_tweet_id": "1915897951777423465",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1753588875509809152/1786758771",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088421108500373504/jBGivbSY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1171,
+          "following_count": 1563,
+          "like_count": 49523,
+          "listed_count": 2,
+          "media_count": 6203,
+          "tweet_count": 37037
+        },
+        "url": "",
+        "username": "Torvic1225",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

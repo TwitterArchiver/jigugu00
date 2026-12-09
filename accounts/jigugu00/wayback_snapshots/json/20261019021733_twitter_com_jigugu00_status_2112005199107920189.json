@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2112005199107920189",
+    "created_at": "2026-10-19T02:17:33.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T03:17:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112005199107920189"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "760835873231417344",
+          "start": 3,
+          "username": "XI_BUANG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112005199107920189",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5607
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111844310484439141",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @XI_BUANG: 여러분이 작품을 만들때 사용해야 할 것은 AI가 아니라 \n\n유소년 청년기의 트라우마와 \n과거로부터의 후회,그리고 당신의 성벽입니다."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2112005199107920189",
+        "created_at": "2026-10-19T02:17:33.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T03:17:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112005199107920189"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "760835873231417344",
+              "start": 3,
+              "username": "XI_BUANG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112005199107920189",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5607
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111844310484439141",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @XI_BUANG: 여러분이 작품을 만들때 사용해야 할 것은 AI가 아니라 \n\n유소년 청년기의 트라우마와 \n과거로부터의 후회,그리고 당신의 성벽입니다."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "760835873231417344",
+        "conversation_id": "2111844310484439141",
+        "created_at": "2026-10-18T15:38:14.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T16:38:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111844310484439141"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111844310484439141",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2113,
+          "impression_count": 282231,
+          "like_count": 14052,
+          "quote_count": 455,
+          "reply_count": 11,
+          "retweet_count": 5607
+        },
+        "reply_settings": "everyone",
+        "text": "여러분이 작품을 만들때 사용해야 할 것은 AI가 아니라 \n\n유소년 청년기의 트라우마와 \n과거로부터의 후회,그리고 당신의 성벽입니다."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2112005199107920189",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 793,
+          "following_count": 1003,
+          "like_count": 5402,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2453
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-08-03T13:53:02.000Z",
+        "description": "썸네일러&일러스트레이터.\n오리지널 뮤비 일러스트 제작함\n커미션 및 외주 받습니다.🚫Ai\nhttps://t.co/Rpo4PPIIhA",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/107323986",
+                "end": 72,
+                "expanded_url": "http://www.pixiv.net/users/107323986",
+                "start": 49,
+                "url": "https://t.co/Rpo4PPIIhA"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "artmug.kr/m/index.php?ch…",
+                "end": 23,
+                "expanded_url": "https://artmug.kr/m/index.php?channel=view&uid=3304",
+                "start": 0,
+                "url": "https://t.co/X4czwPmejz"
+              }
+            ]
+          }
+        },
+        "id": "760835873231417344",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111932108008800313",
+        "name": "시부엉_comms⭕️",
+        "pinned_tweet_id": "2098463277697396944",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/760835873231417344/1776159942",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105382112597868545/PBAmXhAA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9491,
+          "following_count": 2030,
+          "like_count": 53415,
+          "listed_count": 19,
+          "media_count": 10688,
+          "tweet_count": 102576
+        },
+        "url": "https://t.co/X4czwPmejz",
+        "username": "XI_BUANG",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

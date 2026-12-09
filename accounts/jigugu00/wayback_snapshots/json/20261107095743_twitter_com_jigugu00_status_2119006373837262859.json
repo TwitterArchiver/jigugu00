@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2119006373837262859",
+    "created_at": "2026-11-07T09:57:43.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T10:57:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119006373837262859"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2065049001528025088",
+          "start": 3,
+          "username": "ovocutey"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "a72148508-hash.github.io/huidui-wenanku/",
+          "end": 58,
+          "expanded_url": "https://a72148508-hash.github.io/huidui-wenanku/",
+          "start": 35,
+          "status": 200,
+          "title": "回怼文案库（分类整理）",
+          "unwound_url": "https://a72148508-hash.github.io/huidui-wenanku/",
+          "url": "https://t.co/2WhnGitfbn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119006373837262859",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 30
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118898062160744569",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ovocutey: 以后被骂了就点优乐美给你们准备的这个链接\nhttps://t.co/2WhnGitfbn"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2119006373837262859",
+        "created_at": "2026-11-07T09:57:43.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T10:57:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119006373837262859"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2065049001528025088",
+              "start": 3,
+              "username": "ovocutey"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "a72148508-hash.github.io/huidui-wenanku/",
+              "end": 58,
+              "expanded_url": "https://a72148508-hash.github.io/huidui-wenanku/",
+              "start": 35,
+              "status": 200,
+              "title": "回怼文案库（分类整理）",
+              "unwound_url": "https://a72148508-hash.github.io/huidui-wenanku/",
+              "url": "https://t.co/2WhnGitfbn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119006373837262859",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 30
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118898062160744569",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ovocutey: 以后被骂了就点优乐美给你们准备的这个链接\nhttps://t.co/2WhnGitfbn"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065049001528025088",
+        "conversation_id": "2118898062160744569",
+        "created_at": "2026-11-07T02:47:19.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T03:47:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118898062160744569"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "a72148508-hash.github.io/huidui-wenanku/",
+              "end": 44,
+              "expanded_url": "https://a72148508-hash.github.io/huidui-wenanku/",
+              "start": 21,
+              "status": 200,
+              "title": "回怼文案库（分类整理）",
+              "unwound_url": "https://a72148508-hash.github.io/huidui-wenanku/",
+              "url": "https://t.co/2WhnGitfbn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118898062160744569",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 284,
+          "impression_count": 36158,
+          "like_count": 449,
+          "quote_count": 2,
+          "reply_count": 32,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "以后被骂了就点优乐美给你们准备的这个链接\nhttps://t.co/2WhnGitfbn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2119006373837262859",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 946,
+          "following_count": 1119,
+          "like_count": 5961,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 2669
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-11T12:31:14.000Z",
+        "description": "一个什么都发的账号\n谢谢你的关注❤️\n可以看亮点帖子了解我👅\n我觉得我还蛮有趣的😍\n网络发言仅供参考与本人无关",
+        "id": "2065049001528025088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119005655566819558",
+        "name": "优乐美",
+        "pinned_tweet_id": "2118497349794488781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065049001528025088/1789467388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101706577749368832/kGlwhLXK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3141,
+          "following_count": 812,
+          "like_count": 9630,
+          "listed_count": 2,
+          "media_count": 1042,
+          "tweet_count": 4627
+        },
+        "url": "",
+        "username": "ovocutey",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

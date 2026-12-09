@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126230447260856320"
+      ],
+      "media_source_tweet_id": [
+        "2126420464339996796"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126509270602813532",
+    "created_at": "2026-11-28T02:51:33.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T03:51:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126509270602813532"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1736961829195395072",
+          "start": 3,
+          "username": "linguinelabs"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9L7M0uH77s",
+          "end": 81,
+          "expanded_url": "https://x.com/linguinelabs/status/2126420464339996796/video/1",
+          "media_key": "13_2126230447260856320",
+          "start": 58,
+          "url": "https://t.co/9L7M0uH77s"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126509270602813532",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2126230447260856320"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 500
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126420464339996796",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @linguinelabs: Bad Apple but it's pictures of galaxies https://t.co/9L7M0uH77s"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 219100,
+        "height": 1080,
+        "media_key": "13_2126230447260856320",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126230447260856320/img/tIgxezPSbsFILXIb.jpg",
+        "public_metrics": {
+          "view_count": 23223
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126230447260856320/pl/N-V354Km7AUV-_Yn.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126230447260856320/vid/avc1/640x360/5XE68aniAVQzghwc.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126230447260856320/vid/avc1/480x270/N1zObrxTlSzYh-DJ.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126230447260856320/vid/avc1/1920x1080/sHIgeB6J2E6ryQ36.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126230447260856320/vid/avc1/1280x720/qtVczzjM4GGgpe6V.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126230447260856320"
+          ],
+          "media_source_tweet_id": [
+            "2126420464339996796"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126509270602813532",
+        "created_at": "2026-11-28T02:51:33.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T03:51:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126509270602813532"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1736961829195395072",
+              "start": 3,
+              "username": "linguinelabs"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9L7M0uH77s",
+              "end": 81,
+              "expanded_url": "https://x.com/linguinelabs/status/2126420464339996796/video/1",
+              "media_key": "13_2126230447260856320",
+              "start": 58,
+              "url": "https://t.co/9L7M0uH77s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126509270602813532",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2126230447260856320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 500
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126420464339996796",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @linguinelabs: Bad Apple but it's pictures of galaxies https://t.co/9L7M0uH77s"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126230447260856320"
+          ]
+        },
+        "author_id": "1736961829195395072",
+        "conversation_id": "2126420464339996796",
+        "created_at": "2026-11-27T20:58:40.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T21:58:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126420464339996796"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9L7M0uH77s",
+              "end": 63,
+              "expanded_url": "https://x.com/linguinelabs/status/2126420464339996796/video/1",
+              "media_key": "13_2126230447260856320",
+              "start": 40,
+              "url": "https://t.co/9L7M0uH77s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126420464339996796",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2126230447260856320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 476,
+          "impression_count": 46308,
+          "like_count": 2831,
+          "quote_count": 19,
+          "reply_count": 15,
+          "retweet_count": 500
+        },
+        "reply_settings": "everyone",
+        "text": "Bad Apple but it's pictures of galaxies https://t.co/9L7M0uH77s"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126509270602813532",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 946,
+          "following_count": 1127,
+          "like_count": 6413,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 2887
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-19T04:09:13.000Z",
+        "description": "sr. swe @tesla, bad apple engineer,🎓ubc engineering physics",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 8,
+                "username": "tesla"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kevinlinxc.com",
+                "end": 23,
+                "expanded_url": "http://kevinlinxc.com",
+                "start": 0,
+                "url": "https://t.co/RfUmVRPkpT"
+              }
+            ]
+          }
+        },
+        "id": "1736961829195395072",
+        "is_identity_verified": false,
+        "location": "Bay Area",
+        "most_recent_tweet_id": "2126489313835954210",
+        "name": "Kevin",
+        "pinned_tweet_id": "2122055430340067576",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1736961829195395072/1715726283",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023663444910895104/LdJ6axaA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3145,
+          "following_count": 1032,
+          "like_count": 24236,
+          "listed_count": 24,
+          "media_count": 619,
+          "tweet_count": 3076
+        },
+        "url": "https://t.co/RfUmVRPkpT",
+        "username": "linguinelabs",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

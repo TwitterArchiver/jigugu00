@@ -1,0 +1,379 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126557452485206016"
+      ],
+      "media_source_tweet_id": [
+        "2126560456324075833"
+      ]
+    },
+    "author_id": "1883117066812882944",
+    "conversation_id": "2126854011949367721",
+    "created_at": "2026-11-29T01:41:26.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T02:41:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126854011949367721"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1915165497470939136",
+          "start": 3,
+          "username": "maus_chan"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/kZanipDnNh",
+          "end": 75,
+          "expanded_url": "https://x.com/maus_chan/status/2126560456324075833/photo/1",
+          "media_key": "3_2126557452485206016",
+          "start": 52,
+          "url": "https://t.co/kZanipDnNh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126854011949367721",
+    "lang": "nl",
+    "media_metadata": [
+      {
+        "media_key": "3_2126557452485206016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 134
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126560456324075833",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @maus_chan: ☆ ～('▽^人) Kangel  x monster flavours https://t.co/kZanipDnNh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 522,
+        "media_key": "3_2126557452485206016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMMvG3XIAA5wrE.png",
+        "width": 471
+      },
+      {
+        "height": 486,
+        "media_key": "3_2126557471984480257",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMMwPgWcAEVJVR.png",
+        "width": 582
+      },
+      {
+        "height": 536,
+        "media_key": "3_2126558821015330816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMN-xCXoAAvlyn.png",
+        "width": 573
+      },
+      {
+        "height": 493,
+        "media_key": "3_2126559644650704896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMOutUWEAA136F.png",
+        "width": 547
+      },
+      {
+        "height": 537,
+        "media_key": "3_2126560354947747840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMPYDYW0AAnEFK.png",
+        "width": 627
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126557452485206016"
+          ],
+          "media_source_tweet_id": [
+            "2126560456324075833"
+          ]
+        },
+        "author_id": "1883117066812882944",
+        "conversation_id": "2126854011949367721",
+        "created_at": "2026-11-29T01:41:26.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T02:41:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126854011949367721"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1915165497470939136",
+              "start": 3,
+              "username": "maus_chan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/kZanipDnNh",
+              "end": 75,
+              "expanded_url": "https://x.com/maus_chan/status/2126560456324075833/photo/1",
+              "media_key": "3_2126557452485206016",
+              "start": 52,
+              "url": "https://t.co/kZanipDnNh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126854011949367721",
+        "lang": "nl",
+        "media_metadata": [
+          {
+            "media_key": "3_2126557452485206016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 134
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126560456324075833",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @maus_chan: ☆ ～('▽^人) Kangel  x monster flavours https://t.co/kZanipDnNh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126557452485206016",
+            "3_2126557471984480257",
+            "3_2126558821015330816",
+            "3_2126559644650704896",
+            "3_2126560354947747840"
+          ]
+        },
+        "author_id": "1915165497470939136",
+        "conversation_id": "2126560456324075833",
+        "created_at": "2026-11-28T06:14:57.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T07:14:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126560456324075833"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kZanipDnNh",
+              "end": 60,
+              "expanded_url": "https://x.com/maus_chan/status/2126560456324075833/photo/1",
+              "media_key": "3_2126557452485206016",
+              "start": 37,
+              "url": "https://t.co/kZanipDnNh"
+            },
+            {
+              "display_url": "pic.x.com/kZanipDnNh",
+              "end": 60,
+              "expanded_url": "https://x.com/maus_chan/status/2126560456324075833/photo/2",
+              "media_key": "3_2126557471984480257",
+              "start": 37,
+              "url": "https://t.co/kZanipDnNh"
+            },
+            {
+              "display_url": "pic.x.com/kZanipDnNh",
+              "end": 60,
+              "expanded_url": "https://x.com/maus_chan/status/2126560456324075833/photo/3",
+              "media_key": "3_2126558821015330816",
+              "start": 37,
+              "url": "https://t.co/kZanipDnNh"
+            },
+            {
+              "display_url": "pic.x.com/kZanipDnNh",
+              "end": 60,
+              "expanded_url": "https://x.com/maus_chan/status/2126560456324075833/photo/4",
+              "media_key": "3_2126559644650704896",
+              "start": 37,
+              "url": "https://t.co/kZanipDnNh"
+            },
+            {
+              "display_url": "pic.x.com/kZanipDnNh",
+              "end": 60,
+              "expanded_url": "https://x.com/maus_chan/status/2126560456324075833/photo/5",
+              "media_key": "3_2126560354947747840",
+              "start": 37,
+              "url": "https://t.co/kZanipDnNh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126560456324075833",
+        "lang": "nl",
+        "media_metadata": [
+          {
+            "media_key": "3_2126557452485206016"
+          },
+          {
+            "media_key": "3_2126557471984480257"
+          },
+          {
+            "media_key": "3_2126558821015330816"
+          },
+          {
+            "media_key": "3_2126559644650704896"
+          },
+          {
+            "media_key": "3_2126560354947747840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 111,
+          "impression_count": 7922,
+          "like_count": 1121,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 134
+        },
+        "reply_settings": "everyone",
+        "text": "☆ ～('▽^人) Kangel  x monster flavours https://t.co/kZanipDnNh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2126854011949367721",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 947,
+          "following_count": 1152,
+          "like_count": 6539,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 2930
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-23T22:07:10.000Z",
+        "description": "",
+        "id": "1915165497470939136",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126699007493955930",
+        "name": "⊹⊱Kia⊰⊹",
+        "pinned_tweet_id": "2119682390360514909",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1915165497470939136/1794414469",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126265863296765952/ZXQtmL61_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8811,
+          "following_count": 998,
+          "like_count": 17399,
+          "listed_count": 14,
+          "media_count": 2251,
+          "tweet_count": 24700
+        },
+        "url": "",
+        "username": "maus_chan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

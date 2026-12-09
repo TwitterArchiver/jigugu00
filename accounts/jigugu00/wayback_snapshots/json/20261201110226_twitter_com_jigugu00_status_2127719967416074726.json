@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1883117066812882944",
+    "conversation_id": "2127719967416074726",
+    "created_at": "2026-12-01T11:02:26.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T12:02:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127719967416074726"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1588122911700910080",
+          "start": 3,
+          "username": "Maryamh124"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127719967416074726",
+    "lang": "fa",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 75
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127390065206686011",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Maryamh124: کافیه یجایی به چت‌جی‌بی‌تی گفته باشی که به خودکشی فکر می‌کنی دیگه بعدش هر چی بگی تمام تلاش خودشو می‌کنه که بحثای جدید رو به…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883117066812882944",
+        "conversation_id": "2127719967416074726",
+        "created_at": "2026-12-01T11:02:26.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T12:02:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127719967416074726"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1588122911700910080",
+              "start": 3,
+              "username": "Maryamh124"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127719967416074726",
+        "lang": "fa",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 75
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127390065206686011",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Maryamh124: کافیه یجایی به چت‌جی‌بی‌تی گفته باشی که به خودکشی فکر می‌کنی دیگه بعدش هر چی بگی تمام تلاش خودشو می‌کنه که بحثای جدید رو به…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1588122911700910080",
+        "conversation_id": "2127390065206686011",
+        "created_at": "2026-11-30T13:11:31.000Z",
+        "display_text_range": [
+          0,
+          180
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:11:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127390065206686011"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127390065206686011",
+        "lang": "fa",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 35272,
+          "like_count": 1666,
+          "quote_count": 8,
+          "reply_count": 28,
+          "retweet_count": 75
+        },
+        "reply_settings": "everyone",
+        "text": "کافیه یجایی به چت‌جی‌بی‌تی گفته باشی که به خودکشی فکر می‌کنی دیگه بعدش هر چی بگی تمام تلاش خودشو می‌کنه که بحثای جدید رو به اون بحث پیوند بده و بپرسه هنوز می‌خوای خودکشی کنی یا نه."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2127719967416074726",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 950,
+          "following_count": 1151,
+          "like_count": 6621,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 2959
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-03T10:56:52.000Z",
+        "description": "Still becoming.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/BluChtBot?star…",
+                "end": 23,
+                "expanded_url": "http://t.me/BluChtBot?start=61a0ae07bfdaaa8f8d",
+                "start": 0,
+                "url": "https://t.co/u8WkGj3SG9"
+              }
+            ]
+          }
+        },
+        "id": "1588122911700910080",
+        "is_identity_verified": false,
+        "location": "Tehran",
+        "most_recent_tweet_id": "2127717740840435775",
+        "name": "Maryam",
+        "pinned_tweet_id": "2122782870204760220",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1588122911700910080/1794439406",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112271614003806208/Y_fMGJRu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1403,
+          "following_count": 1458,
+          "like_count": 15947,
+          "listed_count": 0,
+          "media_count": 62,
+          "tweet_count": 2091
+        },
+        "url": "https://t.co/u8WkGj3SG9",
+        "username": "Maryamh124",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
